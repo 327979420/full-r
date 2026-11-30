@@ -351,6 +351,18 @@
      "a": "先检查是不是复制粘贴时带了空格，手动输入一次。如果服务器和密码都没问题，可能是交易账号在后台还没激活，需要联系平台人工处理。"
     },
     {
+     "q": "MT4/MT5显示“授权失败”或“无效账户”，是什么意思？",
+     "a": "TMGM的解释是登录资料填错了。依次核对三项：交易服务器、交易账号、交易密码。"
+    },
+    {
+     "q": "能登录，但是下不了单，为什么？",
+     "a": "先看是不是用了投资者（只读）密码登录。只读密码只能看，不能下单；换成交易密码重新登录。只读密码在客户门户首页的“更改密码”里设置。"
+    },
+    {
+     "q": "以前能登录，交易账户突然不见了？",
+     "a": "余额为零，并且连续180天没有入金或出金的交易账户，TMGM会自动归档，不能恢复。想继续交易，可以在客户门户首页申请新的MT4/MT5账户。"
+    },
+    {
      "q": "交易账号没激活，要等多久？",
      "a": "没有固定时间，需要平台人工处理。联系在线客服或发邮件说明交易账号后，按平台的回复为准。"
     }
@@ -534,7 +546,7 @@
    "lang": "zh-CN",
    "title": "TMGM出入金方式与到账时间：USDT、人民币与电汇｜满返网",
    "description": "TMGM怎么入金出金、多久到账？对比USDT、极付宝、支付宝、微信和电汇的到账时间与限额，说明本金原路返回、USDT链路和出金审核的常见卡点。",
-   "answer": "TMGM入金：USDT、USDC通常即时到账，极付宝、支付宝、微信等人民币通道约10–15分钟，电汇约1–4个工作日。出金：本金要按入金方式原路返回，只能出到本人名下的账户；USDT出金在审核通过后通常30分钟到3小时到账，美盘时段会慢一些。",
+   "answer": "TMGM入金：USDT、USDC通常即时到账，极付宝、支付宝、微信等人民币通道约10–15分钟，电汇约1–4个工作日。出金：本金要按入金方式原路返回，只能出到本人名下的账户；USDT出金在审核通过后通常30分钟到3小时到账，美盘时段会慢一些。 最低入金：官网写100美元起，各渠道下限不同。最低出金：100美元。",
    "faq": [
     {
      "q": "TMGM入金多久到账？",
@@ -542,15 +554,31 @@
     },
     {
      "q": "TMGM出金多久到账？",
-     "a": "出金申请一般在24小时内审核，只在工作日付款。USDT出金在审核通过后通常30分钟到3小时到账，美盘时段会慢一些；其他渠道以出金页面显示为准。"
+     "a": "出金申请在24小时内审核。USDT出金在审核通过后通常30分钟到3小时到账，美盘时段会慢一些；其他渠道以出金页面显示为准。"
     },
     {
      "q": "出金一直显示“审核中”，是怎么回事？",
-     "a": "出金申请一般在24小时内审核，只在工作日付款，周末提交的顺延到下一个工作日。超过一个工作日还是“审核中”，先看注册邮箱里有没有TMGM的审核邮件。常见卡点有两个：用过多个渠道入金，却没有按各渠道的累计入金比例出金；或者出金后保证金比例会低于150%。邮件里没有说明的，联系TMGM客服查询。"
+     "a": "出金申请在24小时内审核；周末提交的，部分方式要到工作日才付款。超过一个工作日还是“审核中”，先看注册邮箱里有没有TMGM的审核邮件。常见卡点有两个：用过多个渠道入金，却没有按各渠道的累计入金比例出金；或者出金后保证金比例不够（平日要高于200%，周末要高于1000%）。邮件里没有说明的，联系TMGM客服查询。"
     },
     {
      "q": "周末能出金吗？",
-     "a": "周末可以提交出金申请，但TMGM只在工作日付款，周末提交的申请顺延到下一个工作日处理。"
+     "a": "可以提交，也会在24小时内审核；但周末不是工作日，部分出金方式要到工作日才付款。周末有持仓的，出金后保证金比例要高于1000%。"
+    },
+    {
+     "q": "TMGM最低入金是多少？",
+     "a": "TMGM官网（2026-12-01）写美元账户100美元起，USDT通道50美元起。人民币通道按2026年10月客户门户显示：支付宝1,000元、微信2,000元、极付宝3,000元。以入金页显示的金额为准。"
+    },
+    {
+     "q": "TMGM最低出金是多少？",
+     "a": "100美元（或等值账户币种）。余额不足100美元时，系统会带入全部余额供申请，但仍要达到支付渠道的最低处理金额。"
+    },
+    {
+     "q": "可以出金到币安、欧易等交易所钱包吗？",
+     "a": "不可以。TMGM只支持出到本人的个人钱包地址，并写明不要使用交易所钱包或其他平台的入金地址，否则可能出金失败或资金丢失。"
+    },
+    {
+     "q": "有持仓可以出金吗？",
+     "a": "可以。平日出金后保证金比例要高于200%，周末要高于1000%，才会通过审核并扣款。"
     },
     {
      "q": "用人民币入金，可以用USDT出金吗？",
@@ -558,11 +586,11 @@
     },
     {
      "q": "USDT出金用哪条链？",
-     "a": "支持TRC20、ERC20、BEP20这几条链。只能出到本人的个人钱包地址，不要填其他平台的充值地址，否则可能丢失资金；一个钱包地址只能绑定一个TMGM账户。审核通过后通常30分钟到3小时到账。"
+     "a": "USDT支持TRC20、ERC20、BEP20，USDC只支持ERC20，出金地址要和所选的链一致。只能出到本人的个人钱包地址，不要填交易所钱包；一个钱包地址只能绑定一个TMGM客户门户。审核通过后通常30分钟到3小时到账。"
     },
     {
      "q": "用支付宝入金，出金能回到支付宝吗？",
-     "a": "目前不能直接出到支付宝。本金会出到支付宝对应的本人银行卡，人民币出金必须是本人名下的账户。"
+     "a": "不能，微信也不能。人民币出金只支持本人名下的中国内地银行卡，港澳和海外银行卡都不行；支付宝入金的本金，会出到支付宝对应的本人银行卡。"
     },
     {
      "q": "出金能打到家人或朋友的银行卡吗？",
@@ -574,7 +602,7 @@
     },
     {
      "q": "出金申请为什么没通过审核？",
-     "a": "常见原因是用过多个渠道入金，但没有按各渠道的累计入金比例出金，或者出金后保证金比例会低于150%。按审核邮件里的说明调整金额或渠道后重新提交。"
+     "a": "常见原因是用过多个渠道入金，但没有按各渠道的累计入金比例出金，或者出金后保证金比例不够（平日要高于200%，周末要高于1000%）。按审核邮件里的说明调整金额或渠道后重新提交。"
     }
    ]
   },
@@ -627,8 +655,8 @@
    "url": "https://max-rebate.com/tmgm-deposit-withdrawal-en.html",
    "lang": "en",
    "title": "TMGM Withdrawal & Deposit Times, Methods and Rules | Max Rebate",
-   "description": "How long a TMGM withdrawal takes: reviewed within 24 hours, paid on business days, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.",
-   "answer": "TMGM deposits by USDT or USDC are usually credited instantly. Withdrawals must go back the way the money came in, and only to an account in your own name. Chinese yuan channels (Jifubao 极付宝, Alipay, WeChat Pay): about 10–15 minutes. Bank wire: about 1–4 business days. USDT withdrawals: usually 30 minutes to 3 hours after approval, more slowly during US trading hours.",
+   "description": "How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.",
+   "answer": "TMGM deposits by USDT or USDC are usually credited instantly. Withdrawals must go back the way the money came in, and only to an account in your own name. Chinese yuan channels (Jifubao 极付宝, Alipay, WeChat Pay): about 10–15 minutes. Bank wire: about 1–4 business days. USDT withdrawals: usually 30 minutes to 3 hours after approval, more slowly during US trading hours. Minimums: deposits from USD 100 (varies by channel), withdrawals USD 100.",
    "faq": [
     {
      "q": "How long does a TMGM deposit take?",
@@ -636,15 +664,31 @@
     },
     {
      "q": "How long does a TMGM withdrawal take?",
-     "a": "Withdrawal requests are normally reviewed within 24 hours and paid only on business days. USDT withdrawals usually arrive 30 minutes to 3 hours after approval, more slowly during US trading hours; for other channels, rely on the withdrawal page."
+     "a": "Withdrawal requests are reviewed within 24 hours. USDT withdrawals usually arrive 30 minutes to 3 hours after approval, more slowly during US trading hours; for other channels, rely on the withdrawal page."
     },
     {
      "q": "My withdrawal has been “under review” for a while. Why?",
-     "a": "Withdrawal requests are normally reviewed within 24 hours and paid only on business days; requests made at the weekend move to the next business day. If a request is still under review after one business day, check your registered email for a review email from TMGM."
+     "a": "Withdrawal requests are reviewed within 24 hours; for requests made at the weekend, some methods pay on a business day. If a request is still under review after one business day, check your registered email for a review email from TMGM."
     },
     {
      "q": "Can I withdraw at the weekend?",
-     "a": "You can submit a request, but TMGM pays only on business days, so a request made at the weekend is processed on the next business day."
+     "a": "Yes, you can submit a request and it is reviewed within 24 hours, but some methods pay on a business day. With open positions, your margin level after a weekend withdrawal must be above 1000%."
+    },
+    {
+     "q": "What is the minimum deposit at TMGM?",
+     "a": "TMGM's website (2026-12-01) lists USD 100 for the CLASSIC and EDGE accounts and USD 50 for its USDT channel. Minimums differ by method, so rely on the amount your client portal shows."
+    },
+    {
+     "q": "What is the minimum withdrawal at TMGM?",
+     "a": "USD 100 or the equivalent in your account currency. If your balance is lower, the system fills in the full balance for you to withdraw, subject to the payment channel's minimum."
+    },
+    {
+     "q": "Can I withdraw to a Binance or other exchange wallet?",
+     "a": "No. TMGM pays only to a personal wallet address you hold yourself and says not to use an exchange wallet, as the withdrawal may fail or the funds may not be credited."
+    },
+    {
+     "q": "Can I withdraw while I have open trades?",
+     "a": "Yes. The margin level after the withdrawal must be above 200% on weekdays and above 1000% at weekends for the request to be approved."
     },
     {
      "q": "I deposited in Chinese yuan. Can I withdraw in USDT?",
@@ -652,11 +696,11 @@
     },
     {
      "q": "Which network do USDT withdrawals use?",
-     "a": "TRC20, ERC20 and BEP20 are supported. Withdraw only to your own personal wallet address, not another platform's deposit address, or the funds may be lost. A wallet address can be linked to only one TMGM account. USDT withdrawals usually arrive 30 minutes to 3 hours after approval."
+     "a": "USDT: TRC20, ERC20 or BEP20. USDC: ERC20 only. The address must match the network you select. Withdraw only to your own personal wallet, not an exchange wallet. A wallet address can be linked to only one TMGM client portal. USDT withdrawals usually arrive 30 minutes to 3 hours after approval."
     },
     {
      "q": "I deposited through Alipay. Can I withdraw back to Alipay?",
-     "a": "Not directly at present. The deposited amount goes to the bank card linked to that Alipay account, and yuan withdrawals must go to an account in your own name."
+     "a": "No, and not to WeChat either. Yuan withdrawals go only to a mainland China bank card in your own name; Hong Kong, Macau and overseas cards do not work. The deposited amount goes to the card linked to that Alipay account."
     },
     {
      "q": "Can I withdraw to a family member's or friend's bank card?",
@@ -668,7 +712,7 @@
     },
     {
      "q": "Why was my withdrawal request rejected?",
-     "a": "Usually because you deposited through several channels but did not withdraw in proportion to each channel's total, or because the withdrawal would take your margin level below 150%. Adjust the amount or channel as the review email explains, then submit again."
+     "a": "Usually because you deposited through several channels but did not withdraw in proportion to each channel's total, or because the withdrawal would leave your margin level at or below 200% (1000% at weekends). Adjust the amount or channel as the review email explains, then submit again."
     }
    ]
   },
@@ -1189,11 +1233,19 @@
     },
     {
      "q": "Is the Client Portal password the same as the MT4/MT5 password?",
-     "a": "TMGM's FAQ says they are different. Use the trading account password in MT4/MT5, and reset it in the Client Portal if you have forgotten it."
+     "a": "No. TMGM's Help Centre says they are two separate passwords. Use the trading account password in MT4/MT5, and reset it in the Client Portal if you have forgotten it."
     },
     {
      "q": "Why can I see my account but not place trades?",
-     "a": "You may have logged in with the investor password. TMGM's help centre explains that it gives read-only access: you can view trading activity but cannot place or manage trades. Log in again with the trading password."
+     "a": "You may have logged in with the investor password, which is read-only: you can view the account but not trade. Log in again with the trading password."
+    },
+    {
+     "q": "What does \"Authorization Failed\" mean?",
+     "a": "TMGM says the login details are incorrect. Check three things: the trading server, the trading account number and the trading password."
+    },
+    {
+     "q": "Why has my trading account disappeared?",
+     "a": "TMGM automatically archives a trading account that has a zero balance and no deposit or withdrawal for 180 consecutive days. It cannot be restored, but you can apply for a new MT4/MT5 account in the Client Portal."
     },
     {
      "q": "How long does account activation take?",

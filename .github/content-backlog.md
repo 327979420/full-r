@@ -20,6 +20,7 @@
 - 2026-11-18：自行在 TMGM 官网或 App 注册 3 天内（没用其他代理链接或邀请码），提交注册邮箱后返佣权限一般当天开通。页面写「一般当天开通」，不写具体几点。不用「最容易」这类没有比较依据的说法，用「只填注册邮箱、一般当天开通」这样的具体说法。真实客户案例等站长提供（匿名，客户同意后才放）。
 - 2026-11-04：股票返佣各账户都是 2 点（代理最高一档）。页面写法：1 点 = 0.01，股票通常 1 手 = 1 股，所以约每股 2 美分，港股、澳股按当地货币；1 手 = 1 股是第三方资料，未核后台，写“通常”。DC 账户的指数、白银仍未确认，不要写。
 - 2026-11-30：免息账户（Swap-free）的交易照常计返佣。
+- 2026-12-01：入金可以用冷钱包（交易所钱包、TP钱包、冷钱包都写可以），渠道下限沿用客户门户 2026-10 的数字；平台有变动时以入金页面为准。出金不要写交易所钱包可以（TMGM 帮助中心）。
 
 | 优先级 | 选题 | 用户会怎么搜 / 问 AI | 建议页面 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -55,3 +56,4 @@
 | — | 英文版：TMGM 能不能用 EA、剥头皮、对冲，免费 VPS 条件，EA 单的返佣（与 `tmgm-ea-vps.html` 互为 hreflang；按 TMGM 英文 MT4 页、账户类型页、Forex VPS 页核对于2026-11-24） | does tmgm allow ea, tmgm scalping, tmgm free vps, tmgm hedging | `tmgm-ea-scalping-vps-en.html` | 已写 |
 | — | 英文版：TMGM 交易时间（服务器时间换成 UTC 和 UTC+8：黄金、白银、原油、EURUSD；夏令时切换）（与 `tmgm-jiaoyi-shijian.html` 互为 hreflang；按 TMGM 英文交易时间页核对于2026-11-25；同日发现白银周五改为 23:55 收盘，中文页已改） | tmgm trading hours, tmgm gold market hours, tmgm server time | `tmgm-trading-hours-en.html` | 已写（现写冬令时；2027-03-14 美国夏令时开始前要和中文页一起改） |
 | — | TMGM 免息账户（伊斯兰 / Swap-free）：谁能申请、申请后名下账户一起转换、5 天宽限期、各品种每手每天融资费（黄金 20、EURUSD 2）、和返佣的关系（竞品缺口 2026-11-26：Fintrexo 等列了 Swap-free；按 TMGM 官网免息账户页和 VFSC 条款 PDF 核对于2026-11-26；免息账户返佣照常，站长 2026-11-30 确认） | TMGM免息账户、TMGM伊斯兰账户、外汇免隔夜利息账户、TMGM swap free | `tmgm-mian-xi-zhanghu.html` | 已写 |
+| — | 按 TMGM 帮助中心（核对于2026-12-01）更新出入金和登录页：最低入金、最低出金100美元、有持仓出金的保证金比例（平日高于200%，周末高于1000%）、出金不支持交易所钱包、USDC只支持ERC20；手机搜索服务器输入 TradeMaxGlobal、授权失败、只读密码、账户归档 | TMGM最低入金、TMGM最低出金、TMGM出金到币安、TMGM授权失败 | `tmgm-chu-ru-jin.html`、`tmgm-deposit-withdrawal-en.html`、`mt4-deng-lu-bu-liao.html`、`tmgm-mt4-mt5-login-en.html` | 已写 |
