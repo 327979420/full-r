@@ -49,3 +49,7 @@ body .mr-chat-launcher { position: static; display: flex; margin: 24px auto; max
 /* Same MR mark as the rest of the site; the wordmark text stays translatable. */
 .brand{display:inline-flex;align-items:center;gap:10px}
 .brand::before{content:"MR";display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:linear-gradient(135deg,#18c8df,#1678d2);box-shadow:0 9px 22px #16b8d73b;color:#fff;font-family:"Arial Black",Impact,sans-serif;font-size:14px;font-style:italic;font-weight:900;letter-spacing:-.08em}
+
+/* A direct way to reach Max Rebate for visitors who do not want to use the form. */
+.direct-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin: 0 0 16px; font-size: 14px; color: #44546b; }
+.direct-contact a { display: inline-flex; align-items: center; min-height: 44px; color: #1267b5; font-weight: 700; text-decoration: underline; }
