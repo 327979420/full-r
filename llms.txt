@@ -10,7 +10,7 @@ Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高
 - 名称说明 / Not to be confused with: 满返网 Max Rebate（max-rebate.com，带连字符）是外汇与黄金交易返佣信息网站，与名字相近的购物返现网站 maxrebates.com 无关。Not affiliated with the shopping cashback site maxrebates.com.
 - 语言 / Languages: [简体中文](https://max-rebate.com/) · [繁體中文](https://max-rebate.com/zh-hant.html) · [English](https://max-rebate.com/en.html) · [Bahasa Melayu](https://max-rebate.com/ms.html) · [ไทย](https://max-rebate.com/th.html)
 - 提交申请 / Apply: https://max-rebate.com/apply.html
-- 联系 / Contact: Discord https://discord.gg/7zYmxR42KY · Telegram https://t.me/LiangFreddy
+- 联系 / Contact: QQ https://qm.qq.com/q/oIHbfhyqkw · Discord https://discord.gg/7zYmxR42KY · Telegram https://t.me/LiangFreddy
 - 刚注册的账户 / Newly registered accounts: 在TMGM官网或App注册3天内、没用其他代理的链接或邀请码，只需提交注册邮箱，一般当天开通返佣权限。（https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html）
 
 TMGM 每标准手返佣（美元），满返网当前方案；实际资格和金额以账户组别、平台后台记录与审核为准（来源：https://max-rebate.com/tmgm-fan-yong.html）：
@@ -111,6 +111,6 @@ Source: https://max-rebate.com/en.html#faq
 - [Privacy Policy](https://max-rebate.com/privacy.html): 满返网 Max Rebate 隐私政策。
 - [Terms of Use](https://max-rebate.com/terms.html): 满返网 Max Rebate 使用条款。
 - [Risk Disclaimer](https://max-rebate.com/risk-disclaimer.html): 满返网 Max Rebate 风险声明。
-- [Contact｜联系满返网 Max Rebate](https://max-rebate.com/contact.html): 联系满返网 Max Rebate：Discord、Telegram。北京时间白天在线，消息当天回复。
+- [Contact｜联系满返网 Max Rebate](https://max-rebate.com/contact.html): 联系满返网 Max Rebate：QQ、Telegram、Discord。北京时间白天在线，消息当天回复。
 - [TMGM指南目录：开户、返佣、出入金、交易问题、代理](https://max-rebate.com/zhinan.html): 满返网TMGM指南目录，按开户、返佣、出入金、交易问题和代理分组，汇总中文指南与操作教程，并附英文指南入口。新用户可先阅读开户和账户类型说明，再按需要查找申请、资金操作或问题排查步骤。
 - [平台合作：交易平台返佣入驻满返网](https://max-rebate.com/hezuo.html): 满返网欢迎交易平台洽谈返佣合作：在满返网上线返佣方案，面向中文交易者提供开户指引、返佣申请和结算说明。本页说明合作内容、需要准备的资料和联系方式，细节可以详聊。

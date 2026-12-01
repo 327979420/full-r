@@ -30,7 +30,7 @@ const T = {
     "choiceLabel": "选择申请类型",
     "withinHint": "从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。",
     "emailHint": "填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。",
-    "reachableHint": "若选「否」，提交后请通过 Discord 或 Telegram 联系满返网，并提供申请编号。",
+    "reachableHint": "若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。",
     "errorRef": "查询编号：",
     "errorContact": "联系满返网",
     "required": "请选择或填写此项。",
@@ -69,7 +69,7 @@ const T = {
     "choiceLabel": "選擇申請類型",
     "withinHint": "從完成平台註冊的那一刻起算。超過 3 天也可以提交，請選「否」。",
     "emailHint": "填寫註冊 TMGM 時使用的電郵，核查結果會寄到此電郵。",
-    "reachableHint": "若選「否」，提交後請透過 Discord 或 Telegram 聯絡滿返網，並提供申請編號。",
+    "reachableHint": "若選「否」，提交後請透過 QQ、Telegram 或 Discord 聯絡滿返網，並提供申請編號。",
     "errorRef": "查詢編號：",
     "errorContact": "聯絡滿返網",
     "required": "請選擇或填寫此項。",
@@ -108,7 +108,7 @@ const T = {
     "choiceLabel": "Choose application type",
     "withinHint": "Count from the moment platform registration was completed. More than 3 days ago? Select No; you can still submit.",
     "emailHint": "Use the email registered with TMGM. The review result will be sent to this address.",
-    "reachableHint": "If No, contact Max Rebate via Discord or Telegram after submission and provide the application reference.",
+    "reachableHint": "If No, contact Max Rebate via QQ, Telegram or Discord after submission and provide the application reference.",
     "errorRef": "Enquiry reference:",
     "errorContact": "Contact Max Rebate",
     "required": "Complete or select this field.",
@@ -147,7 +147,7 @@ const T = {
     "choiceLabel": "Pilih jenis permohonan",
     "withinHint": "Kira dari saat pendaftaran platform selesai. Lebih daripada 3 hari? Pilih Tidak; permohonan masih boleh dihantar.",
     "emailHint": "Gunakan e-mel yang didaftarkan dengan TMGM. Keputusan semakan akan dihantar ke alamat ini.",
-    "reachableHint": "Jika Tidak, hubungi Max Rebate melalui Discord atau Telegram selepas penghantaran dan berikan nombor rujukan.",
+    "reachableHint": "Jika Tidak, hubungi Max Rebate melalui QQ, Telegram atau Discord selepas penghantaran dan berikan nombor rujukan.",
     "errorRef": "Rujukan pertanyaan:",
     "errorContact": "Hubungi Max Rebate",
     "required": "Lengkapkan atau pilih medan ini.",
@@ -186,7 +186,7 @@ const T = {
     "choiceLabel": "เลือกประเภทใบสมัคร",
     "withinHint": "นับจากเวลาที่ลงทะเบียนกับแพลตฟอร์มเสร็จ หากเกิน 3 วัน ให้เลือกไม่ใช่และยังส่งใบสมัครได้",
     "emailHint": "ใช้อีเมลที่ลงทะเบียนกับ TMGM ผลการตรวจสอบจะส่งไปยังอีเมลนี้",
-    "reachableHint": "หากเลือกไม่ใช่ ให้ติดต่อ Max Rebate ผ่าน Discord หรือ Telegram หลังส่งใบสมัคร พร้อมแจ้งหมายเลขอ้างอิง",
+    "reachableHint": "หากเลือกไม่ใช่ ให้ติดต่อ Max Rebate ผ่าน QQ, Telegram หรือ Discord หลังส่งใบสมัคร พร้อมแจ้งหมายเลขอ้างอิง",
     "errorRef": "หมายเลขอ้างอิงสำหรับสอบถาม:",
     "errorContact": "ติดต่อ Max Rebate",
     "required": "กรอกหรือเลือกช่องนี้",
@@ -287,15 +287,19 @@ form.addEventListener('submit', async event => {
   submit.disabled = language.disabled = true;
   form.setAttribute('aria-busy', 'true');
   submit.textContent = t.submitting;
+  let failure = 'network';
   try {
     const response = await fetch(FORM_ENDPOINT, {
       method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify(data)
     });
+    failure = response.ok ? 'rejected' : 'http_' + response.status;
     const payload = await response.json().catch(() => ({}));
     if (!response.ok || payload.success === false || payload.success === 'false') throw new Error('submit failed');
     try { sessionStorage.setItem('lastApplication', JSON.stringify({id, type: kind, lang: locale})); } catch (_) {}
     window.location.href = 'success.html?ref=' + encodeURIComponent(id) + '&type=' + encodeURIComponent(kind) + '&lang=' + encodeURIComponent(locale);
   } catch (_) {
+    // Reason category and page language only; nothing the visitor typed or chose is sent.
+    try { window.posthog?.capture?.('application_submit_failed', {reason: failure, site_language: locale}); } catch (_) {}
     get('failedRef').textContent = id;
     result.hidden = false;
     result.focus();
