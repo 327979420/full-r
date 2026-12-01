@@ -118,3 +118,9 @@
 @media (prefers-reduced-motion: reduce) {
   .contact-widget *, .channel-card * { scroll-behavior: auto; transition: none; }
 }
+/* QQ: full-width card with a scannable code (dark tile, as issued by QQ). */
+.channel-card--qq { --channel: #1267b5; grid-column: 1 / -1; grid-template-columns: 240px minmax(0, 1fr) !important; }
+.channel-card--qq .channel-art { background: #26262b; min-height: 0 !important; padding: 12px; }
+.channel-card--qq .channel-art img { width: 100%; max-width: 216px; height: auto; filter: none; }
+.contact-badge { display: grid; place-items: center; flex: 0 0 32px !important; height: 32px; border-radius: 9px; background: #1267b5; color: #fff; font-size: 13px; font-weight: 800; }
+@media (max-width: 600px) { .channel-card--qq { grid-template-columns: 1fr !important; } .channel-card--qq .channel-content { padding: 20px 18px; } .channel-card--qq .channel-art img { max-width: 200px; } }

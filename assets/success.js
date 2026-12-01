@@ -20,7 +20,7 @@ const T = {
     "warning": "未确认协议，返佣或Introducing Broker权限将无法正式生效。",
     "contactBtn": "联系工作人员",
     "homeBtn": "返回首页",
-    "foot": "如登录后没有看到协议，请通过网站内的Discord或Telegram联系工作人员。满返网不会索取密码、验证码或银行卡资料。",
+    "foot": "如登录后没有看到协议，请通过网站内的QQ、Telegram或Discord联系工作人员。满返网不会索取密码、验证码或银行卡资料。",
     "languageLabel": "选择语言"
   },
   "zh-TW": {
@@ -42,7 +42,7 @@ const T = {
     "warning": "未確認協議，返佣或Introducing Broker權限將無法正式生效。",
     "contactBtn": "聯絡工作人員",
     "homeBtn": "返回首頁",
-    "foot": "如登入後沒有看到協議，請透過網站內的Discord或Telegram聯絡工作人員。滿返網不會索取密碼、驗證碼或銀行卡資料。",
+    "foot": "如登入後沒有看到協議，請透過網站內的QQ、Telegram或Discord聯絡工作人員。滿返網不會索取密碼、驗證碼或銀行卡資料。",
     "languageLabel": "選擇語言"
   },
   "en": {
@@ -64,7 +64,7 @@ const T = {
     "warning": "Without agreement confirmation, the rebate or Introducing Broker permission cannot take effect.",
     "contactBtn": "Contact staff",
     "homeBtn": "Back to homepage",
-    "foot": "If no agreement appears after login, contact staff through the Discord or Telegram options on the website. Max Rebate never asks for passwords, verification codes or bank card details.",
+    "foot": "If no agreement appears after login, contact staff through the QQ, Telegram or Discord options on the website. Max Rebate never asks for passwords, verification codes or bank card details.",
     "languageLabel": "Choose language"
   },
   "ms": {
@@ -86,7 +86,7 @@ const T = {
     "warning": "Tanpa pengesahan perjanjian, kebenaran rebat atau Introducing Broker tidak akan berkuat kuasa.",
     "contactBtn": "Hubungi kakitangan",
     "homeBtn": "Kembali ke laman utama",
-    "foot": "Jika perjanjian tidak muncul selepas log masuk, hubungi kakitangan melalui Discord atau Telegram di laman web. Max Rebate tidak akan meminta kata laluan, kod pengesahan atau butiran kad bank.",
+    "foot": "Jika perjanjian tidak muncul selepas log masuk, hubungi kakitangan melalui QQ, Telegram atau Discord di laman web. Max Rebate tidak akan meminta kata laluan, kod pengesahan atau butiran kad bank.",
     "languageLabel": "Pilih bahasa"
   },
   "th": {
@@ -108,7 +108,7 @@ const T = {
     "warning": "หากไม่ยืนยันข้อตกลง สิทธิ์รีเบตหรือ Introducing Broker จะยังไม่เริ่มใช้งาน",
     "contactBtn": "ติดต่อเจ้าหน้าที่",
     "homeBtn": "กลับหน้าแรก",
-    "foot": "หากเข้าสู่ระบบแล้วไม่พบข้อตกลง โปรดติดต่อเจ้าหน้าที่ผ่าน Discord หรือ Telegram ที่ระบุไว้ในเว็บไซต์ Max Rebate จะไม่ขอรหัสผ่าน รหัสยืนยัน หรือข้อมูลบัตรธนาคาร",
+    "foot": "หากเข้าสู่ระบบแล้วไม่พบข้อตกลง โปรดติดต่อเจ้าหน้าที่ผ่าน QQ, Telegram หรือ Discord ที่ระบุไว้ในเว็บไซต์ Max Rebate จะไม่ขอรหัสผ่าน รหัสยืนยัน หรือข้อมูลบัตรธนาคาร",
     "languageLabel": "เลือกภาษา"
   }
 };
