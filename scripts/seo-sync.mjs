@@ -262,7 +262,7 @@ llmsLines.push(`- 网站 / Website: ${SITE}/ — ${organization.alternateName.jo
 if (organization.disambiguatingDescription) llmsLines.push(`- 名称说明 / Not to be confused with: ${organization.disambiguatingDescription}`);
 if (languages.length) llmsLines.push(`- 语言 / Languages: ${languages.join(" · ")}`);
 llmsLines.push(`- 提交申请 / Apply: ${SITE}/apply.html`);
-llmsLines.push(`- 联系 / Contact: QQ ${contacts.qq} · QQ 群 / QQ group ${contacts.qqGroup} · Discord ${contacts.discord} · Telegram ${contacts.telegram}`);
+llmsLines.push(`- 联系 / Contact: QQ 群 / QQ group ${contacts.qq} · Discord ${contacts.discord} · Telegram ${contacts.telegram}`);
 const newAccountPage = "tmgm-zhu-ce-hou-fan-yong.html";
 const newAccount = faqText(
   attr(attr(await readFile(path.join(root, newAccountPage), "utf8").catch(() => ""), /<section class="card answer" id="answer">([\s\S]*?)<\/section>/i), /<p>([\s\S]*?)<\/p>/i)
