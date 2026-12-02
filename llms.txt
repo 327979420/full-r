@@ -55,7 +55,7 @@ Source: https://max-rebate.com/en.html#faq
 
 ## 指南 / Guides
 
-- [TMGM返佣申请｜返佣标准、结算方式和常见问题](https://max-rebate.com/tmgm-fan-yong.html): TMGM返佣申请指南：了解TMGM账户类型、返佣计算、结算与到账规则、新老账户区别、TMGM代理与IB合作关系及申请步骤。
+- [TMGM返佣标准（2026）：黄金每手最高20美元，次日到账](https://max-rebate.com/tmgm-fan-yong.html): TMGM返佣标准2026：满返网方案STD账户黄金每手20美元、外汇10美元，按已平仓标准手每天结算，次日打入MT4/MT5交易账户。官网注册3天内只需注册邮箱，一般当天开通。
 - [TMGM代理申请｜IB权限、开户链接与代理返佣说明](https://max-rebate.com/tmgm-dai-li.html): TMGM代理与IB合作说明：了解代理权限、专属开户链接、邀请码、代理返佣计算逻辑、客户交易量关系及申请流程。满返网为独立服务网站，并非TMGM官方网站。
 - [TMGM开户链接｜开户注册与返佣绑定教程](https://max-rebate.com/tmgm-kai-hu.html): 通过TMGM开户链接完成注册、身份认证和交易账户开通，并了解返佣绑定、新老账户区别及开户安全注意事项。独立客户服务网站，非TMGM官网。
 - [TMGM满返是什么？满返标准与申请流程](https://max-rebate.com/tmgm-man-fan.html): 了解TMGM满返的含义、适用账户、返佣计算、申请条件、到账方式及老账户处理流程。满返网为独立客户服务网站，并非TMGM官方网站。
