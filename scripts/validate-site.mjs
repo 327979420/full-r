@@ -142,7 +142,8 @@ const configOnlyValues = [
   "qm.qq.com/q/",
   "u.wechat.com/",
   "discord.gg/",
-  "t.me/LiangFreddy"
+  "t.me/LiangFreddy",
+  "t.me/+"
 ];
 for (const file of [...htmlFiles, ...(await readdir(path.join(root, "assets"))).filter((name) => name.endsWith(".js")).map((name) => `assets/${name}`)]) {
   if (file === "assets/site-config.js") continue;
