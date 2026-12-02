@@ -5,8 +5,7 @@
     referralUrl: "https://portal.tminvgain.com/register?sales=NjAwM19GcmVkZHlMaWFuZw==&language=zh-Hans",
     applicationEndpoint: "https://formsubmit.co/ajax/f774839241@gmail.com",
     contacts: Object.freeze({
-      qq: "https://qm.qq.com/q/oIHbfhyqkw",
-      qqGroup: "https://qm.qq.com/q/MsolHlVCMu",
+      qq: "https://qm.qq.com/q/MsolHlVCMu",
       discord: "https://discord.gg/7zYmxR42KY",
       telegram: "https://t.me/+uAgp3QwxisMyOWE9"
     }),

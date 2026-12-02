@@ -25,3 +25,9 @@
  .has-mobile-actions .mr-chat-panel{bottom:calc(76px + env(safe-area-inset-bottom));height:min(580px,calc(100dvh - 92px - env(safe-area-inset-bottom)))}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Partner page: QQ group code beside the contact text. */
+.partner-qr { display: flex; gap: 22px; align-items: center; }
+.partner-qr > img { flex: 0 0 auto; width: 168px; height: auto; padding: 10px; border-radius: 14px; background: #26262b; }
+.partner-qr p { margin-top: 0; }
+@media (max-width: 600px) { .partner-qr { flex-direction: column; align-items: flex-start; } .partner-qr > img { width: 160px; } }
