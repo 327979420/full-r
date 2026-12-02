@@ -6,8 +6,9 @@
     applicationEndpoint: "https://formsubmit.co/ajax/f774839241@gmail.com",
     contacts: Object.freeze({
       qq: "https://qm.qq.com/q/oIHbfhyqkw",
+      qqGroup: "https://qm.qq.com/q/MsolHlVCMu",
       discord: "https://discord.gg/7zYmxR42KY",
-      telegram: "https://t.me/LiangFreddy"
+      telegram: "https://t.me/+uAgp3QwxisMyOWE9"
     }),
     rebateAccounts: Object.freeze({
       STD: Object.freeze({ min: 20, max: 20, fee: null }),
