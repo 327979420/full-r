@@ -478,3 +478,12 @@ html { scroll-padding-top: 150px; scroll-padding-bottom: 140px; }
 }
 .path-card a.open-hint { margin-top: 10px; min-height: 0; padding: 4px 0; border: 0; color: #526178; font-size: 13px; font-weight: 500; line-height: 1.55; text-decoration: underline; text-underline-offset: 3px; }
 .floating-open small { display: block; margin-top: 2px; font-size: 11px; font-weight: 600; }
+
+/* Exness rebate entry under the TMGM rebate table */
+.exness-strip{display:flex;align-items:center;gap:14px;margin-top:18px;padding:14px 16px;border:1px solid #ffffff2e;border-radius:14px;background:#ffffff0f;color:#fff;transition:background .18s}
+.exness-strip:hover,.exness-strip:focus-visible{background:#ffffff1c}
+.exness-strip-text{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.exness-strip-text strong{font-size:17px}
+.exness-strip-text span{color:#cbdcf4;font-size:14px}
+.exness-strip-cta{white-space:nowrap;color:#7ee7f5;font-weight:900;font-size:14px}
+@media (max-width:600px){.exness-strip{flex-wrap:wrap;align-items:flex-start}.exness-strip-cta{width:100%}}

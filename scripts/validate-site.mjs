@@ -138,6 +138,7 @@ for (const file of ["index.html", "apply.html", "success.html"]) {
 
 const configOnlyValues = [
   "portal.tminvgain.com/register",
+  "toexness.com/a/",
   "formsubmit.co/ajax",
   "qm.qq.com/q/",
   "u.wechat.com/",
