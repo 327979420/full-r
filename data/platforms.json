@@ -1,0 +1,41 @@
+{
+  "_readme": "Platform registry. scripts/build-platforms.mjs renders the cards and comparison on fan-yong-ping-tai.html from this file. Only status \"live\" is shown. Steps to add a platform: docs/ADD-PLATFORM.md.",
+  "platforms": [
+    {
+      "id": "tmgm",
+      "name": "TMGM",
+      "status": "live",
+      "page": "tmgm-fan-yong.html",
+      "logo": { "src": "assets/tmgm-official.png", "width": 343, "height": 66, "dark": false },
+      "rate": { "value": "$20", "unit": "/ 手", "note": "黄金 · STD 账户" },
+      "facts": {
+        "method": "每标准手固定美元",
+        "payout": "每天结算，次日打入交易账户",
+        "join": "新开户，或官网注册 3 天内提交注册邮箱",
+        "existing": "注册超过 3 天的，提交申请后按账户情况处理"
+      }
+    },
+    {
+      "id": "exness",
+      "name": "Exness",
+      "status": "live",
+      "page": "exness-fan-yong.html",
+      "logo": { "src": "assets/exness-official.png", "width": 420, "height": 73, "dark": true },
+      "rate": { "value": "20%", "unit": "点差", "note": "标准账户 · Pro 14%" },
+      "facts": {
+        "method": "点差的百分比",
+        "payout": "Exness 返佣系统每天自动发放",
+        "join": "用链接或邀请码 j86d2caquu 开户",
+        "existing": "找 Exness 客服换合作伙伴，再新开交易账户"
+      }
+    },
+    { "id": "ecmarkets", "name": "EC Markets", "status": "planned" },
+    { "id": "icmarkets", "name": "IC Markets", "status": "planned" }
+  ],
+  "factLabels": {
+    "method": "返佣方式",
+    "payout": "到账",
+    "join": "怎么拿",
+    "existing": "已有账户"
+  }
+}
