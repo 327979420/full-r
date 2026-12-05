@@ -114,8 +114,12 @@
       const where = placement(link);
       const label = (link.innerText || link.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
 
+      if (link.dataset.referral) {
+        ph.capture("open_account_clicked", { broker: link.dataset.referral, placement: where, label });
+        return;
+      }
       if (link.classList.contains("referral") || url.hostname === "portal.tminvgain.com") {
-        ph.capture("open_account_clicked", { placement: where, label });
+        ph.capture("open_account_clicked", { broker: "tmgm", placement: where, label });
         return;
       }
       const channel = contactChannel(link, url);

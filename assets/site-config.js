@@ -3,6 +3,9 @@
 
   window.MAX_REBATE_CONFIG = Object.freeze({
     referralUrl: "https://portal.tminvgain.com/register?sales=NjAwM19GcmVkZHlMaWFuZw==&language=zh-Hans",
+    referrals: Object.freeze({
+      exness: "https://one.toexness.com/a/j86d2caquu"
+    }),
     applicationEndpoint: "https://formsubmit.co/ajax/f774839241@gmail.com",
     contacts: Object.freeze({
       qq: "https://qm.qq.com/q/MsolHlVCMu",
