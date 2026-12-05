@@ -53,9 +53,9 @@
 .tabs-list button[aria-selected="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 4px #061a4422}
 .tabs-list button:focus-visible{outline:3px solid #117bb5;outline-offset:2px}
 .tab-panel[hidden]{display:none}
-.steps{counter-reset:step;list-style:none;padding:0;margin:0 0 14px;display:grid;gap:10px}
-.steps li{counter-increment:step;position:relative;padding:2px 0 2px 42px;min-height:30px}
-.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:800}
+.card .steps{counter-reset:step;list-style:none;padding:0;margin:0 0 14px;display:grid;gap:12px}
+.card .steps li{counter-increment:step;position:relative;margin:0;padding:1px 0 1px 42px;min-height:30px}
+.card .steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:800}
 .code-chip{display:inline-flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border:1px dashed #8fb3d6;border-radius:10px;background:#f7fbff;font-weight:800}
 .code-chip code{font-size:18px;letter-spacing:.04em;color:var(--navy)}
 .code-chip button{min-height:36px;padding:6px 12px;border:0;border-radius:7px;background:var(--navy);color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
