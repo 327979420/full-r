@@ -173,6 +173,8 @@
     "recommendedPath": "Recommended route",
     "pathFlow": "Register → platform review → trade → receive rebates",
     "pathSafety": "You complete the process yourself. Max Rebate never requests passwords, codes or bank-card details.",
+    "videoTitle": "1-minute walkthrough (in Chinese)",
+    "videoNote": "A real demo of the site: pick a platform, register through the link or submit an application, then trade as usual.",
     "lotWord": "lot",
     "accounts": {
       "STD": "STD · Standard · $20/lot",
@@ -375,6 +377,8 @@
     "recommendedPath": "推荐路径",
     "pathFlow": "开户注册 → 平台审核 → 开始交易 → 获得返佣",
     "pathSafety": "整个过程由你本人完成，满返网不会索取密码、验证码或银行卡资料。",
+    "videoTitle": "1 分钟实操：两步拿返佣",
+    "videoNote": "真实网站演示：选平台 → 用链接注册，或提交申请 → 照常交易，每天返佣。",
     "lotWord": "手",
     "accounts": {
       "STD": "STD · 标准账户 · $20/手",
@@ -577,6 +581,8 @@
     "recommendedPath": "推薦路徑",
     "pathFlow": "開戶註冊 → 平台審核 → 開始交易 → 獲得返佣",
     "pathSafety": "整個過程由你本人完成，滿返網不會索取密碼、驗證碼或銀行卡資料。",
+    "videoTitle": "1 分鐘實操：兩步拿返佣",
+    "videoNote": "真實網站示範：選平台 → 用連結註冊，或提交申請 → 照常交易，每天返佣。",
     "lotWord": "手",
     "accounts": {
       "STD": "STD · 標準帳戶 · $20/手",
@@ -779,6 +785,8 @@
     "recommendedPath": "Laluan disyorkan",
     "pathFlow": "Daftar → semakan platform → berdagang → terima rebat",
     "pathSafety": "Anda melengkapkan proses sendiri. Max Rebate tidak meminta kata laluan, kod atau butiran kad.",
+    "videoTitle": "Panduan 1 minit (bahasa Cina)",
+    "videoNote": "Demo sebenar laman ini: pilih platform, daftar melalui pautan atau hantar permohonan, kemudian berdagang seperti biasa.",
     "lotWord": "lot",
     "accounts": {
       "STD": "STD · Standard · $20/lot",
@@ -981,6 +989,8 @@
     "recommendedPath": "เส้นทางแนะนำ",
     "pathFlow": "ลงทะเบียน → ตรวจสอบ → เทรด → รับรีเบต",
     "pathSafety": "คุณดำเนินการด้วยตนเอง Max Rebate ไม่ขอรหัสผ่าน รหัสยืนยัน หรือข้อมูลบัตรธนาคาร",
+    "videoTitle": "สาธิต 1 นาที (ภาษาจีน)",
+    "videoNote": "สาธิตการใช้เว็บไซต์จริง: เลือกแพลตฟอร์ม สมัครผ่านลิงก์หรือส่งคำขอ แล้วเทรดตามปกติ",
     "lotWord": "ล็อต",
     "accounts": {
       "STD": "STD · Standard · $20/ล็อต",

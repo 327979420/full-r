@@ -46,6 +46,8 @@ function setTag(html, re, replacement, label) {
 }
 
 function setHead(html, locale) {
+  // Chinese-only content (the Mandarin walkthrough video) is kept on zh-CN and zh-TW pages only.
+  if (!locale.key.startsWith("zh")) html = html.replace(/<!--zh-only-->[\s\S]*?<!--\/zh-only-->\n?/g, "");
   const t = T[locale.key];
   const url = urlOf(locale.file);
   html = setTag(html, /<html\b[^>]*>/i, `<html lang="${locale.htmlLang}" data-page-lang="${locale.key}">`, "<html>");
