@@ -173,7 +173,7 @@
     "recommendedPath": "Recommended route",
     "pathFlow": "Register → platform review → trade → receive rebates",
     "pathSafety": "You complete the process yourself. Max Rebate never requests passwords, codes or bank-card details.",
-    "videoTitle": "1-minute walkthrough (in Chinese)",
+    "videoTitle": "1-minute walkthrough",
     "videoNote": "A real demo of the site: pick a platform, register through the link or submit an application, then trade as usual.",
     "lotWord": "lot",
     "accounts": {
@@ -785,7 +785,7 @@
     "recommendedPath": "Laluan disyorkan",
     "pathFlow": "Daftar → semakan platform → berdagang → terima rebat",
     "pathSafety": "Anda melengkapkan proses sendiri. Max Rebate tidak meminta kata laluan, kod atau butiran kad.",
-    "videoTitle": "Panduan 1 minit (bahasa Cina)",
+    "videoTitle": "Panduan 1 minit (bahasa Inggeris)",
     "videoNote": "Demo sebenar laman ini: pilih platform, daftar melalui pautan atau hantar permohonan, kemudian berdagang seperti biasa.",
     "lotWord": "lot",
     "accounts": {
@@ -989,7 +989,7 @@
     "recommendedPath": "เส้นทางแนะนำ",
     "pathFlow": "ลงทะเบียน → ตรวจสอบ → เทรด → รับรีเบต",
     "pathSafety": "คุณดำเนินการด้วยตนเอง Max Rebate ไม่ขอรหัสผ่าน รหัสยืนยัน หรือข้อมูลบัตรธนาคาร",
-    "videoTitle": "สาธิต 1 นาที (ภาษาจีน)",
+    "videoTitle": "สาธิต 1 นาที (ภาษาอังกฤษ)",
     "videoNote": "สาธิตการใช้เว็บไซต์จริง: เลือกแพลตฟอร์ม สมัครผ่านลิงก์หรือส่งคำขอ แล้วเทรดตามปกติ",
     "lotWord": "ล็อต",
     "accounts": {
