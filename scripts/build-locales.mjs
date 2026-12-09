@@ -46,6 +46,15 @@ function setTag(html, re, replacement, label) {
 }
 
 function setHead(html, locale) {
+  // Walkthrough videos: the Mandarin one is kept on zh-CN and zh-TW pages only. The English one sits
+  // in index.html inside <!--non-zh:…:non-zh--> comments (inert on the Chinese homepage) and is unwrapped
+  // on every other language page. index.html is the source, so it keeps them.
+  if (locale.key.startsWith("zh")) {
+    if (locale.file !== "index.html") html = html.replace(/<!--non-zh:[\s\S]*?:non-zh-->\n?/g, "");
+  } else {
+    html = html.replace(/<!--zh-only-->[\s\S]*?<!--\/zh-only-->\n?/g, "");
+    html = html.replace(/<!--non-zh:([\s\S]*?):non-zh-->/g, "$1");
+  }
   const t = T[locale.key];
   const url = urlOf(locale.file);
   html = setTag(html, /<html\b[^>]*>/i, `<html lang="${locale.htmlLang}" data-page-lang="${locale.key}">`, "<html>");

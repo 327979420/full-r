@@ -2,7 +2,7 @@
 
 > 独立的外汇与黄金交易返佣信息服务网站，提供TMGM、Exness等平台的返佣与Introducing Broker合作信息，并非任何交易平台的官方网站。
 
-Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，次日到交易账户。
+Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，下一个工作日到交易账户。
 
 ## 关键事实 / Key facts
 
@@ -28,7 +28,7 @@ Source: https://max-rebate.com/#faq
 - **返佣会影响点差或交易条件吗？** 按满返网当前方案，不因为返佣服务额外加点差；实际交易条件仍由平台、账户组别和市场环境决定。
 - **“100% 返佣”是什么意思？** 指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。
 - **已有 TMGM 账户还能申请吗？** 可以先提交查询。能否调整归属、转组或开启返佣，需要按平台规则人工确认。
-- **返佣什么时候到账？** 返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。
+- **返佣什么时候到账？** 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。
 - **网站会要求交易密码吗？** 不会。不要提交交易密码、投资者密码、验证码、银行卡密码或证件图片。
 - **返佣是不是稳赚？** 不是。返佣只能抵减部分符合条件的交易成本，不降低市场风险，也不保证盈利。
 - **代理有什么权限？** 代理权限开通后，可以获得专属开户链接和邀请码用于展业。
@@ -40,22 +40,22 @@ Source: https://max-rebate.com/en.html#faq
 - **Does the rebate change spreads or trading conditions?** Under the current Max Rebate plan, the rebate service does not add a spread markup. Actual conditions still depend on the platform, account group and market.
 - **What does “100% rebate” mean?** Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded.
 - **Can an existing TMGM account apply?** You can request a review. Attribution or group changes remain subject to platform rules.
-- **When is the rebate credited?** Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day.
+- **When is the rebate credited?** Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day.
 - **Will the site ask for trading passwords?** No. Never send passwords, verification codes, card passwords or identity-document images.
 - **Does a rebate guarantee profit?** No. A rebate may reduce eligible costs but does not reduce market risk or guarantee profit.
 - **What permissions does an agent receive?** Once agent access is activated, the agent can receive a dedicated account-opening link and invitation code for business development.
 
 ## 首页与语言版本 / Homepage and languages
 
-- [TMGM 返佣最高 $20/手·100% 返还](https://max-rebate.com/): Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，次日到交易账户。
-- [TMGM 返佣最高 $20/手·100% 返還](https://max-rebate.com/zh-hant.html): Max Rebate 滿返網提供獨立的 TMGM 返佣服務：標準帳戶黃金最高 $20/手，合資格返佣 100% 返還，每天結算，次日到交易帳戶。
-- [TMGM Rebate up to $20/lot, 100% Returned](https://max-rebate.com/en.html): Max Rebate is an independent TMGM rebate service: up to $20 per lot on Standard-account gold, 100% of the eligible rebate returned, settled daily and credited to the trading account the next day.
-- [Rebat TMGM sehingga $20/lot, 100% dipulangkan](https://max-rebate.com/ms.html): Max Rebate ialah perkhidmatan rebat TMGM yang bebas: sehingga $20 setiap lot untuk emas akaun Standard, 100% rebat layak dipulangkan, diselesaikan setiap hari dan dikreditkan ke akaun dagangan pada hari berikutnya.
-- [รีเบต (เงินคืน) TMGM สูงสุด $20/ล็อต คืน 100%](https://max-rebate.com/th.html): Max Rebate บริการรีเบต (เงินคืนค่าคอมมิชชัน) TMGM อิสระ: ทองคำบัญชี Standard สูงสุด $20 ต่อล็อต คืนรีเบตที่มีสิทธิ์ 100% จ่ายทุกวัน เข้าบัญชีเทรดในวันถัดไป
+- [TMGM 返佣最高 $20/手·100% 返还](https://max-rebate.com/): Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，下一个工作日到交易账户。
+- [TMGM 返佣最高 $20/手·100% 返還](https://max-rebate.com/zh-hant.html): Max Rebate 滿返網提供獨立的 TMGM 返佣服務：標準帳戶黃金最高 $20/手，合資格返佣 100% 返還，每天結算，下一個工作日到交易帳戶。
+- [TMGM Rebate up to $20/lot, 100% Returned](https://max-rebate.com/en.html): Max Rebate is an independent TMGM rebate service: up to $20 per lot on Standard-account gold, 100% of the eligible rebate returned, settled daily and credited to the trading account the next business day.
+- [Rebat TMGM sehingga $20/lot, 100% dipulangkan](https://max-rebate.com/ms.html): Max Rebate ialah perkhidmatan rebat TMGM yang bebas: sehingga $20 setiap lot untuk emas akaun Standard, 100% rebat layak dipulangkan, diselesaikan setiap hari dan dikreditkan ke akaun dagangan pada hari bekerja berikutnya.
+- [รีเบต (เงินคืน) TMGM สูงสุด $20/ล็อต คืน 100%](https://max-rebate.com/th.html): Max Rebate บริการรีเบต (เงินคืนค่าคอมมิชชัน) TMGM อิสระ: ทองคำบัญชี Standard สูงสุด $20 ต่อล็อต คืนรีเบตที่มีสิทธิ์ 100% จ่ายทุกวัน เข้าบัญชีเทรดในวันทำการถัดไป
 
 ## 指南 / Guides
 
-- [TMGM 返佣标准（2026）：黄金每手最高 20 美元，次日到账](https://max-rebate.com/tmgm-fan-yong.html): TMGM 返佣标准 2026：满返网方案 STD 账户黄金每手 20 美元、外汇 10 美元，按已平仓标准手每天结算，次日打入 MT4/MT5 交易账户。官网注册 3 天内只需注册邮箱，一般当天开通。
+- [TMGM 返佣标准（2026）：黄金每手最高 20 美元，下个工作日到账](https://max-rebate.com/tmgm-fan-yong.html): TMGM 返佣标准 2026：满返网方案 STD 账户黄金每手 20 美元、外汇 10 美元，按已平仓标准手每天结算，下一个工作日打入 MT4/MT5 交易账户。官网注册 3 天内只需注册邮箱，一般当天开通。
 - [TMGM 代理申请｜IB 权限、开户链接与代理返佣说明](https://max-rebate.com/tmgm-dai-li.html): TMGM 代理与 IB 合作说明：了解代理权限、专属开户链接、邀请码、代理返佣计算逻辑、客户交易量关系及申请流程。满返网为独立服务网站，并非 TMGM 官方网站。
 - [TMGM 开户链接｜开户注册与返佣绑定教程](https://max-rebate.com/tmgm-kai-hu.html): 通过 TMGM 开户链接完成注册、身份认证和交易账户开通，并了解返佣绑定、新老账户区别及开户安全注意事项。独立客户服务网站，非 TMGM 官网。
 - [TMGM 满返是什么？满返标准与申请流程](https://max-rebate.com/tmgm-man-fan.html): 了解 TMGM 满返的含义、适用账户、返佣计算、申请条件、到账方式及老账户处理流程。满返网为独立客户服务网站，并非 TMGM 官方网站。
@@ -63,7 +63,7 @@ Source: https://max-rebate.com/en.html#faq
 - [TMGM 黄金返佣指南｜XAUUSD 每手返佣与成本计算](https://max-rebate.com/tmgm-huangjin-fan-yong.html): TMGM 黄金返佣怎么计算？了解 XAUUSD 标准手、账户类型、点差手续费与返佣后的净成本，适合黄金短线和高频交易者参考。
 - [外汇返佣靠谱吗？判断正规返佣平台的 7 项标准](https://max-rebate.com/waihui-fan-yong-kaopu-ma.html): 外汇返佣靠谱吗？从资金安全、开户链接、密码要求、规则透明度、到账记录和风险声明等 7 项标准判断返佣服务是否正规。
 - [已有 TMGM 账户怎么申请返佣？老账户资格查询指南](https://max-rebate.com/tmgm-lao-zhanghu-fan-yong.html): 已有 TMGM 账户还能申请返佣吗？了解老账户代理归属查询、转组限制、所需信息、安全注意事项及无法调整时的处理方式。
-- [返佣是什么？外汇返佣、IB 与每手返佣怎么算](https://max-rebate.com/rebate-ib-guide.html): 返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、次日到账。一篇看懂 IB、返佣和满返。
+- [返佣是什么？外汇返佣、IB 与每手返佣怎么算](https://max-rebate.com/rebate-ib-guide.html): 返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、下一个工作日到账。一篇看懂 IB、返佣和满返。
 - [Trading Rebates Explained: Meaning, IB Rebates &amp; Examples](https://max-rebate.com/rebate-ib-guide-en.html): A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.
 - [黄金（XAUUSD）周三三倍隔夜利息：计息条件与库存费计算](https://max-rebate.com/huangjin-san-bei-ge-ye-li-xi.html): 黄金（XAUUSD）周三一定收三倍隔夜利息吗？解释常见 T+2 交割安排与例外，教你核对合约规格中的计价单位、每日倍率、多空费率和平台换日时间，再用假设数字估算库存费，避免把示例当成实际收费规则。
 - [为什么不同外汇平台的 K 线不一样？报价来源、点差与时区](https://max-rebate.com/waihui-k-xian-bu-yi-yang.html): 不同外汇、黄金平台的 K 线为什么不一样？区分 Bid、Ask 与 Last，核对合约和 K 线时间区间，理解空单止损的触发口径，并按订单记录与历史报价检查差异，避免仅凭截图下结论。
@@ -82,11 +82,11 @@ Source: https://max-rebate.com/en.html#faq
 - [TMGM 滑点和卡盘怎么办？什么情况可以申诉、怎么申诉](https://max-rebate.com/tmgm-hua-dian-shen-su.html): 滑点是成交价和挂单价不一致。CPI、非农等行情急变时的单笔滑点属于市场现象，一般不会补偿；只有平台大范围出现、并确认是平台自身原因的滑点或卡盘，申诉才可能获得处理。附申诉步骤和减少滑点的方法。
 - [TMGM 返佣网站对比：满返网、Cashback Island、TradingFinder 每手返多少](https://max-rebate.com/tmgm-fan-yong-dui-bi.html): 按各站公开页面对比 TMGM 标准账户返佣：满返网外汇每手 10 美元、黄金 20 美元；Cashback Island 外汇 8 美元、黄金 16 美元；TradingFinder 外汇 5 美元、黄金 10 美元（2026 年 10 月 28 日核对）。附选择返佣网站时要核对的 6 件事。
 - [TMGM 官网打不开怎么办？备用地址怎么拿、真假怎么分、交易受不受影响](https://max-rebate.com/tmgm-guanwang-da-bu-kai.html): TMGM 官网或客户门户打不开，多数是大陆网络下地址被替换，换一个最新的备用地址即可。备用地址会不定时更换，本页不列清单，可通过满返网获取最近核对过的地址；另附辨别真假网址的方法。
-- [TMGM 返佣多久到账？每天结算，次日到交易账户](https://max-rebate.com/tmgm-fan-yong-duo-jiu-dao-zhang.html): 满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户，只计已平仓订单。本页说明首次到账前要满足什么、怎么核对金额、没到账先查什么，以及日结、周结、月结的区别。
+- [TMGM 返佣多久到账？下一个工作日到账](https://max-rebate.com/tmgm-fan-yong-duo-jiu-dao-zhang.html): 满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户，只计已平仓订单。本页说明首次到账前要满足什么、怎么核对金额、没到账先查什么，以及日结、周结、月结的区别。
 - [TMGM 能用 EA 吗？剥头皮、对冲和免费 VPS 条件](https://max-rebate.com/tmgm-ea-vps.html): 能。TMGM 官网写明 MT4 支持 EA 自动交易、不限制剥头皮、可以用 EA 对冲。免费 VPS 有条件：已是客户每月交易满 7 手；新客户 Basic 版需入金 3,000 美元、高频版 20,000 美元。另说明 EA 和高频交易为什么更要看每手返佣。核对于 2026-11-02。
 - [TMGM 跟单怎么用？HUBx 主账户和跟单账户设置步骤](https://max-rebate.com/tmgm-gen-dan.html): TMGM 客户可以用 HUBx 跟单：在客户门户申请 HUBx 权限后，交易账户可以做主账户或跟单子账户。跟单方只需提供 MT4 账号和 PIN 码，可设跟单比例、最大手数、最大回撤和可跟品种。本页说明设置步骤、风控选项和注意事项。
 - [黄金大涨大跌时要注意什么：点差、滑点、保证金与杠杆](https://max-rebate.com/huangjin-da-bo-dong.html): 金价短时间大涨大跌时，点差可能扩大，止损可能滑点成交，保证金比例下降更快，平台还可能临时调低杠杆。1 手黄金是 100 盎司，金价每动 1 美元盈亏约 100 美元。交易前先看这几项。
-- [MT4/MT5 交易记录怎么导出：按平仓日核对返佣手数](https://max-rebate.com/jiaoyi-jilu-he-dui-fan-yong.html): 返佣按平仓日每天结算、次日到账。在 MT4/MT5 历史记录里选前一天，把平仓订单的手数加起来，乘以每手返佣标准，就能和到账金额对上。电脑版和手机版的查看、导出步骤都在本页。
+- [MT4/MT5 交易记录怎么导出：按平仓日核对返佣手数](https://max-rebate.com/jiaoyi-jilu-he-dui-fan-yong.html): 返佣按平仓日每天结算、下一个工作日到账。在 MT4/MT5 历史记录里选上一个交易日，把平仓订单的手数加起来，乘以每手返佣标准，就能和到账金额对上。电脑版和手机版的查看、导出步骤都在本页。
 - [1 手是多少：外汇、黄金、原油的 1 点和点值换算](https://max-rebate.com/yi-shou-dian-zhi.html): TMGM 外汇 1 手是 10 万单位基础货币，EURUSD 每动 1 个点 1 手盈亏 10 美元；黄金 1 手 100 盎司，金价动 1 美元盈亏 100 美元；原油 1 手 100 桶。附 0.01 手换算和返佣算法。
 - [爆仓是什么？保证金比例怎么算、怎样避免爆仓](https://max-rebate.com/waihui-bao-cang.html): 爆仓是保证金比例跌到平台强平线，系统自动平仓。保证金比例 = 净值 ÷ 已用保证金 × 100%，在 MT4/MT5“交易”标签页可以随时看。附仓位举例、锁仓风险和新手避免第一次爆仓的清单。
 - [喊单群、带单老师、资金盘怎么识别？7 个危险信号](https://max-rebate.com/han-dan-zi-jin-pan.html): 喊单群、带单老师和资金盘怎么运作，7 个危险信号：陌生人拉群、承诺收益、钱转个人账户、用链接下载 App、提现先交钱。附查牌照、核对网址和被骗后怎么办。
