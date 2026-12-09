@@ -484,9 +484,9 @@
   {
    "url": "https://max-rebate.com/rebate-ib-guide-en.html",
    "lang": "en",
-   "title": "What Is a Trading Rebate? IBs, Forex Rebates & Full Rebates | Max Rebate",
-   "description": "A trading rebate pays back a fixed amount per standard lot traded. TMGM STD rebates at Max Rebate: USD 10 per lot forex, USD 20 per lot gold. How IBs fund rebates, what full rebate means and how to check payments.",
-   "answer": "A trading rebate is a fixed amount paid back to the trader for every standard lot traded, funded by the commission the broker pays the Introducing Broker (IB). On a TMGM STD account, Max Rebate currently returns USD 10 per lot on forex and USD 20 per lot on gold. Eligibility depends on account attribution, product rules and approval. The published table is Max Rebate's own arrangement, not a rate guaranteed to every TMGM account. A rebate does not reimburse every trading cost or guarantee a profit.",
+   "title": "Trading Rebates Explained: Meaning, IB Rebates & Examples | Max Rebate",
+   "description": "A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.",
+   "answer": "A trading rebate is money paid back to a trader for every standard lot traded. It comes from the commission a broker pays an Introducing Broker (IB), who returns part or all of it. Also called a forex rebate or IB rebate. It is paid on winning and losing trades alike. TMGM STD at Max Rebate: USD 10 per lot on forex, USD 20 per lot on gold ( current table ). It lowers trading costs but is not a profit. Eligibility depends on account attribution and approval.",
    "faq": [
     {
      "q": "Does a 100% rebate refund all trading costs?",
@@ -690,9 +690,9 @@
   {
    "url": "https://max-rebate.com/tmgm-deposit-withdrawal-en.html",
    "lang": "en",
-   "title": "TMGM Withdrawal & Deposit Times, Methods and Rules | Max Rebate",
+   "title": "TMGM Withdrawal: How Long It Takes, Methods and Rules | Max Rebate",
    "description": "How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.",
-   "answer": "TMGM deposits by USDT or USDC are usually credited instantly. Withdrawals must go back the way the money came in, and only to an account in your own name. Chinese yuan channels (Jifubao 极付宝, Alipay, WeChat Pay): about 10–15 minutes. Bank wire: about 1–4 business days. USDT withdrawals: usually 30 minutes to 3 hours after approval, more slowly during US trading hours. Minimums: deposits from USD 100 (varies by channel), withdrawals USD 100.",
+   "answer": "TMGM reviews withdrawal requests within 24 hours, weekends included. The money goes back the way it came in, and only to an account in your own name. USDT: usually 30 minutes to 3 hours after approval, slower during US trading hours. Some methods pay only on business days. Minimum withdrawal: USD 100. Common rejections: not withdrawing in proportion to each deposit channel, or margin level at or below 200% (1000% at weekends). Deposits: USDT and USDC usually instant; yuan channels about 10–15 minutes; bank wire about 1–4 business days.",
    "faq": [
     {
      "q": "How long does a TMGM deposit take?",
@@ -1551,8 +1551,8 @@
   {
    "url": "https://max-rebate.com/waihui-jiaoyi-chengben.html",
    "lang": "zh-CN",
-   "title": "外汇交易成本怎么算？点差、手续费、隔夜利息与返佣｜满返网",
-   "description": "外汇交易成本=点差+手续费+隔夜利息+滑点−返佣。拆解每一项怎么算、谁影响最大，并附一笔黄金单的完整成本示例和对比方法。",
+   "title": "外汇交易成本怎么算？一个公式算清点差、手续费、隔夜利息和返佣｜满返网",
+   "description": "净成本 = 点差 + 手续费 + 隔夜利息 + 滑点 − 返佣。附 1 手算例：点差 25 美元、返佣 10 美元，净成本 15 美元；再看 STD 和 RAW07 账户怎么比、短线和波段各该盯哪项成本。",
    "answer": "一笔外汇或黄金单的净交易成本 = 点差 + 手续费 + 隔夜利息 + 滑点 − 返佣。 各项先换成同一货币；隔夜利息和滑点可能有利也可能不利，要保留方向。 STD 账户：不另收手续费，成本在点差里，黄金每手返 20 美元。 RAW07 账户：点差低，黄金每手另收手续费参考 5 美元、返佣 2 美元，手续费部分净约 3 美元。 点差要先在 MT5 按品种规格换算成金额，才能和返佣相减，见 TMGM 账户类型对比 。",
    "faq": [
     {
