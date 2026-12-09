@@ -77,7 +77,7 @@
     },
     {
      "q": "When is the rebate credited?",
-     "a": "Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day."
+     "a": "Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day."
     },
     {
      "q": "Will the site ask for trading passwords?",
@@ -107,7 +107,7 @@
     },
     {
      "q": "返佣什么时候到账？",
-     "a": "返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。"
+     "a": "返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。"
     },
     {
      "q": "网站会要求交易密码吗？",
@@ -137,7 +137,7 @@
    "lang": "zh-CN",
    "title": "提交返佣申请｜满返网 Max Rebate",
    "description": "提交满返网 TMGM 返佣或 Introducing Broker 申请。",
-   "text": "不想填表，或有问题想先问？直接联系满返网： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — Coming soon 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。申请结果和返佣资格以对应平台审核为准。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
+   "text": "不想填表，或有问题想先问？直接联系满返网： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。申请结果和返佣资格以对应平台审核为准。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
   },
   {
    "url": "https://max-rebate.com/contact.html",
@@ -180,7 +180,7 @@
    "lang": "zh-CN",
    "title": "外汇返佣平台：TMGM、Exness 返佣对比与开户｜满返网",
    "description": "满返网支持的外汇返佣平台：TMGM 黄金每手返 20 美元，Exness 标准账户返点差的 20%。代理佣金全部返给客户，一页看清返佣方式、到账时间和开户入口。",
-   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，次日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，次日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的，提交申请后按账户情况处理 找 Exness 客服换合作伙伴，再新开交易账户 金额和规则以各平台后台记录为准。 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
+   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，下一个工作日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，下一个工作日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的，提交申请后按账户情况处理 找 Exness 客服换合作伙伴，再新开交易账户 金额和规则以各平台后台记录为准。 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
   },
   {
    "url": "https://max-rebate.com/forex-spread-widening-en.html",
@@ -338,8 +338,8 @@
    "url": "https://max-rebate.com/jiaoyi-jilu-he-dui-fan-yong.html",
    "lang": "zh-CN",
    "title": "MT4/MT5 交易记录怎么导出：按平仓日核对返佣手数｜满返网",
-   "description": "返佣按平仓日每天结算、次日到账。在 MT4/MT5 历史记录里选前一天，把平仓订单的手数加起来，乘以每手返佣标准，就能和到账金额对上。电脑版和手机版的查看、导出步骤都在本页。",
-   "answer": "在 MT4/MT5 历史记录里选前一天，把已平仓订单的手数加起来，乘以账户和品种的每手返佣标准，再和次日到账的金额对比。 满返网的 TMGM 返佣每天结算，当天平仓订单的返佣次日打入对应的 MT4/MT5 交易账户。 持仓中的订单不计，平仓后才计入。 在哪看：电脑版 MT4“账户历史”；电脑版 MT5“工具箱”里的“历史”；手机版 MT5 底部“历史”标签页。",
+   "description": "返佣按平仓日每天结算、下一个工作日到账。在 MT4/MT5 历史记录里选上一个交易日，把平仓订单的手数加起来，乘以每手返佣标准，就能和到账金额对上。电脑版和手机版的查看、导出步骤都在本页。",
+   "answer": "在 MT4/MT5 历史记录里选上一个交易日，把已平仓订单的手数加起来，乘以账户和品种的每手返佣标准，再和下一个工作日到账的金额对比。 满返网的 TMGM 返佣每天结算，当天平仓订单的返佣下一个工作日打入对应的 MT4/MT5 交易账户。 持仓中的订单不计，平仓后才计入。 在哪看：电脑版 MT4“账户历史”；电脑版 MT5“工具箱”里的“历史”；手机版 MT5 底部“历史”标签页。",
    "faq": [
     {
      "q": "怎么查自己一天平仓了多少手？",
@@ -502,7 +502,7 @@
     },
     {
      "q": "When are TMGM rebates paid at Max Rebate?",
-     "a": "Rebates are settled daily. Rebates for trades closed on one day are credited to the matching MT4/MT5 trading account the next day, subject to platform records and approval."
+     "a": "Rebates are settled daily. Rebates for trades closed on one day are credited to the matching MT4/MT5 trading account the next business day, subject to platform records and approval."
     },
     {
      "q": "Are forex rebate services legit?",
@@ -534,8 +534,8 @@
    "url": "https://max-rebate.com/rebate-ib-guide.html",
    "lang": "zh-CN",
    "title": "返佣是什么？外汇返佣、IB 与每手返佣怎么算｜满返网",
-   "description": "返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、次日到账。一篇看懂 IB、返佣和满返。",
-   "answer": "外汇返佣是 IB 把券商按客户交易手数支付的佣金，按约定比例返还给客户，用来降低交易成本。 例：满返网 TMGM 方案，STD 账户黄金每手返 20 美元，交易 2 手返 40 美元。 每天结算，次日打入交易账户。 前提：账户归属正确、交易符合品种规则并通过审核。 返佣不报销全部交易成本，也不保证盈利。 满返网是独立服务网站，标准为满返网自己的方案，见 当前返佣标准 。",
+   "description": "返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、下一个工作日到账。一篇看懂 IB、返佣和满返。",
+   "answer": "外汇返佣是 IB 把券商按客户交易手数支付的佣金，按约定比例返还给客户，用来降低交易成本。 例：满返网 TMGM 方案，STD 账户黄金每手返 20 美元，交易 2 手返 40 美元。 每天结算，下一个工作日打入交易账户。 前提：账户归属正确、交易符合品种规则并通过审核。 返佣不报销全部交易成本，也不保证盈利。 满返网是独立服务网站，标准为满返网自己的方案，见 当前返佣标准 。",
    "faq": [
     {
      "q": "外汇 IB 和“代理”是一回事吗？",
@@ -842,21 +842,21 @@
   {
    "url": "https://max-rebate.com/tmgm-fan-yong-duo-jiu-dao-zhang.html",
    "lang": "zh-CN",
-   "title": "TMGM 返佣多久到账？每天结算，次日到交易账户｜满返网",
-   "description": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户，只计已平仓订单。本页说明首次到账前要满足什么、怎么核对金额、没到账先查什么，以及日结、周结、月结的区别。",
-   "answer": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。只计已平仓的订单，持仓中的订单平仓后才计入。",
+   "title": "TMGM 返佣多久到账？下一个工作日到账｜满返网",
+   "description": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户，只计已平仓订单。本页说明首次到账前要满足什么、怎么核对金额、没到账先查什么，以及日结、周结、月结的区别。",
+   "answer": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户（周五平仓的，下周一到）。只计已平仓的订单，持仓中的订单平仓后才计入。",
    "faq": [
     {
      "q": "TMGM 返佣多久到账？",
-     "a": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。"
+     "a": "满返网的 TMGM 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。"
     },
     {
      "q": "返佣是自动到账的吗？每次交易都要申请吗？",
-     "a": "不用每次申请。只有第一次需要提交申请，确认账户归属到满返网并开通返佣权限。开通以后返佣每天自动结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。"
+     "a": "不用每次申请。只有第一次需要提交申请，确认账户归属到满返网并开通返佣权限。开通以后返佣每天自动结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。"
     },
     {
      "q": "还没平仓的订单有返佣吗？",
-     "a": "持仓期间不计返佣。订单平仓后才计入，返佣在平仓的次日到账。"
+     "a": "持仓期间不计返佣。订单平仓后才计入，返佣在平仓后的下一个工作日到账。"
     },
     {
      "q": "返佣打到哪个账户？",
@@ -900,13 +900,13 @@
   {
    "url": "https://max-rebate.com/tmgm-fan-yong.html",
    "lang": "zh-CN",
-   "title": "TMGM 返佣标准（2026）：黄金每手最高 20 美元，次日到账｜满返网",
-   "description": "TMGM 返佣标准 2026：满返网方案 STD 账户黄金每手 20 美元、外汇 10 美元，按已平仓标准手每天结算，次日打入 MT4/MT5 交易账户。官网注册 3 天内只需注册邮箱，一般当天开通。",
-   "answer": "TMGM 返佣按合资格的已平仓标准手数计算，每天结算，当天平仓订单的返佣次日打入对应的 MT4/MT5 交易账户。满返网方案下，STD 账户黄金每手返 20 美元、外汇 10 美元。 每标准手返佣（美元） STD PM DC PRO RAW07 黄金 20 15 10 10 2 外汇 10 4 7 2 2 比特币 1.5 1.5 10 1.5 1.5 RAW07 另收手续费。数据来自满返网首页当前返佣表，实际资格和金额以平台后台记录及审核为准。原油、股指、股票等见 其他品种返佣 。",
+   "title": "TMGM 返佣标准（2026）：黄金每手最高 20 美元，下个工作日到账｜满返网",
+   "description": "TMGM 返佣标准 2026：满返网方案 STD 账户黄金每手 20 美元、外汇 10 美元，按已平仓标准手每天结算，下一个工作日打入 MT4/MT5 交易账户。官网注册 3 天内只需注册邮箱，一般当天开通。",
+   "answer": "TMGM 返佣按合资格的已平仓标准手数计算，每天结算，当天平仓订单的返佣下一个工作日打入对应的 MT4/MT5 交易账户。满返网方案下，STD 账户黄金每手返 20 美元、外汇 10 美元。 每标准手返佣（美元） STD PM DC PRO RAW07 黄金 20 15 10 10 2 外汇 10 4 7 2 2 比特币 1.5 1.5 10 1.5 1.5 RAW07 另收手续费。数据来自满返网首页当前返佣表，实际资格和金额以平台后台记录及审核为准。原油、股指、股票等见 其他品种返佣 。",
    "faq": [
     {
      "q": "TMGM 返佣多久到账？",
-     "a": "每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。只计已平仓订单。首次到账前，账户要先开通返佣权限；官网注册 3 天内提交注册邮箱的，一般当天开通。"
+     "a": "每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单。首次到账前，账户要先开通返佣权限；官网注册 3 天内提交注册邮箱的，一般当天开通。"
     },
     {
      "q": "申请 TMGM 返佣需要提供什么？",
@@ -1223,7 +1223,7 @@
    "faq": [
     {
      "q": "TMGM 满返多久到账？",
-     "a": "每天结算：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。前提是账户已完成归属并开启返佣权限，详见 TMGM 返佣多久到账 。"
+     "a": "每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。前提是账户已完成归属并开启返佣权限，详见 TMGM 返佣多久到账 。"
     },
     {
      "q": "老账户一定可以转成满返账户吗？",
@@ -1318,7 +1318,7 @@
     },
     {
      "q": "How long does it take to switch on rebates after I submit my email?",
-     "a": "Usually the same day. Max Rebate emails the result to your registered email. Eligible trades count from then on: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next day."
+     "a": "Usually the same day. Max Rebate emails the result to your registered email. Eligible trades count from then on: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day."
     },
     {
      "q": "I forgot to enter an invitation code when registering. What now?",
@@ -1417,7 +1417,7 @@
     },
     {
      "q": "提交注册邮箱后，多久能开通返佣？",
-     "a": "一般当天开通，结果会发到你的注册邮箱。开通后的合资格交易开始计返佣：当天平仓订单的返佣，次日打入对应的 MT4/MT5 交易账户。"
+     "a": "一般当天开通，结果会发到你的注册邮箱。开通后的合资格交易开始计返佣：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。"
     },
     {
      "q": "注册时忘了填邀请码，怎么办？",
@@ -1494,7 +1494,7 @@
     },
     {
      "q": "返佣能防止爆仓吗？",
-     "a": "不能。返佣按合资格的已平仓手数计，当天平仓订单的返佣次日打入交易账户，金额相对仓位的浮亏很小。不要为了返佣加大仓位。"
+     "a": "不能。返佣按合资格的已平仓手数计，当天平仓订单的返佣下一个工作日打入交易账户，金额相对仓位的浮亏很小。不要为了返佣加大仓位。"
     }
    ]
   },
