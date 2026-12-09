@@ -125,7 +125,6 @@
 #who,
 #rebate,
 #how,
-#platforms,
 #why {
   display: none;
 }
@@ -487,3 +486,38 @@ html { scroll-padding-top: 150px; scroll-padding-bottom: 140px; }
 .exness-strip-text span{color:#cbdcf4;font-size:14px}
 .exness-strip-cta{white-space:nowrap;color:#7ee7f5;font-weight:900;font-size:14px}
 @media (max-width:600px){.exness-strip{flex-wrap:wrap;align-items:flex-start}.exness-strip-cta{width:100%}}
+
+/* Platform picker right under the hero (pattern: CashbackForex "Top Featured Brokers"). */
+.broker-pick { padding: 52px 0 56px; background: linear-gradient(180deg, #eef4fb, #f7f9fc); border-top: 0; }
+.broker-pick .section-head { margin: 0 auto 24px; text-align: center; }
+.broker-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 980px; margin: 0 auto; }
+.broker-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid #d5e1ef; border-radius: 20px; box-shadow: 0 16px 40px rgba(6, 26, 68, .08); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.broker-card:hover { transform: translateY(-3px); border-color: #9ed7eb; box-shadow: 0 22px 50px rgba(6, 26, 68, .13); }
+.broker-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 76px; padding: 16px 22px; border-bottom: 1px solid #e6edf5; }
+.broker-head.dark { background: #061024; border-bottom-color: #061024; }
+.broker-head img { width: auto; height: 34px; max-width: 58%; object-fit: contain; }
+.broker-tag { flex: none; padding: 6px 11px; border-radius: 999px; background: #e9f9fc; color: #076a80; font-size: 13px; font-weight: 900; }
+.broker-head.dark .broker-tag { background: #1d2c4a; color: #ffd879; }
+.broker-body { display: flex; flex: 1; flex-direction: column; gap: 14px; padding: 20px 22px 22px; }
+.broker-intro { margin: 0; color: #43566f; font-size: 15px; line-height: 1.65; }
+.broker-rebate { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 8px; padding: 12px 16px; border-radius: 14px; background: linear-gradient(135deg, #fff9dc, #fff0b5); box-shadow: inset 0 0 0 2px #f4b942; }
+.broker-rebate-label { grid-column: 1 / -1; color: #7a4c00; font-size: 12px; font-weight: 950; letter-spacing: .06em; }
+.broker-rebate b { color: #9a5a00; font-size: 40px; line-height: 1.1; font-weight: 950; }
+.broker-rebate-unit { color: #7a4c00; font-size: 16px; font-weight: 900; }
+.broker-rebate-note { grid-column: 1 / -1; color: #85631f; font-size: 13px; font-weight: 700; }
+.broker-points { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.broker-points li { position: relative; padding-left: 24px; color: #17365f; font-size: 15px; font-weight: 700; }
+.broker-points li::before { content: "✓"; position: absolute; left: 0; color: #12a58a; font-weight: 950; }
+.broker-card .reg-row { margin: 0; }
+.broker-open { width: 100%; min-height: 52px; margin-top: auto; font-size: 16px; justify-content: center; }
+.broker-more { align-self: center; color: #0b64b5; font-size: 14px; font-weight: 900; }
+.broker-foot { margin: 18px 0 0; text-align: center; color: #5b6d84; font-size: 14px; }
+.broker-foot a { color: #0b64b5; font-weight: 900; }
+@media (max-width: 760px) {
+  .broker-pick { padding: 38px 0 40px; }
+  .broker-grid { grid-template-columns: 1fr; gap: 16px; }
+  .broker-head { min-height: 64px; padding: 14px 18px; }
+  .broker-head img { height: 28px; }
+  .broker-body { padding: 16px 18px 18px; gap: 12px; }
+  .broker-rebate b { font-size: 34px; }
+}
