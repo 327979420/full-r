@@ -42,6 +42,8 @@
   if(wanted&&wanted!==pageLang&&LANG_PAGES[wanted]){location.replace(LANG_PAGES[wanted]+location.hash);return}
 
   bindTablePointerEffects();
+  // Copy buttons on the platform cards (partner codes).
+  document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',()=>{const done=()=>{const label=btn.textContent;btn.textContent=btn.dataset.copied||label;btn.classList.add('is-copied');setTimeout(()=>{btn.textContent=label;btn.classList.remove('is-copied')},1600)};if(navigator.clipboard)navigator.clipboard.writeText(btn.dataset.copy).then(done,()=>{});}));
   if(langEl)langEl.addEventListener('change',e=>{const lang=e.target.value;if(!LANG_PAGES[lang])return;try{localStorage.setItem('tmgm-lang-picked',lang)}catch(err){}location.href=LANG_PAGES[lang]+location.hash});
   if(accountSelect)accountSelect.addEventListener('change',updateCalculator);
   if(lotInput)lotInput.addEventListener('input',updateCalculator);

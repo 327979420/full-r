@@ -1,18 +1,86 @@
 {
-  "_readme": "Platform registry. scripts/build-platforms.mjs renders the cards and comparison on fan-yong-ping-tai.html from this file. Only status \"live\" is shown. Steps to add a platform: docs/ADD-PLATFORM.md.",
+  "_readme": "Platform registry. Live platforms are rendered on the homepage picker (all languages, scripts/build-locales.mjs via scripts/platform-cards.mjs) and on fan-yong-ping-tai.html (scripts/build-platforms.mjs). Order here = order on the site. Only status \"live\" is shown. Steps to add a platform: docs/ADD-PLATFORM.md.",
   "platforms": [
     {
       "id": "tmgm",
       "name": "TMGM",
       "status": "live",
       "page": "tmgm-fan-yong.html",
-      "logo": { "src": "assets/tmgm-official.png", "width": 343, "height": 66, "dark": false },
-      "rate": { "value": "$20", "unit": "/ 手", "note": "黄金 · STD 账户" },
+      "logo": {
+        "src": "assets/tmgm-official.png",
+        "width": 343,
+        "height": 66,
+        "dark": false
+      },
+      "rate": {
+        "value": "$20",
+        "unit": "/ 手",
+        "note": "黄金 · STD 账户"
+      },
       "facts": {
         "method": "每标准手固定美元",
         "payout": "每天结算，下一个工作日打入交易账户",
         "join": "新开户，或官网注册 3 天内提交注册邮箱",
         "existing": "注册超过 3 天的，提交申请后按账户情况处理"
+      },
+      "home": {
+        "tag": {
+          "zh-CN": "澳洲老牌 · 稳健",
+          "zh-TW": "澳洲老牌 · 穩健",
+          "en": "Established · Steady",
+          "ms": "Mapan · Stabil",
+          "th": "มีประวัติยาวนาน · มั่นคง"
+        },
+        "intro": {
+          "zh-CN": "2013 年成立于悉尼，集团持澳洲 ASIC 牌照。深耕华人市场，中文开户和客服。",
+          "zh-TW": "2013 年成立於雪梨，集團持澳洲 ASIC 牌照。深耕華人市場，中文開戶和客服。",
+          "en": "Founded in Sydney in 2013; the group holds an Australian ASIC licence. Long focused on Chinese-speaking traders, with Chinese sign-up and support.",
+          "ms": "Ditubuhkan di Sydney pada 2013; kumpulan ini memegang lesen ASIC Australia. Lama berfokus pada pedagang berbahasa Cina, dengan pendaftaran dan sokongan dalam bahasa Cina.",
+          "th": "ก่อตั้งที่ซิดนีย์ในปี 2013 กลุ่มบริษัทถือใบอนุญาต ASIC ของออสเตรเลีย เน้นเทรดเดอร์ที่ใช้ภาษาจีนมานาน มีการเปิดบัญชีและบริการภาษาจีน"
+        },
+        "rate": {
+          "value": "$20",
+          "unit": {
+            "zh-CN": "/手 · 黄金",
+            "zh-TW": "/手 · 黃金",
+            "en": "/lot · gold",
+            "ms": "/lot · emas",
+            "th": "/ล็อต · ทองคำ"
+          },
+          "note": {
+            "zh-CN": "STD 账户 · 外汇 $10/手",
+            "zh-TW": "STD 帳戶 · 外匯 $10/手",
+            "en": "STD account · FX $10/lot",
+            "ms": "Akaun STD · FX $10/lot",
+            "th": "บัญชี STD · FX $10/ล็อต"
+          }
+        },
+        "payout": {
+          "zh-CN": "每天结算，下一个工作日到账",
+          "zh-TW": "每天結算，下一個工作日到帳",
+          "en": "Settled daily, paid the next business day",
+          "ms": "Diselesaikan setiap hari, dibayar hari bekerja berikutnya",
+          "th": "สรุปทุกวัน จ่ายในวันทำการถัดไป"
+        },
+        "existing": {
+          "zh-CN": "官网注册 3 天内，可补申请",
+          "zh-TW": "官網註冊 3 天內，可補申請",
+          "en": "Registered in the last 3 days? You can still apply",
+          "ms": "Daftar dalam 3 hari lepas? Masih boleh memohon",
+          "th": "ลงทะเบียนภายใน 3 วัน? ยังสมัครได้"
+        },
+        "regs": [
+          "ASIC · AFSL 436416",
+          "VFSC",
+          "FSC"
+        ],
+        "more": {
+          "zh-CN": "返佣标准和申请 →",
+          "zh-TW": "返佣標準和申請 →",
+          "en": "Rates and how to apply →",
+          "ms": "Kadar dan cara memohon →",
+          "th": "อัตราและวิธีสมัคร →"
+        }
       }
     },
     {
@@ -20,17 +88,94 @@
       "name": "Exness",
       "status": "live",
       "page": "exness-fan-yong.html",
-      "logo": { "src": "assets/exness-official.png", "width": 420, "height": 73, "dark": true },
-      "rate": { "value": "20%", "unit": "点差", "note": "标准账户 · Pro 14%" },
+      "logo": {
+        "src": "assets/exness-official.png",
+        "width": 420,
+        "height": 73,
+        "dark": true
+      },
+      "rate": {
+        "value": "20%",
+        "unit": "点差",
+        "note": "标准账户 · Pro 14%"
+      },
       "facts": {
         "method": "点差的百分比",
         "payout": "Exness 返佣系统每天自动发放",
         "join": "用链接或邀请码 j86d2caquu 开户",
         "existing": "找 Exness 客服换合作伙伴，再新开交易账户"
+      },
+      "home": {
+        "tag": {
+          "zh-CN": "全球大型 · 交易量大",
+          "zh-TW": "全球大型 · 交易量大",
+          "en": "Global scale · High volume",
+          "ms": "Skala global · Volum tinggi",
+          "th": "ระดับโลก · ปริมาณการซื้อขายสูง"
+        },
+        "intro": {
+          "zh-CN": "2008 年成立的全球大型零售经纪商，公开数据显示月交易量曾超过 4 万亿美元。",
+          "zh-TW": "2008 年成立的全球大型零售經紀商，公開數據顯示月交易量曾超過 4 兆美元。",
+          "en": "A global retail broker founded in 2008. Its published monthly trading volume has topped US$4 trillion.",
+          "ms": "Broker runcit global yang ditubuhkan pada 2008. Volum dagangan bulanan yang diterbitkannya pernah melebihi US$4 trilion.",
+          "th": "โบรกเกอร์รายย่อยระดับโลก ก่อตั้งในปี 2008 ปริมาณการซื้อขายรายเดือนที่เปิดเผยเคยเกิน 4 ล้านล้านดอลลาร์สหรัฐ"
+        },
+        "rate": {
+          "value": "20%",
+          "unit": {
+            "zh-CN": "点差",
+            "zh-TW": "點差",
+            "en": "of spread",
+            "ms": "daripada spread",
+            "th": "ของสเปรด"
+          },
+          "note": {
+            "zh-CN": "标准账户 · Pro 14%",
+            "zh-TW": "標準帳戶 · Pro 14%",
+            "en": "Standard account · Pro 14%",
+            "ms": "Akaun Standard · Pro 14%",
+            "th": "บัญชี Standard · Pro 14%"
+          }
+        },
+        "payout": {
+          "zh-CN": "Exness 系统每天自动发放",
+          "zh-TW": "Exness 系統每天自動發放",
+          "en": "Paid automatically every day by Exness",
+          "ms": "Dibayar automatik setiap hari oleh Exness",
+          "th": "Exness จ่ายอัตโนมัติทุกวัน"
+        },
+        "existing": {
+          "zh-CN": "联系 Exness 客服更换合作伙伴",
+          "zh-TW": "聯絡 Exness 客服更換合作夥伴",
+          "en": "Ask Exness support to change your partner",
+          "ms": "Minta sokongan Exness menukar rakan kongsi",
+          "th": "ติดต่อฝ่ายบริการ Exness เพื่อเปลี่ยนพาร์ทเนอร์"
+        },
+        "code": "j86d2caquu",
+        "regs": [
+          "FSA",
+          "FSCA",
+          "CMA"
+        ],
+        "more": {
+          "zh-CN": "Exness 返佣说明 →",
+          "zh-TW": "Exness 返佣說明 →",
+          "en": "How Exness rebates work →",
+          "ms": "Cara rebat Exness →",
+          "th": "รีเบต Exness ทำงานอย่างไร →"
+        }
       }
     },
-    { "id": "ecmarkets", "name": "EC Markets", "status": "planned" },
-    { "id": "icmarkets", "name": "IC Markets", "status": "planned" }
+    {
+      "id": "ecmarkets",
+      "name": "EC Markets",
+      "status": "planned"
+    },
+    {
+      "id": "icmarkets",
+      "name": "IC Markets",
+      "status": "planned"
+    }
   ],
   "factLabels": {
     "method": "返佣方式",
