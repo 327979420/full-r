@@ -15,6 +15,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import vm from "node:vm";
 import process from "node:process";
 import { syncFaq } from "./faq-schema.mjs";
+import { checkHomeCards, renderHomeCards } from "./platform-cards.mjs";
 
 const SITE = "https://max-rebate.com";
 // key = translation key in home-i18n.js; hreflang/htmlLang = what crawlers see.
@@ -39,6 +40,23 @@ const context = { window: {} };
 vm.createContext(context);
 vm.runInContext(await readFile("assets/home-i18n.js", "utf8"), context);
 const T = context.window.MAX_REBATE_TRANSLATIONS;
+vm.runInContext(await readFile("assets/site-config.js", "utf8"), context);
+const registry = JSON.parse(await readFile("data/platforms.json", "utf8"));
+const cardErrors = checkHomeCards(registry, LOCALES.map((l) => l.key), context.window.MAX_REBATE_CONFIG.referrals);
+if (cardErrors.length) {
+  console.error(cardErrors.join("\n"));
+  process.exit(1);
+}
+
+// Homepage platform picker: rendered from data/platforms.json between the platform-cards markers.
+function setCards(html, locale) {
+  return setTag(
+    html,
+    /<!-- platform-cards -->[\s\S]*?<!-- \/platform-cards -->/,
+    () => `<!-- platform-cards -->${renderHomeCards(registry, locale.key, T[locale.key])}<!-- /platform-cards -->`,
+    "platform-cards markers"
+  );
+}
 
 function setTag(html, re, replacement, label) {
   if (!re.test(html)) throw new Error(`index.html: cannot find ${label}`);
@@ -123,10 +141,10 @@ function setBody(html, locale) {
 const stale = [];
 const root = LOCALES[0];
 const original = await readFile(root.file, "utf8");
-const source = setStructuredData(setHead(original, root), root);
+const source = setCards(setStructuredData(setHead(original, root), root), root);
 const outputs = new Map([[root.file, syncFaq(source)]]);
 for (const locale of LOCALES.slice(1)) {
-  outputs.set(locale.file, syncFaq(setBody(setStructuredData(setHead(source, locale), locale), locale)));
+  outputs.set(locale.file, syncFaq(setBody(setCards(setStructuredData(setHead(source, locale), locale), locale), locale)));
 }
 
 for (const [file, next] of outputs) {
