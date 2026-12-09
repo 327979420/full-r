@@ -55,6 +55,8 @@ function setCards(html, locale) {
     /<!-- platform-cards -->[\s\S]*?<!-- \/platform-cards -->/,
     () => `<!-- platform-cards -->${renderHomeCards(registry, locale.key, T[locale.key])}<!-- /platform-cards -->`,
     "platform-cards markers"
+  ).replace(/(<small class="platform-names">)[^<]*(<\/small>)/g, (_, open, close) =>
+    `${open}${escapeText(registry.platforms.filter((p) => p.status === "live").map((p) => p.name).join(" · "))}${close}`
   );
 }
 
