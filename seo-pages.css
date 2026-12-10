@@ -11,3 +11,8 @@
 /* Quieter article surfaces make section hierarchy easier to scan. */
 .card{box-shadow:none;border-radius:12px}.card h2{font-size:26px;line-height:1.4}.hero h1{max-width:900px}.card p,.card li{overflow-wrap:break-word}
 @media(max-width:760px){main{padding-top:28px}.card{padding:21px 19px}.card h2{font-size:23px}.card th,.card td{min-width:78px}.related{gap:9px}}
+
+/* Wide screens: scale the whole page so text is not tiny on large monitors (laptops and phones unchanged). */
+@media(min-width:1600px){html{zoom:1.1}}
+@media(min-width:1900px){html{zoom:1.15}}
+@media(min-width:2400px){html{zoom:1.3}}
