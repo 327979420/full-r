@@ -45,16 +45,16 @@
   ],
   "facts": [
    "Max Rebate provides TMGM traders with a rebate service. It returns 100% of the eligible client rebate received, with no extra deduction or added spread markup.",
-   "TMGM Standard Gold rebate: $20 per lot.",
+   "TMGM pays a fixed amount per lot (table below); Exness returns a share of the spread (further down).",
    "Figures use one standard lot. Final eligibility, rebate amount, spreads and conditions depend on the account group, executed trades and platform review.",
    "“Highest rebate online” is based on publicly visible TMGM client-rebate pages reviewed on 10 Aug 2026. Publicly advertised rates can change.",
-   "Public rebate pages reviewed by Max Rebate commonly advertise around $18–18.4/lot; Max Rebate offers $20/lot on TMGM Standard Gold.",
+   "TMGM pays per lot and Exness returns a share of the spread; either way, 100% of the partner commission goes back to you.",
    "100% of the eligible returnable rebate Max Rebate receives goes to the client.",
    "The rebate service does not add an extra spread markup.",
    "Your account and execution conditions remain those of the platform and account group.",
    "After approval, follow-up continues through Max Rebate's contact channels.",
-   "Register through the correct link and establish rebate attribution",
-   "Submit only your registered email. Rebates are usually switched on the same day. No spam, no pressure.",
+   "Pick a platform and register through the Max Rebate link; your rebate is set up automatically",
+   "TMGM, registered within 3 days: submit your registered email; rebates are usually switched on the same day. Exness: ask Exness support to change your partner.",
    "For trading teams, communities and client channels",
    "You complete the process yourself. Max Rebate never requests passwords, codes or bank-card details.",
    "Gold rebate only. Spread, slippage, swaps and other costs are not included.",
@@ -72,8 +72,8 @@
      "a": "Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded."
     },
     {
-     "q": "Can an existing TMGM account apply?",
-     "a": "You can request a review. Attribution or group changes remain subject to platform rules."
+     "q": "I already have an account. Can I still get rebates?",
+     "a": "TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner."
     },
     {
      "q": "When is the rebate credited?",
@@ -102,8 +102,8 @@
      "a": "指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。"
     },
     {
-     "q": "已有 TMGM 账户还能申请吗？",
-     "a": "可以先提交查询。能否调整归属、转组或开启返佣，需要按平台规则人工确认。"
+     "q": "已有账户还能拿返佣吗？",
+     "a": "TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。"
     },
     {
      "q": "返佣什么时候到账？",
