@@ -211,7 +211,11 @@
     "partnerDesc": "Trading platforms that want to offer a rebate programme through Max Rebate are welcome to get in touch.",
     "partnerCta": "Platform partnerships",
     "footerApply": "Apply",
-    "chineseService": "Account opening, applications, account checks and questions can all be handled in Chinese."
+    "chineseService": "Account opening, applications, account checks and questions can all be handled in Chinese. Online during daytime in Beijing time; replies usually within 1–3 hours.",
+    "proofTitle": "Real withdrawal records",
+    "proofDesc": "Withdrawal approval emails TMGM sent to clients, shared by the clients. Names and account numbers are hidden.",
+    "proofCap": "Email states an estimated arrival of 24 hours",
+    "proofNote": "Actual arrival time depends on the withdrawal page and bank processing."
   },
   "zh-CN": {
     "brandSub": "满返网",
@@ -422,7 +426,11 @@
     "partnerDesc": "交易平台想在满返网上线返佣方案，欢迎联系。",
     "partnerCta": "了解平台合作",
     "footerApply": "提交申请",
-    "chineseService": "开户、申请、账户查询和问题咨询，都可以用中文沟通。"
+    "chineseService": "开户、申请、账户查询和问题咨询，都可以用中文沟通。北京时间白天在线，一般 1–3 小时内回复。",
+    "proofTitle": "真实出金记录",
+    "proofDesc": "TMGM 发给客户的出金批准邮件，客户提供，姓名和账号已打码。",
+    "proofCap": "邮件写明预计 24 小时到账",
+    "proofNote": "实际到账时间以出金页面和银行处理为准。"
   },
   "zh-TW": {
     "brandSub": "滿返網",
@@ -633,7 +641,11 @@
     "partnerDesc": "交易平台想在滿返網上線返佣方案，歡迎聯絡。",
     "partnerCta": "了解平台合作",
     "footerApply": "提交申請",
-    "chineseService": "開戶、申請、帳戶查詢和問題諮詢，都可以用中文溝通。"
+    "chineseService": "開戶、申請、帳戶查詢和問題諮詢，都可以用中文溝通。北京時間白天在線，一般 1–3 小時內回覆。",
+    "proofTitle": "真實出金記錄",
+    "proofDesc": "TMGM 發給客戶的出金批准電郵，客戶提供，姓名和帳號已打碼。",
+    "proofCap": "電郵寫明預計 24 小時到賬",
+    "proofNote": "實際到賬時間以出金頁面和銀行處理為準。"
   },
   "ms": {
     "brandSub": "TRADING CASHBACK",
@@ -844,7 +856,11 @@
     "partnerDesc": "Platform dagangan yang ingin menawarkan program rebat melalui Max Rebate dialu-alukan untuk menghubungi.",
     "partnerCta": "Kerjasama platform",
     "footerApply": "Mohon",
-    "chineseService": "Pembukaan akaun, permohonan, semakan akaun dan pertanyaan boleh diuruskan dalam bahasa Cina."
+    "chineseService": "Pembukaan akaun, permohonan, semakan akaun dan pertanyaan boleh diuruskan dalam bahasa Cina. Dalam talian pada waktu siang waktu Beijing; biasanya dibalas dalam 1–3 jam.",
+    "proofTitle": "Rekod pengeluaran sebenar",
+    "proofDesc": "E-mel kelulusan pengeluaran yang dihantar TMGM kepada pelanggan, dikongsi oleh pelanggan. Nama dan nombor akaun disembunyikan.",
+    "proofCap": "E-mel menyatakan anggaran tiba dalam 24 jam",
+    "proofNote": "Masa sebenar bergantung pada halaman pengeluaran dan pemprosesan bank."
   },
   "th": {
     "brandSub": "TRADING CASHBACK",
@@ -1055,7 +1071,11 @@
     "partnerDesc": "แพลตฟอร์มเทรดที่ต้องการเสนอโปรแกรมรีเบตผ่าน Max Rebate ติดต่อได้เลย",
     "partnerCta": "ความร่วมมือกับแพลตฟอร์ม",
     "footerApply": "สมัคร",
-    "chineseService": "การเปิดบัญชี การสมัคร การตรวจสอบบัญชี และการสอบถาม สามารถติดต่อเป็นภาษาจีนได้ทั้งหมด"
+    "chineseService": "การเปิดบัญชี การสมัคร การตรวจสอบบัญชี และการสอบถาม สามารถติดต่อเป็นภาษาจีนได้ ออนไลน์ช่วงกลางวันตามเวลาปักกิ่ง ปกติตอบกลับภายใน 1–3 ชั่วโมง",
+    "proofTitle": "บันทึกการถอนเงินจริง",
+    "proofDesc": "อีเมลอนุมัติการถอนเงินที่ TMGM ส่งถึงลูกค้า ลูกค้าเป็นผู้ให้มา ซ่อนชื่อและเลขบัญชีแล้ว",
+    "proofCap": "อีเมลระบุว่าคาดว่าจะได้รับภายใน 24 ชั่วโมง",
+    "proofNote": "เวลาที่ได้รับจริงขึ้นอยู่กับหน้าการถอนเงินและการดำเนินการของธนาคาร"
   }
 });
 })();

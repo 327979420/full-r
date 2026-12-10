@@ -16,3 +16,8 @@
 @media(min-width:1600px){html{zoom:1.1}}
 @media(min-width:1900px){html{zoom:1.15}}
 @media(min-width:2400px){html{zoom:1.3}}
+.agent-shots{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:start;margin-top:18px}
+.agent-shots figure{margin:0}
+.agent-shots figure img{max-height:620px;object-fit:contain;background:#0b2a6b}
+.card figcaption,.shot-note{font-size:13px;color:var(--muted)}
+@media(max-width:640px){.agent-shots{grid-template-columns:1fr}.agent-shots figure:last-child img{max-width:240px;margin:auto}}
