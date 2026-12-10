@@ -21,6 +21,8 @@ the site owner reviews and merges. If nothing is worth changing, open no PR and 
 - `en.html`, `zh-hant.html`, `ms.html` and `th.html` are generated from `index.html` and `assets/home-i18n.js`
   by `node scripts/build-locales.mjs` (homepage title and description are the `metaTitle` / `metaDesc` keys).
   Never edit the generated pages; edit the source and run the script.
+- Video pages (`shipin.html`, `videos-en.html`, `shipin-*.html`, `video-*-en.html`) are generated from
+  `data/videos.json` by `node scripts/build-videos.mjs`. Never edit them by hand; edit the registry and run the script.
 - Every page ends with the `assets/site-config.js` and `assets/chat-widget.js` script tags (the support
   assistant). Keep them when copying a template. The assistant answers only from
   `assets/chat-knowledge.json`, which CI rebuilds from the pages, so a page's `#answer` card and FAQ

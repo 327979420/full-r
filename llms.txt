@@ -53,6 +53,14 @@ Source: https://max-rebate.com/en.html#faq
 - [Rebat TMGM sehingga $20/lot, 100% dipulangkan](https://max-rebate.com/ms.html): Max Rebate ialah perkhidmatan rebat TMGM yang bebas: sehingga $20 setiap lot untuk emas akaun Standard, 100% rebat layak dipulangkan, diselesaikan setiap hari dan dikreditkan ke akaun dagangan pada hari bekerja berikutnya.
 - [รีเบต (เงินคืน) TMGM สูงสุด $20/ล็อต คืน 100%](https://max-rebate.com/th.html): Max Rebate บริการรีเบต (เงินคืนค่าคอมมิชชัน) TMGM อิสระ: ทองคำบัญชี Standard สูงสุด $20 ต่อล็อต คืนรีเบตที่มีสิทธิ์ 100% จ่ายทุกวัน เข้าบัญชีเทรดในวันทำการถัดไป
 
+## 视频 / Videos
+
+- [TMGM、Exness 返佣怎么拿？1 分钟实操视频](https://max-rebate.com/shipin-fan-yong-zenme-na.html): 1 分钟真实网站演示：选 TMGM 或 Exness，没有账户就用链接注册，已注册就提交注册邮箱申请。TMGM 返佣下一个工作日到账，Exness 每天自动发放，全程不要密码和验证码。
+- [TMGM 返佣怎么算？45 秒视频看懂公式](https://max-rebate.com/shipin-tmgm-fan-yong-zenme-suan.html): TMGM 返佣 ≈ 合资格交易手数 × 每手返佣标准。45 秒视频以标准账户黄金每手 20 美元、10 手约返 200 美元为例，讲清决定金额的四个因素，以及返佣不能抵消的成本。
+- [视频教程：TMGM、Exness 返佣实操](https://max-rebate.com/shipin.html): 满返网视频教程：用真实网站演示 TMGM、Exness 返佣怎么拿、怎么算。每条视频一两分钟，带中文字幕、旁白全文和对应的开户、申请入口。
+- [How to Get TMGM & Exness Rebates: 1-Minute Walkthrough](https://max-rebate.com/video-tmgm-exness-rebate-walkthrough-en.html): A 1-minute walkthrough of max-rebate.com: open a TMGM or Exness account through the link, or apply with your registration email. TMGM rebates are paid the next business day; Exness pays daily.
+- [Video Guides: TMGM & Exness Rebates](https://max-rebate.com/videos-en.html): Max Rebate video guides: short demos of the real site showing how to get TMGM and Exness rebates, with English captions, full narration and links to open an account or apply.
+
 ## 指南 / Guides
 
 - [TMGM 返佣标准（2026）：黄金每手最高 20 美元，下个工作日到账](https://max-rebate.com/tmgm-fan-yong.html): TMGM 返佣标准 2026：满返网方案 STD 账户黄金每手 20 美元、外汇 10 美元，按已平仓标准手每天结算，下一个工作日打入 MT4/MT5 交易账户。官网注册 3 天内只需注册邮箱，一般当天开通。
@@ -64,7 +72,7 @@ Source: https://max-rebate.com/en.html#faq
 - [外汇返佣靠谱吗？判断正规返佣平台的 7 项标准](https://max-rebate.com/waihui-fan-yong-kaopu-ma.html): 外汇返佣靠谱吗？从资金安全、开户链接、密码要求、规则透明度、到账记录和风险声明等 7 项标准判断返佣服务是否正规。
 - [已有 TMGM 账户怎么申请返佣？老账户资格查询指南](https://max-rebate.com/tmgm-lao-zhanghu-fan-yong.html): 已有 TMGM 账户还能申请返佣吗？了解老账户代理归属查询、转组限制、所需信息、安全注意事项及无法调整时的处理方式。
 - [返佣是什么？外汇返佣、IB 与每手返佣怎么算](https://max-rebate.com/rebate-ib-guide.html): 返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、下一个工作日到账。一篇看懂 IB、返佣和满返。
-- [Trading Rebates Explained: Meaning, IB Rebates &amp; Examples](https://max-rebate.com/rebate-ib-guide-en.html): A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.
+- [Trading Rebates Explained: Meaning, IB Rebates & Examples](https://max-rebate.com/rebate-ib-guide-en.html): A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.
 - [黄金（XAUUSD）周三三倍隔夜利息：计息条件与库存费计算](https://max-rebate.com/huangjin-san-bei-ge-ye-li-xi.html): 黄金（XAUUSD）周三一定收三倍隔夜利息吗？解释常见 T+2 交割安排与例外，教你核对合约规格中的计价单位、每日倍率、多空费率和平台换日时间，再用假设数字估算库存费，避免把示例当成实际收费规则。
 - [为什么不同外汇平台的 K 线不一样？报价来源、点差与时区](https://max-rebate.com/waihui-k-xian-bu-yi-yang.html): 不同外汇、黄金平台的 K 线为什么不一样？区分 Bid、Ask 与 Last，核对合约和 K 线时间区间，理解空单止损的触发口径，并按订单记录与历史报价检查差异，避免仅凭截图下结论。
 - [TMGM 账户类型对比：STD、PM、DC、PRO、RAW07 怎么选](https://max-rebate.com/tmgm-zhanghu-leixing.html): TMGM 账户类型怎么选？对比 STD、PM、DC、PRO、RAW07 的黄金与外汇返佣、参考点差和手续费，说明为什么要看返佣后的净成本。
@@ -73,7 +81,7 @@ Source: https://max-rebate.com/en.html#faq
 - [Forex Trading Costs: Spread, Commission, Swap & Rebates](https://max-rebate.com/forex-trading-costs-en.html): Calculate forex trading costs in one currency. Compare spreads, commissions, swaps, slippage and rebates, with a worked example and a checklist to avoid double counting.
 - [刚注册 TMGM 怎么申请返佣？3 天内只填注册邮箱，一般当天开通](https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html): 刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的，填表或通过 QQ、Telegram、Discord 联系都可以。
 - [TMGM 出入金方式与到账时间：USDT、人民币与电汇](https://max-rebate.com/tmgm-chu-ru-jin.html): TMGM 怎么入金出金、多久到账？对比 USDT、极付宝、支付宝、微信和电汇的到账时间与限额，说明本金原路返回、USDT 链路和出金审核的常见卡点。
-- [Why Forex Spreads Widen: News, Rollover &amp; Stop Losses](https://max-rebate.com/forex-spread-widening-en.html): Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.
+- [Why Forex Spreads Widen: News, Rollover & Stop Losses](https://max-rebate.com/forex-spread-widening-en.html): Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.
 - [MT4 和 MT5 有什么区别？周期、挂单与持仓模式](https://max-rebate.com/mt4-mt5-qubie.html): MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣是否相同，以平台和账户类型为准。
 - [TMGM Withdrawal: How Long It Takes, Methods and Rules](https://max-rebate.com/tmgm-deposit-withdrawal-en.html): How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.
 - [Just Opened a TMGM Account? Claim Rebates Within 3 Days](https://max-rebate.com/tmgm-new-account-rebate-en.html): Registered on TMGM's website or app without an agent link? Within 3 days of registering, submit only your registered email; rebate access is usually switched on the same day. No account number, password or ID needed.

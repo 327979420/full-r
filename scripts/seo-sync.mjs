@@ -60,7 +60,7 @@ function dates(file) {
   return { published, modified };
 }
 
-const strip = (html) => html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+const strip = (html) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 const attr = (source, re) => (source.match(re) || [])[1] || "";
 
 function pageUrl(file) {
@@ -232,6 +232,7 @@ const organization = JSON.parse(attr(await readFile(path.join(root, "index.html"
   ["@graph"].find((node) => node["@type"] === "Organization");
 const sections = [
   ["首页与语言版本 / Homepage and languages", (f) => f === "index.html" || /^(en|zh-hant|ms|th)\.html$/.test(f)],
+  ["视频 / Videos", (f) => /^(shipin|video)/.test(f)],
   ["指南 / Guides", (f) => pages[f].article],
   ["图文教程 / Step-by-step tutorials", (f) => f.startsWith("tutorial-")],
   ["申请、联系与政策 / Apply, contact and policies", () => true]
