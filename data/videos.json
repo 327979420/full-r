@@ -1,0 +1,242 @@
+{
+  "_readme": "Video registry. Each entry becomes a watch page (video first, then actions, narration with clickable times, related links); shipin.html and videos-en.html list them. After editing run: node scripts/build-videos.mjs && node scripts/seo-sync.mjs. Files live in assets/video/<file>.mp4, .jpg (1280x720 poster) and .<captions>.vtt. chapters[].t is the start second of each narration line. pair = the same video in the other language (hreflang). youtube = the uploaded YouTube URL once it exists (added to VideoObject sameAs).",
+  "videos": [
+    {
+      "page": "shipin-fan-yong-zenme-na.html",
+      "lang": "zh-CN",
+      "file": "man-fan-wang-jie-shao",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-08T17:00:00+11:00",
+      "seconds": 57,
+      "pair": "video-tmgm-exness-rebate-walkthrough-en.html",
+      "youtube": "https://www.youtube.com/watch?v=jXr_fcuCUdM",
+      "metaTitle": "TMGM、Exness 返佣怎么拿？1 分钟实操视频｜满返网",
+      "h1": "TMGM、Exness 返佣怎么拿？",
+      "crumb": "两步拿返佣",
+      "eyebrow": "VIDEO · 1 分钟实操",
+      "intro": "真实网站演示：没有账户就用链接注册，已注册就提交申请，两步拿回返佣。",
+      "description": "1 分钟真实网站演示：选 TMGM 或 Exness，没有账户就用链接注册，已注册就提交注册邮箱申请。TMGM 返佣下一个工作日到账，Exness 每天自动发放，全程不要密码和验证码。",
+      "actions": [
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        },
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        },
+        {
+          "label": "已注册：提交申请",
+          "href": "apply.html?from=shipin-fan-yong-zenme-na"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "满返网是什么",
+          "text": "这是满返网，一个独立的交易返佣网站。TMGM 和 Exness 的代理佣金，百分之百返给你。"
+        },
+        {
+          "t": 10,
+          "title": "选平台",
+          "text": "先选平台。TMGM 黄金每手返 20 美元，Exness 标准账户返点差的百分之二十。"
+        },
+        {
+          "t": 19,
+          "title": "新账户：用链接注册",
+          "text": "还没有账户？点开户，用这个链接注册，返佣关系就自动建立。"
+        },
+        {
+          "t": 26,
+          "title": "已注册：提交申请",
+          "text": "已经在 TMGM 官网注册了？点提交申请，填上注册邮箱就行。三天内注册的，一般当天开通。"
+        },
+        {
+          "t": 37,
+          "title": "照常交易，按时到账",
+          "text": "之后照常交易。TMGM 每天结算，下一个工作日到账；Exness 由系统每天自动发放。全程不需要交易密码，也不需要验证码。"
+        },
+        {
+          "t": 50,
+          "title": "开始拿返佣",
+          "text": "打开满返网，选好平台，现在就把返佣拿回来。"
+        }
+      ],
+      "related": [
+        {
+          "href": "fan-yong-ping-tai.html",
+          "label": "TMGM、Exness 返佣对比"
+        },
+        {
+          "href": "tmgm-zhu-ce-hou-fan-yong.html",
+          "label": "刚注册 TMGM 怎么拿返佣"
+        },
+        {
+          "href": "tmgm-fan-yong-duo-jiu-dao-zhang.html",
+          "label": "TMGM 返佣多久到账"
+        },
+        {
+          "href": "exness-fan-yong.html",
+          "label": "Exness 返佣说明"
+        }
+      ]
+    },
+    {
+      "page": "video-tmgm-exness-rebate-walkthrough-en.html",
+      "lang": "en",
+      "file": "tmgm-rebate-walkthrough-en",
+      "captions": "en",
+      "uploadDate": "2026-12-08T18:00:00+11:00",
+      "seconds": 62,
+      "pair": "shipin-fan-yong-zenme-na.html",
+      "youtube": "https://www.youtube.com/watch?v=qkiixiWJvM0",
+      "metaTitle": "How to Get TMGM & Exness Rebates: 1-Minute Walkthrough | Max Rebate",
+      "h1": "How to get TMGM and Exness rebates",
+      "crumb": "Rebates in two steps",
+      "eyebrow": "VIDEO · 1-MINUTE WALKTHROUGH",
+      "intro": "A demo of the real site: register through the link or apply, and get your rebates back.",
+      "description": "A 1-minute walkthrough of max-rebate.com: open a TMGM or Exness account through the link, or apply with your registration email. TMGM rebates are paid the next business day; Exness pays daily.",
+      "actions": [
+        {
+          "label": "Open a TMGM account ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html?lang=en"
+        },
+        {
+          "label": "Open an Exness account ↗",
+          "referral": "exness",
+          "fallback": "en.html#rebates"
+        },
+        {
+          "label": "Already registered: apply",
+          "href": "apply.html?lang=en&from=video-tmgm-exness-rebate-walkthrough-en"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "What Max Rebate is",
+          "text": "This is Max Rebate, an independent trading rebate website. It returns one hundred percent of the TMGM and Exness partner commission to you."
+        },
+        {
+          "t": 11,
+          "title": "Pick a platform",
+          "text": "First, pick a platform. TMGM pays up to twenty dollars per lot on gold. Exness returns twenty percent of the spread on Standard accounts."
+        },
+        {
+          "t": 21,
+          "title": "New account: use the link",
+          "text": "No account yet? Open one through the Max Rebate link, and your rebate is set up automatically."
+        },
+        {
+          "t": 28,
+          "title": "Already registered: apply",
+          "text": "Already registered on the TMGM website? Submit an application with your registration email. If you signed up within three days, it's usually switched on the same day."
+        },
+        {
+          "t": 39,
+          "title": "Trade as usual, get paid",
+          "text": "Then just trade as usual. TMGM rebates are settled daily and paid the next business day. Exness pays automatically every day. You never need to share a trading password or verification code."
+        },
+        {
+          "t": 54,
+          "title": "Get started",
+          "text": "Visit max-rebate.com, choose your platform, and start getting your rebates back."
+        }
+      ],
+      "related": [
+        {
+          "href": "en.html#rebates",
+          "label": "TMGM and Exness rebate rates"
+        },
+        {
+          "href": "tmgm-new-account-rebate-en.html",
+          "label": "Just opened a TMGM account?"
+        },
+        {
+          "href": "rebate-ib-guide-en.html",
+          "label": "Trading rebates explained"
+        }
+      ]
+    },
+    {
+      "page": "shipin-tmgm-fan-yong-zenme-suan.html",
+      "lang": "zh-CN",
+      "file": "tmgm-fan-yong-zenme-suan",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-03T12:00:00+11:00",
+      "seconds": 46,
+      "pair": null,
+      "youtube": "https://www.youtube.com/watch?v=PsgQPyHdCrk",
+      "metaTitle": "TMGM 返佣怎么算？45 秒视频看懂公式｜满返网",
+      "h1": "TMGM 返佣怎么算？",
+      "crumb": "返佣怎么算",
+      "eyebrow": "VIDEO · 45 秒看懂",
+      "intro": "一个公式：合资格交易手数 × 每手返佣标准 ≈ 预计返佣。",
+      "description": "TMGM 返佣 ≈ 合资格交易手数 × 每手返佣标准。45 秒视频以标准账户黄金每手 20 美元、10 手约返 200 美元为例，讲清决定金额的四个因素，以及返佣不能抵消的成本。",
+      "actions": [
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        },
+        {
+          "label": "提交申请",
+          "href": "apply.html?from=shipin-tmgm-fan-yong-zenme-suan"
+        },
+        {
+          "label": "图文版和计算方法",
+          "href": "tmgm-fan-yong-zenme-suan.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "一个公式就够",
+          "text": "TMGM返佣怎么算？其实一个公式就够了。"
+        },
+        {
+          "t": 6,
+          "title": "公式",
+          "text": "合资格交易手数，乘以对应账户和品种的每手返佣标准，就是预计返佣。"
+        },
+        {
+          "t": 13,
+          "title": "例子：10 手黄金",
+          "text": "比如标准账户黄金每手20美元，完成10手合资格的黄金交易，大约返200美元。"
+        },
+        {
+          "t": 21,
+          "title": "四个因素",
+          "text": "实际金额由四个因素决定：账户类型、交易品种、有效手数，以及返佣关系是否在交易前已经生效。"
+        },
+        {
+          "t": 31,
+          "title": "返佣不能抵消什么",
+          "text": "注意，返佣不能抵消点差、滑点、隔夜费或交易亏损。最终金额以平台后台记录为准。"
+        },
+        {
+          "t": 40,
+          "title": "下一步",
+          "text": "完整说明和返佣计算器，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "tmgm-fan-yong-zenme-suan.html",
+          "label": "TMGM 返佣怎么算（图文）"
+        },
+        {
+          "href": "tmgm-huangjin-fan-yong.html",
+          "label": "TMGM 黄金返佣与成本"
+        },
+        {
+          "href": "jiaoyi-jilu-he-dui-fan-yong.html",
+          "label": "交易记录核对返佣手数"
+        }
+      ]
+    }
+  ]
+}

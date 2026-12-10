@@ -5,3 +5,8 @@
 #about-content .about-practices ul{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;list-style:none;padding:0}#about-content .about-practices li{border-top:2px solid #9ddde7;padding-top:12px;color:#43586f}
 #about-content .rebate-flow p{color:#d3e2f1}.about-links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.about-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px;background:#e5f3f9;color:#0b3f68;border:1px solid #b9dae7;border-radius:9px;font-weight:700;text-decoration:none}.about-links a:hover{background:#d1edf5}
 @media(max-width:760px){#about-content>section{padding:22px}#about-content .about-intro h2{font-size:28px}#about-content .about-principle strong{font-size:22px}#about-content .about-practices ul,.about-links{grid-template-columns:1fr}}
+
+/* Wide screens: scale the whole page so text is not tiny on large monitors (laptops and phones unchanged). */
+@media(min-width:1600px){html{zoom:1.1}}
+@media(min-width:1900px){html{zoom:1.15}}
+@media(min-width:2400px){html{zoom:1.3}}

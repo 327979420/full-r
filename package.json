@@ -2,6 +2,6 @@
   "name": "tmgm-full-rebate",
   "private": true,
   "scripts": {
-    "check": "node scripts/build-platforms.mjs --check && node scripts/validate-site.mjs"
+    "check": "node scripts/build-platforms.mjs --check && node scripts/build-videos.mjs --check && node scripts/validate-site.mjs"
   }
 }

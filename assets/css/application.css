@@ -53,3 +53,8 @@ body .mr-chat-launcher { position: static; display: flex; margin: 24px auto; max
 /* A direct way to reach Max Rebate for visitors who do not want to use the form. */
 .direct-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin: 0 0 16px; font-size: 14px; color: #44546b; }
 .direct-contact a { display: inline-flex; align-items: center; min-height: 44px; color: #1267b5; font-weight: 700; text-decoration: underline; }
+
+/* Wide screens: scale the whole page so text is not tiny on large monitors (laptops and phones unchanged). */
+@media(min-width:1600px){html{zoom:1.1}}
+@media(min-width:1900px){html{zoom:1.15}}
+@media(min-width:2400px){html{zoom:1.3}}
