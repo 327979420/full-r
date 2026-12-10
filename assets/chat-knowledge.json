@@ -45,16 +45,16 @@
   ],
   "facts": [
    "Max Rebate provides TMGM traders with a rebate service. It returns 100% of the eligible client rebate received, with no extra deduction or added spread markup.",
-   "TMGM Standard Gold rebate: $20 per lot.",
+   "TMGM pays a fixed amount per lot (table below); Exness returns a share of the spread (further down).",
    "Figures use one standard lot. Final eligibility, rebate amount, spreads and conditions depend on the account group, executed trades and platform review.",
    "“Highest rebate online” is based on publicly visible TMGM client-rebate pages reviewed on 10 Aug 2026. Publicly advertised rates can change.",
-   "Public rebate pages reviewed by Max Rebate commonly advertise around $18–18.4/lot; Max Rebate offers $20/lot on TMGM Standard Gold.",
+   "TMGM pays per lot and Exness returns a share of the spread; either way, 100% of the partner commission goes back to you.",
    "100% of the eligible returnable rebate Max Rebate receives goes to the client.",
    "The rebate service does not add an extra spread markup.",
    "Your account and execution conditions remain those of the platform and account group.",
    "After approval, follow-up continues through Max Rebate's contact channels.",
-   "Register through the correct link and establish rebate attribution",
-   "Submit only your registered email. Rebates are usually switched on the same day. No spam, no pressure.",
+   "Pick a platform and register through the Max Rebate link; your rebate is set up automatically",
+   "TMGM, registered within 3 days: submit your registered email; rebates are usually switched on the same day. Exness: ask Exness support to change your partner.",
    "For trading teams, communities and client channels",
    "You complete the process yourself. Max Rebate never requests passwords, codes or bank-card details.",
    "Gold rebate only. Spread, slippage, swaps and other costs are not included.",
@@ -72,8 +72,8 @@
      "a": "Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded."
     },
     {
-     "q": "Can an existing TMGM account apply?",
-     "a": "You can request a review. Attribution or group changes remain subject to platform rules."
+     "q": "I already have an account. Can I still get rebates?",
+     "a": "TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner."
     },
     {
      "q": "When is the rebate credited?",
@@ -102,8 +102,8 @@
      "a": "指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。"
     },
     {
-     "q": "已有 TMGM 账户还能申请吗？",
-     "a": "可以先提交查询。能否调整归属、转组或开启返佣，需要按平台规则人工确认。"
+     "q": "已有账户还能拿返佣吗？",
+     "a": "TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。"
     },
     {
      "q": "返佣什么时候到账？",
@@ -569,6 +569,27 @@
    "title": "Risk Disclaimer｜满返网风险声明",
    "description": "满返网 Max Rebate 风险声明。",
    "text": "重要： 差价合约（CFD）、外汇及其他杠杆交易产品具有高风险，可能造成快速亏损。 不构成个人投资建议 本网站内容用于一般信息、交易成本说明、返佣信息和申请支持，不构成个人金融或交易建议。 返佣不降低市场风险 返佣可能返还部分符合条件的佣金或交易成本，但不会减少价格波动、杠杆、滑点、流动性、强制平仓或其他交易风险。 历史记录不是未来保证 历史返佣记录、Top IB 数据、成本示例和计算结果不保证未来返佣、交易表现或收益。 平台规则可能变化 点差、手续费、返佣比例、产品、账户组别和结算方式可能变化，以对应平台官方信息为准。"
+  },
+  {
+   "url": "https://max-rebate.com/shipin-fan-yong-zenme-na.html",
+   "lang": "zh-CN",
+   "title": "TMGM、Exness 返佣怎么拿？1 分钟实操视频｜满返网",
+   "description": "1 分钟真实网站演示：选 TMGM 或 Exness，没有账户就用链接注册，已注册就提交注册邮箱申请。TMGM 返佣下一个工作日到账，Exness 每天自动发放，全程不要密码和验证码。",
+   "text": "用链接开 TMGM 账户 ↗ 用链接开 Exness 账户 ↗ 已注册：提交申请 视频要点与旁白 点时间可跳到对应位置。 时长 0:57 0:00 满返网是什么 这是满返网，一个独立的交易返佣网站。TMGM 和 Exness 的代理佣金，百分之百返给你。 0:10 选平台 先选平台。TMGM 黄金每手返 20 美元，Exness 标准账户返点差的百分之二十。 0:19 新账户：用链接注册 还没有账户？点开户，用这个链接注册，返佣关系就自动建立。 0:26 已注册：提交申请 已经在 TMGM 官网注册了？点提交申请，填上注册邮箱就行。三天内注册的，一般当天开通。 0:37 照常交易，按时到账 之后照常交易。TMGM 每天结算，下一个工作日到账；Exness 由系统每天自动发放。全程不需要交易密码，也不需要验证码。 0:50 开始拿返佣 打开满返网，选好平台，现在就把返佣拿回来。 下一步 TMGM、Exness 返佣对比 刚注册 TMGM 怎么拿返佣 TMGM 返佣多久到账 Exness 返佣说明 TMGM 返佣怎么算？ 全部视频"
+  },
+  {
+   "url": "https://max-rebate.com/shipin-tmgm-fan-yong-zenme-suan.html",
+   "lang": "zh-CN",
+   "title": "TMGM 返佣怎么算？45 秒视频看懂公式｜满返网",
+   "description": "TMGM 返佣 ≈ 合资格交易手数 × 每手返佣标准。45 秒视频以标准账户黄金每手 20 美元、10 手约返 200 美元为例，讲清决定金额的四个因素，以及返佣不能抵消的成本。",
+   "text": "用链接开 TMGM 账户 ↗ 提交申请 图文版和计算方法 视频要点与旁白 点时间可跳到对应位置。 时长 0:46 0:00 一个公式就够 TMGM返佣怎么算？其实一个公式就够了。 0:06 公式 合资格交易手数，乘以对应账户和品种的每手返佣标准，就是预计返佣。 0:13 例子：10 手黄金 比如标准账户黄金每手20美元，完成10手合资格的黄金交易，大约返200美元。 0:21 四个因素 实际金额由四个因素决定：账户类型、交易品种、有效手数，以及返佣关系是否在交易前已经生效。 0:31 返佣不能抵消什么 注意，返佣不能抵消点差、滑点、隔夜费或交易亏损。最终金额以平台后台记录为准。 0:40 下一步 完整说明和返佣计算器，请看满返网。 下一步 TMGM 返佣怎么算（图文） TMGM 黄金返佣与成本 交易记录核对返佣手数 TMGM、Exness 返佣怎么拿？ 全部视频"
+  },
+  {
+   "url": "https://max-rebate.com/shipin.html",
+   "lang": "zh-CN",
+   "title": "视频教程：TMGM、Exness 返佣实操｜满返网",
+   "description": "满返网视频教程：用真实网站演示 TMGM、Exness 返佣怎么拿、怎么算。每条视频一两分钟，带中文字幕、旁白全文和对应的开户、申请入口。",
+   "text": "0:57 TMGM、Exness 返佣怎么拿？ 真实网站演示：没有账户就用链接注册，已注册就提交申请，两步拿回返佣。 0:46 TMGM 返佣怎么算？ 一个公式：合资格交易手数 × 每手返佣标准 ≈ 预计返佣。 English videos →"
   },
   {
    "url": "https://max-rebate.com/terms.html",
@@ -1470,6 +1491,20 @@
    "text": "1 准备申请资料 准备姓名、国家或地区、联系方式和 TMGM 注册邮箱。 2 填写账户信息 填写交易账号并选择账户状态。 3 核对并授权 确认资料准确，勾选联系和隐私授权。 4 保存申请编号 提交表单并保存系统生成的申请编号。 申请需要人工审核，提交成功不代表一定获批。 相关指南 全部指南"
   },
   {
+   "url": "https://max-rebate.com/video-tmgm-exness-rebate-walkthrough-en.html",
+   "lang": "en",
+   "title": "How to Get TMGM & Exness Rebates: 1-Minute Walkthrough | Max Rebate",
+   "description": "A 1-minute walkthrough of max-rebate.com: open a TMGM or Exness account through the link, or apply with your registration email. TMGM rebates are paid the next business day; Exness pays daily.",
+   "text": "Open a TMGM account ↗ Open an Exness account ↗ Already registered: apply Key moments and narration Select a time to jump to that point. Length 1:02 0:00 What Max Rebate is This is Max Rebate, an independent trading rebate website. It returns one hundred percent of the TMGM and Exness partner commission to you. 0:11 Pick a platform First, pick a platform. TMGM pays up to twenty dollars per lot on gold. Exness returns twenty percent of the spread on Standard accounts. 0:21 New account: use the link No account yet? Open one through the Max Rebate link, and your rebate is set up automatically. 0:28 Already registered: apply Already registered on the TMGM website? Submit an application with your registration email. If you signed up within three days, it's usually switched on the same day. 0:39 Trade as usual, get paid Then just trade as usual. TMGM rebates are settled daily and paid the next…"
+  },
+  {
+   "url": "https://max-rebate.com/videos-en.html",
+   "lang": "en",
+   "title": "Video Guides: TMGM & Exness Rebates | Max Rebate",
+   "description": "Max Rebate video guides: short demos of the real site showing how to get TMGM and Exness rebates, with English captions, full narration and links to open an account or apply.",
+   "text": "1:02 How to get TMGM and Exness rebates A demo of the real site: register through the link or apply, and get your rebates back. 中文视频 →"
+  },
+  {
    "url": "https://max-rebate.com/waihui-bao-cang.html",
    "lang": "zh-CN",
    "title": "爆仓是什么？保证金比例怎么算、怎样避免爆仓｜满返网",
@@ -1644,7 +1679,7 @@
    "lang": "zh-CN",
    "title": "TMGM 指南目录：开户、返佣、出入金、交易问题、代理｜满返网",
    "description": "满返网 TMGM 指南目录，按开户、返佣、出入金、交易问题和代理分组，汇总中文指南与操作教程，并附英文指南入口。新用户可先阅读开户和账户类型说明，再按需要查找申请、资金操作或问题排查步骤。",
-   "answer": "本目录汇总满返网的中文指南和操作教程，覆盖开户、返佣、出入金、交易问题和代理合作，并附英文指南。新用户建议先看 开户注册 和 账户类型 ，再阅读返佣申请与出入金说明。"
+   "answer": "本目录汇总满返网的中文指南和操作教程，覆盖开户、返佣、出入金、交易问题和代理合作，并附英文指南。新用户建议先看 开户注册 和 账户类型 ，再阅读返佣申请与出入金说明。想先看操作演示，可以看 视频教程 。"
   }
  ]
 }

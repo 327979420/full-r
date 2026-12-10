@@ -2,7 +2,7 @@
 
 > 独立的外汇与黄金交易返佣信息服务网站，提供TMGM、Exness等平台的返佣与Introducing Broker合作信息，并非任何交易平台的官方网站。
 
-Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，下一个工作日到交易账户。
+Max Rebate 满返网是独立的多平台交易返佣服务：TMGM 标准账户黄金返佣 $20/手，Exness 标准账户返点差的 20%，代理佣金 100% 返给你，不需要交易密码。
 
 ## 关键事实 / Key facts
 
@@ -27,7 +27,7 @@ Source: https://max-rebate.com/#faq
 
 - **返佣会影响点差或交易条件吗？** 按满返网当前方案，不因为返佣服务额外加点差；实际交易条件仍由平台、账户组别和市场环境决定。
 - **“100% 返佣”是什么意思？** 指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。
-- **已有 TMGM 账户还能申请吗？** 可以先提交查询。能否调整归属、转组或开启返佣，需要按平台规则人工确认。
+- **已有账户还能拿返佣吗？** TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。
 - **返佣什么时候到账？** 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。
 - **网站会要求交易密码吗？** 不会。不要提交交易密码、投资者密码、验证码、银行卡密码或证件图片。
 - **返佣是不是稳赚？** 不是。返佣只能抵减部分符合条件的交易成本，不降低市场风险，也不保证盈利。
@@ -39,7 +39,7 @@ Source: https://max-rebate.com/en.html#faq
 
 - **Does the rebate change spreads or trading conditions?** Under the current Max Rebate plan, the rebate service does not add a spread markup. Actual conditions still depend on the platform, account group and market.
 - **What does “100% rebate” mean?** Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded.
-- **Can an existing TMGM account apply?** You can request a review. Attribution or group changes remain subject to platform rules.
+- **I already have an account. Can I still get rebates?** TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner.
 - **When is the rebate credited?** Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day.
 - **Will the site ask for trading passwords?** No. Never send passwords, verification codes, card passwords or identity-document images.
 - **Does a rebate guarantee profit?** No. A rebate may reduce eligible costs but does not reduce market risk or guarantee profit.
@@ -47,11 +47,11 @@ Source: https://max-rebate.com/en.html#faq
 
 ## 首页与语言版本 / Homepage and languages
 
-- [TMGM 返佣最高 $20/手·100% 返还](https://max-rebate.com/): Max Rebate 满返网提供独立的 TMGM 返佣服务：标准账户黄金最高 $20/手，合资格返佣 100% 返还，每天结算，下一个工作日到交易账户。
-- [TMGM 返佣最高 $20/手·100% 返還](https://max-rebate.com/zh-hant.html): Max Rebate 滿返網提供獨立的 TMGM 返佣服務：標準帳戶黃金最高 $20/手，合資格返佣 100% 返還，每天結算，下一個工作日到交易帳戶。
-- [TMGM Rebate up to $20/lot, 100% Returned](https://max-rebate.com/en.html): Max Rebate is an independent TMGM rebate service: up to $20 per lot on Standard-account gold, 100% of the eligible rebate returned, settled daily and credited to the trading account the next business day.
-- [Rebat TMGM sehingga $20/lot, 100% dipulangkan](https://max-rebate.com/ms.html): Max Rebate ialah perkhidmatan rebat TMGM yang bebas: sehingga $20 setiap lot untuk emas akaun Standard, 100% rebat layak dipulangkan, diselesaikan setiap hari dan dikreditkan ke akaun dagangan pada hari bekerja berikutnya.
-- [รีเบต (เงินคืน) TMGM สูงสุด $20/ล็อต คืน 100%](https://max-rebate.com/th.html): Max Rebate บริการรีเบต (เงินคืนค่าคอมมิชชัน) TMGM อิสระ: ทองคำบัญชี Standard สูงสุด $20 ต่อล็อต คืนรีเบตที่มีสิทธิ์ 100% จ่ายทุกวัน เข้าบัญชีเทรดในวันทำการถัดไป
+- [TMGM、Exness 返佣：代理佣金 100% 返还](https://max-rebate.com/): Max Rebate 满返网是独立的多平台交易返佣服务：TMGM 标准账户黄金返佣 $20/手，Exness 标准账户返点差的 20%，代理佣金 100% 返给你，不需要交易密码。
+- [TMGM、Exness 返佣：代理佣金 100% 返還](https://max-rebate.com/zh-hant.html): Max Rebate 滿返網是獨立的多平台交易返佣服務：TMGM 標準帳戶黃金返佣 $20/手，Exness 標準帳戶返點差的 20%，代理佣金 100% 返給你，不需要交易密碼。
+- [TMGM & Exness Rebates: 100% of the Partner Commission Back](https://max-rebate.com/en.html): Max Rebate is an independent multi-platform rebate service: $20 per lot on TMGM Standard-account gold and 20% of the spread on Exness Standard accounts. 100% of the partner commission goes back to you; no trading password needed.
+- [Rebat TMGM & Exness: 100% Komisen Rakan Dipulangkan](https://max-rebate.com/ms.html): Max Rebate ialah perkhidmatan rebat berbilang platform yang bebas: $20 setiap lot untuk emas akaun Standard TMGM dan 20% daripada spread untuk akaun Standard Exness. 100% komisen rakan dipulangkan kepada anda; kata laluan dagangan tidak diperlukan.
+- [รีเบต TMGM และ Exness: คืนค่าคอมมิชชันพาร์ทเนอร์ 100%](https://max-rebate.com/th.html): Max Rebate บริการรีเบตอิสระหลายแพลตฟอร์ม: ทองคำบัญชี Standard ของ TMGM ได้ $20 ต่อล็อต และบัญชี Standard ของ Exness ได้ 20% ของสเปรด คืนค่าคอมมิชชันพาร์ทเนอร์ให้คุณ 100% ไม่ต้องใช้รหัสผ่านซื้อขาย
 
 ## 视频 / Videos
 
