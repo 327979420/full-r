@@ -33,6 +33,7 @@ const ORG = {
   alternateName: ["Max Rebate", "满返网", "Max Rebate 满返网", "max-rebate.com"],
   url: `${SITE}/`,
   logo: `${SITE}/assets/logo-512.png`, // raster 512x512; search engines do not use SVG logos reliably
+  sameAs: ["https://www.youtube.com/@MaxRebater"],
   disambiguatingDescription: "满返网 Max Rebate（max-rebate.com，带连字符）是外汇与黄金交易返佣信息网站，与名字相近的购物返现网站 maxrebates.com 无关。Not affiliated with the shopping cashback site maxrebates.com."
 };
 const DEFAULT_IMAGE = `${SITE}/assets/og-image.jpg`; // 1200x630
