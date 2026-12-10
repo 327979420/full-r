@@ -470,6 +470,23 @@ html { scroll-padding-top: 150px; scroll-padding-bottom: 140px; }
   .mobilebar a { display: flex; align-items: center; justify-content: center; }
   body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
 }
+/* Hero: live platform names (filled from data/platforms.json by build-locales) */
+.hero .hero-proof .hero-rate b.hero-platforms {
+  display: block;
+  font-size: clamp(32px, 3.2vw, 46px);
+  line-height: 1.15;
+}
+.hero .hero-proof .hero-platforms small.platform-names {
+  color: #fff;
+  font-size: inherit;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+@media (max-width: 760px) {
+  .hero .hero-proof .hero-rate b.hero-platforms { font-size: 22px; line-height: 1.3; }
+}
+.comparison small.platform-names { font-size: inherit; color: inherit; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .ticker-track { animation: none; }
