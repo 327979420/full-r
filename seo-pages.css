@@ -21,3 +21,6 @@
 .agent-shots figure img{max-height:620px;object-fit:contain;background:#0b2a6b}
 .card figcaption,.shot-note{font-size:13px;color:var(--muted)}
 @media(max-width:640px){.agent-shots{grid-template-columns:1fr}.agent-shots figure:last-child img{max-width:240px;margin:auto}}
+.hero-compact{padding:44px 0 38px}.hero-compact h1{font-size:clamp(30px,4.2vw,44px);margin:8px 0 10px}.hero-compact p{font-size:16px}.hero-compact .actions{margin-top:18px}
+.card.answer ul{margin:6px 0 0}.card .steps figure{margin:12px 0 4px;max-width:520px}
+.page-note{font-size:13px;color:var(--muted);margin:4px 2px 0}
