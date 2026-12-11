@@ -187,23 +187,11 @@
    "lang": "en",
    "title": "Why Forex Spreads Widen: News, Rollover & Stop Losses | Max Rebate",
    "description": "Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.",
-   "answer": "A variable spread can widen when available liquidity falls or uncertainty rises, including around market openings, rollover and important news. The spread is Ask minus Bid. A wider gap alone does not prove that a particular quote or fill was correct or incorrect.",
+   "answer": "Spread = Ask − Bid. It widens around market opens, daily rollover, major news and holidays. Avoid opening new trades in those minutes and give stops room.",
    "faq": [
     {
-     "q": "Why can spreads widen around rollover or news?",
-     "a": "Available liquidity and pricing uncertainty can change. Check the instrument's schedule and the actual quotes; there is no guaranteed widening amount or recovery time."
-    },
-    {
-     "q": "Does 20 points always mean 20 pips?",
-     "a": "No. Confirm the point size and pip convention for the symbol. Under the example assumptions above, 20 points equals 2 pips."
-    },
-    {
-     "q": "Does a wider spread always trigger a stop loss?",
-     "a": "No. The relevant trigger price must reach the order condition. Check the order direction and symbol rules, rather than treating spread widening alone as a trigger."
-    },
-    {
-     "q": "Is spread widening the same as slippage?",
-     "a": "No. Spread is the gap between simultaneous quotes; slippage concerns the fill relative to a reference price. Review them separately for the event in question."
+     "q": "Does a wider spread always trigger a stop?",
+     "a": "No. The relevant price (Bid or Ask) must reach the stop."
     }
    ]
   },
@@ -212,23 +200,15 @@
    "lang": "en",
    "title": "Forex Trading Costs: Spread, Commission, Swap & Rebates | Max Rebate",
    "description": "Calculate forex trading costs in one currency. Compare spreads, commissions, swaps, slippage and rebates, with a worked example and a checklist to avoid double counting.",
-   "answer": "Estimated net cost = spread cost + commission + signed swap cost + signed slippage cost − eligible rebate. Convert every item to the same currency and use the same position size and holding period. Count a financing charge or adverse slippage as a positive cost, and a credit or favourable slippage as negative. Use it to compare accounts. It is not an extra deduction from a trade profit you have already calculated.",
+   "answer": "Net cost = spread + commission + swap + slippage − rebate, all in the same currency. A swap credit or favourable slippage counts as negative. Use it to compare accounts, not to deduct again from a profit you already calculated.",
    "faq": [
     {
-     "q": "Are spread and commission the same cost?",
-     "a": "No. Spread is the bid/ask price gap; commission is a separate charge where applicable. Check both and whether commission is quoted per side or round trip."
-    },
-    {
-     "q": "Does a rebate refund every trading cost?",
-     "a": "No. Subtract only the eligible rebate under the confirmed arrangement. Do not assume that spreads, commissions, financing or losses will all be refunded."
-    },
-    {
-     "q": "Should I subtract the spread from my statement profit?",
-     "a": "Not again if that profit was calculated from actual entry and exit prices. Check separately whether the figure already includes commissions, fees, swaps and any rebate."
+     "q": "Is a lower-spread account always cheaper?",
+     "a": "No. It usually charges commission and may pay a smaller rebate. Compare net cost."
     },
     {
      "q": "Can I compare a rebate in dollars with a spread in points?",
-     "a": "Only after converting both to the same currency and position size using the instrument's specifications. Confirm the units and use eligible trading volume, not an assumed universal value per point."
+     "a": "Only after converting the spread to money with the symbol's specification."
     }
    ]
   },
@@ -382,47 +362,19 @@
    "lang": "en",
    "title": "Trading Rebates Explained: Meaning, IB Rebates & Examples | Max Rebate",
    "description": "A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.",
-   "answer": "A trading rebate is money paid back to a trader for every standard lot traded. It comes from the commission a broker pays an Introducing Broker (IB), who returns part or all of it. Also called a forex rebate or IB rebate. It is paid on winning and losing trades alike. TMGM STD at Max Rebate: USD 10 per lot on forex, USD 20 per lot on gold ( current table ). It lowers trading costs but is not a profit. Eligibility depends on account attribution and approval.",
+   "answer": "An IB (Introducing Broker) introduces clients to a broker and earns commission on their trading. A rebate is the part of that commission the IB returns to you. A full rebate returns all of it, with no service cut. TMGM STD at Max Rebate: USD 10 per lot forex, USD 20 per lot gold, paid the next business day. Paid on winning and losing trades alike. It is not a profit and does not refund all costs.",
    "faq": [
     {
-     "q": "Does a 100% rebate refund all trading costs?",
-     "a": "No. At Max Rebate it refers to the eligible commission received and returnable under the arrangement. Spreads, fees and other trading costs are not automatically refunded in full."
-    },
-    {
-     "q": "Do losing trades earn rebates?",
-     "a": "Yes. Rebates are based on eligible lots traded, not on whether a trade made or lost money. A rebate reduces part of the cost of a trade; it does not cover the loss itself."
-    },
-    {
      "q": "Does using a rebate service raise my spread?",
-     "a": "No. The rebate comes from the commission the broker already pays the IB. Spreads and trading conditions are set by the platform and account group, not by the rebate service."
+     "a": "No. Spreads are set by the platform and account group."
     },
     {
-     "q": "When are TMGM rebates paid at Max Rebate?",
-     "a": "Rebates are settled daily. Rebates for trades closed on one day are credited to the matching MT4/MT5 trading account the next business day, subject to platform records and approval."
-    },
-    {
-     "q": "Are forex rebate services legit?",
-     "a": "The rebate itself is a common arrangement: the broker pays the IB a commission on eligible lots, and the service returns part of it to the trader. Whether a particular service can be trusted depends on how it works. A reliable one:"
-    },
-    {
-     "q": "Do I need to give my trading password to get rebates?",
-     "a": "No. A rebate application needs only the email address registered with TMGM. Max Rebate never asks for trading or investor passwords, verification codes or card details. Treat any rebate service that asks for them as a warning sign."
+     "q": "Do I need to give my trading password?",
+     "a": "No. Only the email registered with TMGM. Treat any service that asks for passwords as a warning sign."
     },
     {
      "q": "Does submitting the form activate rebates?",
-     "a": "No. Submission starts a review. Account attribution, eligibility and the applicable terms must be confirmed before rebates can be treated as active."
-    },
-    {
-     "q": "How can I check a rebate payment?",
-     "a": "Compare the confirmed product rate and eligible standard lots with the amount recorded by the platform. Keep pending estimates separate from money received, and ask for a review if the records differ."
-    },
-    {
-     "q": "Why can a rebate differ from my estimate for the same trading volume?",
-     "a": "Check that both records cover the same account, instrument and reporting period, using the confirmed account rate and eligible standard lots. Estimates, pending amounts (if shown) and actual credits are different states. Ask for a review if the records still differ; order count alone does not establish an underpayment."
-    },
-    {
-     "q": "What should I prepare before asking about a rebate difference?",
-     "a": "Prepare your application reference, if available, the instrument, the reporting period and time zone, and the eligible volume, estimate and actual credit shown in the relevant records. Confirm the required supporting details through the existing contact channels. Do not publish full account records or share passwords or verification codes."
+     "a": "No. Rebates start after review and approval."
     }
    ]
   },
@@ -541,63 +493,19 @@
    "lang": "en",
    "title": "TMGM Withdrawal: How Long It Takes, Methods and Rules | Max Rebate",
    "description": "How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.",
-   "answer": "TMGM reviews withdrawal requests within 24 hours, weekends included. The money goes back the way it came in, and only to an account in your own name. USDT: usually 30 minutes to 3 hours after approval, slower during US trading hours. Some methods pay only on business days. Minimum withdrawal: USD 100. Common rejections: not withdrawing in proportion to each deposit channel, or margin level at or below 200% (1000% at weekends). Deposits: USDT and USDC usually instant; yuan channels about 10–15 minutes; bank wire about 1–4 business days.",
+   "answer": "Deposits: USDT and USDC instant; Alipay and WeChat about 10 minutes, Jifubao about 15; wire 1–4 business days. Withdrawals: back the way the money came in, only to your own account; reviewed within 24 hours; USDT usually 30 minutes to 3 hours after approval. Minimum withdrawal USD 100.",
    "faq": [
     {
-     "q": "How long does a TMGM deposit take?",
-     "a": "As shown in the client portal in October 2026: USDT and USDC are instant, Alipay and WeChat Pay take about 10 minutes, Jifubao about 15 minutes, and bank wire about 1–4 business days. Rely on the deposit page."
+     "q": "My withdrawal has been under review for a while.",
+     "a": "Check your registered email for TMGM's review email. Usual causes: not withdrawing in proportion to each channel, or margin level too low."
     },
     {
-     "q": "How long does a TMGM withdrawal take?",
-     "a": "Withdrawal requests are reviewed within 24 hours. USDT withdrawals usually arrive 30 minutes to 3 hours after approval, more slowly during US trading hours; for other channels, rely on the withdrawal page."
+     "q": "What is the minimum deposit?",
+     "a": "TMGM lists USD 100 for CLASSIC and EDGE, USD 50 via USDT. Your client portal shows the exact amount."
     },
     {
-     "q": "My withdrawal has been “under review” for a while. Why?",
-     "a": "Withdrawal requests are reviewed within 24 hours; for requests made at the weekend, some methods pay on a business day. If a request is still under review after one business day, check your registered email for a review email from TMGM."
-    },
-    {
-     "q": "Can I withdraw at the weekend?",
-     "a": "Yes, you can submit a request and it is reviewed within 24 hours, but some methods pay on a business day. With open positions, your margin level after a weekend withdrawal must be above 1000%."
-    },
-    {
-     "q": "What is the minimum deposit at TMGM?",
-     "a": "TMGM's website (2026-12-01) lists USD 100 for the CLASSIC and EDGE accounts and USD 50 for its USDT channel. Minimums differ by method, so rely on the amount your client portal shows."
-    },
-    {
-     "q": "What is the minimum withdrawal at TMGM?",
-     "a": "USD 100 or the equivalent in your account currency. If your balance is lower, the system fills in the full balance for you to withdraw, subject to the payment channel's minimum."
-    },
-    {
-     "q": "Can I withdraw to a Binance or other exchange wallet?",
-     "a": "No. TMGM pays only to a personal wallet address you hold yourself and says not to use an exchange wallet, as the withdrawal may fail or the funds may not be credited."
-    },
-    {
-     "q": "Can I withdraw while I have open trades?",
-     "a": "Yes. The margin level after the withdrawal must be above 200% on weekdays and above 1000% at weekends for the request to be approved."
-    },
-    {
-     "q": "I deposited in Chinese yuan. Can I withdraw in USDT?",
-     "a": "Not for the deposited amount, which must go back the way it came in. Profits above your deposits are less restricted and can usually go through any channel you have used; rely on the options the withdrawal page shows."
-    },
-    {
-     "q": "Which network do USDT withdrawals use?",
-     "a": "USDT: TRC20, ERC20 or BEP20. USDC: ERC20 only. The address must match the network you select. Withdraw only to your own personal wallet, not an exchange wallet. A wallet address can be linked to only one TMGM client portal. USDT withdrawals usually arrive 30 minutes to 3 hours after approval."
-    },
-    {
-     "q": "I deposited through Alipay. Can I withdraw back to Alipay?",
-     "a": "No, and not to WeChat either. Yuan withdrawals go only to a mainland China bank card in your own name; Hong Kong, Macau and overseas cards do not work. The deposited amount goes to the card linked to that Alipay account."
-    },
-    {
-     "q": "Can I withdraw to a family member's or friend's bank card?",
-     "a": "No. TMGM pays only to accounts in your own name, a standard anti-money-laundering requirement. Yuan withdrawals must go to a bank card in your own name, and USDT only to your own wallet."
-    },
-    {
-     "q": "Why is my deposit still not credited?",
-     "a": "Usually the payment proof was not uploaded, or the network fee made the credited amount differ from the submitted amount. Include the fee when you submit and upload the proof as the page asks."
-    },
-    {
-     "q": "Why was my withdrawal request rejected?",
-     "a": "Usually because you deposited through several channels but did not withdraw in proportion to each channel's total, or because the withdrawal would leave your margin level at or below 200% (1000% at weekends). Adjust the amount or channel as the review email explains, then submit again."
+     "q": "How do I withdraw rebates?",
+     "a": "Rebates are in your trading account; use the normal withdrawal process."
     }
    ]
   },
@@ -606,27 +514,11 @@
    "lang": "en",
    "title": "Does TMGM Allow EAs, Scalping and Hedging? Free VPS Rules | Max Rebate",
    "description": "TMGM's MT4 page says EAs, scalping and hedging are allowed. The free Basic VPS needs 7 lots a month for existing clients, or a USD 3,000 deposit for new clients. EA trades earn rebates like manual trades.",
-   "answer": "Yes. TMGM's MT4 page says the platform supports Expert Advisors, has no scalping restrictions and lets you hedge with opposite or related positions. TMGM lists both EDGE and CLASSIC accounts as EA compatible. The free Basic VPS needs 7 lots traded in the month for existing clients, or a deposit of at least USD 3,000 for new clients.",
+   "answer": "Yes. TMGM's MT4 page allows EAs, has no scalping restrictions and allows hedging. EDGE and CLASSIC accounts are both listed as EA compatible. Free Basic VPS: existing clients trade 7 lots a month; new clients deposit at least USD 3,000.",
    "faq": [
     {
-     "q": "Does TMGM allow Expert Advisors?",
-     "a": "Yes. TMGM's MT4 page says the platform supports Expert Advisors for automated trading, and its account types page lists both EDGE and CLASSIC as EA compatible."
-    },
-    {
-     "q": "Does TMGM allow scalping?",
-     "a": "Yes. TMGM's MT4 page says there are no scalping restrictions."
-    },
-    {
-     "q": "Is the TMGM VPS free?",
-     "a": "Free if you meet the conditions: existing clients need 7 lots traded before the month-end review, and new clients need a deposit of USD 3,000 for Basic or USD 20,000 for High Frequency. The free offer is for a Basic VPS. Checked 2026-11-24; TMGM's page applies."
-    },
-    {
-     "q": "Do trades placed by an EA earn rebates?",
-     "a": "Yes. EA trades are counted the same way as manual trades, by eligible closed standard lots. Using an EA does not change the rebate."
-    },
-    {
      "q": "Will TMGM suddenly restrict my account for using an EA?",
-     "a": "In normal use, usually not. If TMGM considers a trading pattern risky, it generally emails first and explains what to adjust. If nothing changes after the reminder, TMGM may act under the client agreement."
+     "a": "Usually not. If a pattern looks risky, TMGM generally emails first; adjust as asked. (Based on client cases, not a TMGM statement.)"
     }
    ]
   },
@@ -871,27 +763,11 @@
    "lang": "en",
    "title": "TMGM Lot Size and Pip Value: Forex, Gold, Oil and US30 | Max Rebate",
    "description": "At TMGM, 1 lot of gold is 100 oz, so a USD 1 move is USD 100 per lot. 1 lot of EURUSD is EUR 100,000 and a pip is worth USD 10. Tables for 0.1 and 0.01 lots, margin and rebates.",
-   "answer": "One standard lot of gold (XAUUSD) is 100 troy ounces, so a USD 1 move in the gold price is USD 100 per lot. One lot of EURUSD is EUR 100,000, and a 1-pip move (0.0001) is USD 10. Instrument 1 standard lot Price move Profit or loss per lot Forex (EURUSD) EUR 100,000 1 pip (0.0001) USD 10 Gold (XAUUSD) 100 oz USD 1.00 USD 100 US oil (XTIUSD) 100 barrels USD 0.01 USD 1 The minimum trade is 0.01 lots, and profit, loss and rebates scale with the lot size.",
+   "answer": "Gold: 1 lot = 100 oz, so a USD 1 move is USD 100. EURUSD: 1 lot = EUR 100,000, so a 1-pip move (0.0001) is USD 10. Minimum 0.01 lots; profit, loss and rebates scale with lot size.",
    "faq": [
     {
-     "q": "How many ounces is 1 lot of gold at TMGM?",
-     "a": "One standard lot of XAUUSD is 100 troy ounces, 0.1 lots is 10 ounces and 0.01 lots is 1 ounce. A USD 1 move in the gold price is USD 100 per standard lot."
-    },
-    {
-     "q": "How much is 0.01 lots of gold per USD 1 move?",
-     "a": "USD 1. A 0.01-lot gold position is 1 ounce, so each USD 1 change in the price is a USD 1 profit or loss, before spread, commission and swap."
-    },
-    {
-     "q": "Do I need USD 100,000 to trade 1 lot of forex?",
-     "a": "No. The contract is 100,000 units of the base currency, but opening it needs only margin: contract value ÷ leverage. EURUSD at 1.10 with 1:100 leverage needs about USD 1,100. Your account's leverage applies."
-    },
-    {
-     "q": "What is a spread of 12 in MT4/MT5 worth?",
-     "a": "On a five-decimal pair such as EURUSD, 12 is 12 points, which is 1.2 pips. At USD 10 per pip on one lot, that is about USD 12."
-    },
-    {
-     "q": "What does \"100 points\" mean in the index rebate table?",
-     "a": "An index rebate point is 0.01 of an index point, so 100 points is one index point. TMGM's US30 contract is USD 10 per index point, so 100 points is about USD 10 per lot."
+     "q": "Where do I check the contract size?",
+     "a": "Right-click the symbol in Market Watch and choose Specification."
     }
    ]
   },
@@ -934,35 +810,19 @@
    "lang": "en",
    "title": "TMGM MT4/MT5 Login Not Working? Fix \"Invalid Account\" | Max Rebate",
    "description": "Can't log in to TMGM MT4 or MT5 for the first time? Check the server name in your Client Portal, log in with the trading account number and trading password, then ask TMGM to check activation.",
-   "answer": "In first-login cases Max Rebate has helped with, roughly six in ten were the wrong server, three in ten a password problem, and one in ten a trading account that was not yet active. Pick the exact server shown for your account on the Client Portal home page. Log in with the trading account number and trading password, typed by hand. If both are right and it still fails, ask TMGM to check that the account is active.",
+   "answer": "In first-login cases Max Rebate has seen, about 6 in 10 were the wrong server, 3 in 10 the password, 1 in 10 an inactive account. Log in with the numeric trading account number, not your email. Never send your password or a verification code to anyone.",
    "faq": [
     {
-     "q": "What does \"Invalid Account\" mean in TMGM MT4?",
-     "a": "MT4 could not match your login details on the selected server. TMGM says the usual cause is choosing the wrong server. Check the server name shown on the Client Portal home page, then try the trading password again."
+     "q": "What does “Invalid Account” or “Authorization Failed” mean?",
+     "a": "The server, account number or password is wrong. Usually the server."
     },
     {
-     "q": "Do I log in to MT4/MT5 with my email or my account number?",
-     "a": "With the trading account number, the string of digits shown in the Client Portal. Your email address is for the Client Portal, not for MT4/MT5."
+     "q": "I can see the account but can't trade.",
+     "a": "You may have used the read-only investor password. Log in with the trading password."
     },
     {
-     "q": "Is the Client Portal password the same as the MT4/MT5 password?",
-     "a": "No. TMGM's Help Centre says they are two separate passwords. Use the trading account password in MT4/MT5, and reset it in the Client Portal if you have forgotten it."
-    },
-    {
-     "q": "Why can I see my account but not place trades?",
-     "a": "You may have logged in with the investor password, which is read-only: you can view the account but not trade. Log in again with the trading password."
-    },
-    {
-     "q": "What does \"Authorization Failed\" mean?",
-     "a": "TMGM says the login details are incorrect. Check three things: the trading server, the trading account number and the trading password."
-    },
-    {
-     "q": "Why has my trading account disappeared?",
-     "a": "TMGM automatically archives a trading account that has a zero balance and no deposit or withdrawal for 180 consecutive days. It cannot be restored, but you can apply for a new MT4/MT5 account in the Client Portal."
-    },
-    {
-     "q": "How long does account activation take?",
-     "a": "There is no fixed time because TMGM checks it manually. Contact live chat or email support with your trading account number and follow their reply."
+     "q": "My trading account disappeared.",
+     "a": "Accounts with zero balance and no deposit or withdrawal for 180 days are archived and cannot be restored. Open a new one in the Client Portal."
     }
    ]
   },
@@ -971,39 +831,15 @@
    "lang": "en",
    "title": "Just Opened a TMGM Account? Claim Rebates Within 3 Days | Max Rebate",
    "description": "Registered on TMGM's website or app without an agent link? Within 3 days of registering, submit only your registered email; rebate access is usually switched on the same day. No account number, password or ID needed.",
-   "answer": "Registered your TMGM account within the last 3 days, without another agent's link or invitation code? Submit your registered email, and rebate access is usually switched on the same day. No account number, password or ID is needed. Approval is subject to platform review. Account older than 3 days? Use the form or Telegram, Discord or QQ , whichever suits you, and Max Rebate will explain your options.",
+   "answer": "Registered within the last 3 days, without another agent's link or code: submit your registered email. Access is usually switched on the same day, subject to platform review. No account number, password or ID needed.",
    "faq": [
     {
-     "q": "I just registered with TMGM. Can I still get rebates?",
-     "a": "Yes. If you registered within the last 3 days and did not use another agent's link or invitation code, submit your registered email to apply. Approval is subject to platform review."
+     "q": "I forgot the invitation code. What now?",
+     "a": "Within 3 days, just submit your registered email; no need to register again."
     },
     {
-     "q": "How long does it take to switch on rebates after I submit my email?",
-     "a": "Usually the same day. Max Rebate emails the result to your registered email. Eligible trades count from then on: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day."
-    },
-    {
-     "q": "I forgot to enter an invitation code when registering. What now?",
-     "a": "Within 3 days of registering, simply submit your registered email; you do not need to register again. If more than 3 days have passed, submit your registered email anyway or contact Max Rebate on Telegram, Discord or QQ, and Max Rebate will explain your options."
-    },
-    {
-     "q": "What do I need to provide?",
-     "a": "Only the email address you used to register with TMGM. No trading account number, password, verification code, card details or ID images."
-    },
-    {
-     "q": "I registered through another agent's link. Can I apply?",
-     "a": "No. Accounts opened through another agent's link or invitation code already belong to that agent and cannot be moved this way."
-    },
-    {
-     "q": "When does the 3-day window start?",
-     "a": "From the moment you complete your TMGM registration. Submit within 3 days to apply directly."
-    },
-    {
-     "q": "I've had my TMGM account for months. Can I still get rebates?",
-     "a": "You can ask, but it is not guaranteed. Submit your registered email and answer “No” to “Was the account registered within 3 days?”. You can also ask on Telegram, Discord or QQ. Whether the account can be adjusted depends on its registration time, any existing agent relationship, account status, region and platform policy. Accounts opened through another agent's link or invitation code cannot be moved this way."
-    },
-    {
-     "q": "Will I get spam or sales messages after submitting?",
-     "a": "No. Your registered email is used only to process this application and tell you the result."
+     "q": "Will I get spam?",
+     "a": "No. Your email is used only for this application."
     }
    ]
   },
@@ -1012,27 +848,11 @@
    "lang": "en",
    "title": "TMGM Trading Hours: Gold, Silver, Oil and Forex in UTC | Max Rebate",
    "description": "TMGM server time is GMT+2 (GMT+3 in US daylight saving). Gold opens Sunday 23:01 UTC (Monday 07:01 in UTC+8) and pauses daily 21:59–23:01 UTC. Tables for gold, silver, oil and EURUSD.",
-   "answer": "Now (standard time, since 2 November 2026), TMGM gold opens on Sunday at 23:01 UTC, which is Monday 07:01 in UTC+8. From Monday to Thursday it pauses at 21:59 UTC and reopens at 23:01 UTC, and it closes for the week on Friday at 21:55 UTC. TMGM server time is GMT+2, or GMT+3 during US daylight saving. From 14 March 2027, US daylight saving starts and every time below moves one hour earlier in UTC.",
+   "answer": "Gold opens Sunday 23:01 UTC, pauses 21:59–23:01 UTC Monday to Thursday, closes Friday 21:55 UTC. From 14 March 2027 (US daylight saving), every time is one hour earlier. Holidays have their own schedule; MT4/MT5 and TMGM notices take priority.",
    "faq": [
     {
-     "q": "What time does TMGM gold open on Monday?",
-     "a": "In standard time, which applies now, gold opens on Sunday at 23:01 UTC, which is Monday 07:01 in UTC+8. During US daylight saving it opens an hour earlier, at 22:01 UTC."
-    },
-    {
-     "q": "What time zone is TMGM server time?",
-     "a": "TMGM's trading hours page says server time and charts are GMT+2, or GMT+3 during daylight saving. The switch follows US daylight saving."
-    },
-    {
-     "q": "Why does TMGM gold stop trading for an hour every day?",
-     "a": "The gold session in TMGM's schedule ends at 23:59 server time and restarts at 01:01, so there is a daily pause of about an hour. In standard time that is 21:59 to 23:01 UTC."
-    },
-    {
-     "q": "Do trading hours change when daylight saving ends?",
-     "a": "Not in server time, which moves with US daylight saving. In UTC and in places without daylight saving, such as UTC+8, the open and close are one hour later in standard time and one hour earlier once US daylight saving starts."
-    },
-    {
-     "q": "Where can I find holiday trading hours?",
-     "a": "Holiday sessions are set separately and announced by TMGM before each holiday. This page converts normal trading days only."
+     "q": "Why does gold stop for an hour every day?",
+     "a": "TMGM's gold session ends at 23:59 server time and restarts at 01:01."
     }
    ]
   },
