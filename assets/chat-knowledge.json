@@ -47,7 +47,7 @@
    "Max Rebate provides TMGM traders with a rebate service. It returns 100% of the eligible client rebate received, with no extra deduction or added spread markup.",
    "TMGM pays a fixed amount per lot (table below); Exness returns a share of the spread (further down).",
    "Figures use one standard lot. Final eligibility, rebate amount, spreads and conditions depend on the account group, executed trades and platform review.",
-   "“Highest rebate online” is based on publicly visible TMGM client-rebate pages reviewed on 10 Aug 2026. Publicly advertised rates can change.",
+   "Actual arrival time depends on the withdrawal page and bank processing.",
    "TMGM pays per lot and Exness returns a share of the spread; either way, 100% of the partner commission goes back to you.",
    "100% of the eligible returnable rebate Max Rebate receives goes to the client.",
    "The rebate service does not add an extra spread markup.",
@@ -137,13 +137,13 @@
    "lang": "zh-CN",
    "title": "提交返佣申请｜满返网 Max Rebate",
    "description": "提交满返网 TMGM 返佣或 Introducing Broker 申请。",
-   "text": "不想填表，或有问题想先问？直接联系满返网： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。申请结果和返佣资格以对应平台审核为准。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
+   "text": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。申请结果和返佣资格以对应平台审核为准。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
   },
   {
    "url": "https://max-rebate.com/contact.html",
    "lang": "zh-CN",
    "title": "Contact｜联系满返网 Max Rebate",
-   "description": "联系满返网 Max Rebate：QQ、Telegram、Discord。北京时间白天在线，消息当天回复。",
+   "description": "联系满返网 Max Rebate：QQ、Telegram、Discord。北京时间白天在线，一般 1–3 小时内回复。",
    "text": "联系渠道 选自己方便的方式：可以 填申请表 ，也可以加下面任意一个。QQ 群、Telegram 群和 Discord 公开频道里的消息大家都能看到，注册邮箱请私信管理员发。 QQ 群 群号 1092056275。电脑上用手机 QQ 扫码，手机上点下面的按钮 加入 QQ 群 ↗ Discord 社群交流与服务更新（服务器名：Itchy Fingers Trading） 加入 Discord ↗ Telegram 群 群内交流与服务更新 加入 Telegram 群 ↗ 查询申请 建议提供申请编号及平台注册邮箱，方便快速定位记录。 不要发送： 交易密码、验证码、银行卡密码或证件图片。"
   },
   {
@@ -688,11 +688,11 @@
     },
     {
      "q": "代理权限开通后，第一步要做什么？",
-     "a": "登录客户门户，在“协议及文档”里确认代理协议，刷新页面后就能切换到代理后台。后台可以查看佣金报告，也能找到自己的开户链接和邀请码。"
+     "a": "登录客户门户，在「协议及文档」里确认「推荐经纪人协议书」，刷新页面后就能切换到代理页面。代理页面可以查看佣金报告，也能找到自己的推荐码和开户链接。"
     },
     {
      "q": "代理的开户链接在哪里，会变吗？",
-     "a": "在代理后台的“组别与链接”里。链接是固定的，不会变动；客户通过链接开户后会自动归到你名下。给客户开户时，开户链接和邀请码选一种用就可以。"
+     "a": "在代理页面的「代理资料 → 组别及链接」里。链接是固定的，不会变动；客户通过链接开户后会自动归到你名下。给客户开户时，开户链接和邀请码选一种用就可以。"
     },
     {
      "q": "下级没有开代理权限，他的返佣归谁？",
@@ -700,7 +700,7 @@
     },
     {
      "q": "代理账户可以用来交易吗？",
-     "a": "代理的佣金账户一般只用来出佣金。需要交易的话，另外申请一个交易账户。佣金提现走正常出金流程即可。"
+     "a": "不能。IB 账户只用来出金、出返佣。要交易，在 TMGM 网站或 APP 上另开一个真实交易账户；你名下交易账户和名下客户的交易，返佣都会自动进 IB 账户。佣金提现走正常出金流程。"
     },
     {
      "q": "怎么给下级设置返佣分成？",
@@ -1474,7 +1474,7 @@
    "lang": "zh-CN",
    "title": "TMGM Introducing Broker 申请教程｜IB 合作流程",
    "description": "了解 TMGM Introducing Broker 申请流程、客户渠道与行业经验资料要求、审核和协议确认步骤。独立客户服务网站，非 TMGM 官网。",
-   "text": "1 填写联系信息 填写姓名或团队名称、所在地区和联系方式。 2 说明经验与渠道 说明行业经验、客户来源和主要推广渠道。 3 提交并保存编号 提交申请并保存 IB 申请编号。 4 审核后确认协议 审核通过后，登录 TMGM 客户门户，在左侧「协议及文档」里打开代理协议并点「确定」；刷新页面后，左侧菜单下方就能切换到代理页面。 Introducing Broker 申请需要人工沟通和审核，不保证获批。 相关指南 全部指南"
+   "text": "1 提交注册邮箱 在申请表选「申请 IB 合作」，填 TMGM 注册邮箱；也可以在 QQ、Telegram 私信发。一般 1–3 小时内回复。 提交注册邮箱 → 2 开通代理权限 TMGM 工作人员把账户认领到满返网名下，再为你申请代理权限。准备一个没开过单的 MT4/MT5 账号，它会变成 IB 账户，只用来出金、出返佣，不能交易。 3 确认协议 权限开通后，登录 TMGM 客户门户，在左侧「协议及文档」里打开「推荐经纪人协议书」，在协议内点「确定」。 4 拿推荐码和链接 刷新页面，在左侧菜单下方切换到代理页面，「代理资料 → 组别及链接」里有代理专用的推荐码和开户链接。要交易，另开一个真实交易账户，返佣会自动进 IB 账户。 代理权限以 TMGM 审核为准。不要向任何人提供交易密码、验证码或银行卡资料。 相关指南 全部指南"
   },
   {
    "url": "https://max-rebate.com/tutorial-open.html",

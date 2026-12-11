@@ -8,7 +8,7 @@ const T = {
     "brand": "满返网",
     "back": "返回首页",
     "title": "提交申请",
-    "direct": "不想填表，或有问题想先问？直接联系满返网：",
+    "direct": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复：",
     "intro": "只填写处理返佣或 IB 合作真正需要的信息。",
     "rebateTitle": "申请返佣",
     "rebateDesc": "100% 返还合资格返佣",
@@ -48,7 +48,7 @@ const T = {
     "brand": "滿返網",
     "back": "返回首頁",
     "title": "提交申請",
-    "direct": "不想填表，或有問題想先問？直接聯絡滿返網：",
+    "direct": "不想填表，或有問題想先問？直接聯絡滿返網，一般 1–3 小時內回覆：",
     "intro": "只填寫處理返佣或 IB 合作真正需要的資料。",
     "rebateTitle": "申請返佣",
     "rebateDesc": "100% 返還合資格返佣",
@@ -88,7 +88,7 @@ const T = {
     "brand": "Max Rebate",
     "back": "Back home",
     "title": "Submit an application",
-    "direct": "Prefer not to fill in the form, or have a question first? Message Max Rebate:",
+    "direct": "Prefer not to fill in the form, or have a question first? Message Max Rebate (replies usually within 1–3 hours):",
     "intro": "Only provide the information needed to process your rebate or IB application.",
     "rebateTitle": "Rebate application",
     "rebateDesc": "100% of eligible rebate received is returned",
@@ -128,7 +128,7 @@ const T = {
     "brand": "Max Rebate",
     "back": "Kembali",
     "title": "Hantar permohonan",
-    "direct": "Tidak mahu mengisi borang, atau ada soalan dahulu? Hubungi Max Rebate:",
+    "direct": "Tidak mahu mengisi borang, atau ada soalan dahulu? Hubungi Max Rebate (biasanya dibalas dalam 1–3 jam):",
     "intro": "Berikan hanya maklumat yang diperlukan untuk memproses rebat atau permohonan IB.",
     "rebateTitle": "Permohonan rebat",
     "rebateDesc": "100% rebat layak yang diterima dikembalikan",
@@ -168,7 +168,7 @@ const T = {
     "brand": "Max Rebate",
     "back": "กลับหน้าแรก",
     "title": "ส่งใบสมัคร",
-    "direct": "ไม่สะดวกกรอกแบบฟอร์ม หรือมีคำถามก่อน? ติดต่อ Max Rebate:",
+    "direct": "ไม่สะดวกกรอกแบบฟอร์ม หรือมีคำถามก่อน? ติดต่อ Max Rebate (ปกติตอบกลับภายใน 1–3 ชั่วโมง):",
     "intro": "กรอกเฉพาะข้อมูลที่จำเป็นต่อการดำเนินการรีเบตหรือ IB",
     "rebateTitle": "สมัครรีเบต",
     "rebateDesc": "คืนรีเบตที่มีสิทธิ์ซึ่ง Max Rebate ได้รับ 100%",
@@ -257,6 +257,9 @@ setLang(params.get('lang') || saved || 'zh-CN');
 if (params.get('new') === '1') {
   form.querySelector('input[name="application_type"][value="REBATE"]').checked = true;
   form.elements.registered_within_3_days.value = 'yes';
+}
+if (params.get('type') === 'ib') {
+  form.querySelector('input[name="application_type"][value="IB"]').checked = true;
 }
 form.addEventListener('invalid', event => validateField(event.target), true);
 form.addEventListener('input', event => {
