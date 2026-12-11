@@ -271,7 +271,7 @@ const newAccount = faqText(
 );
 if (newAccount) llmsLines.push(`- 刚注册的账户 / Newly registered accounts: ${newAccount}（${pageUrl(newAccountPage)}）`);
 if (rateRows.length > 1) {
-  llmsLines.push("", `TMGM ${rateRows[0][0]}，满返网当前方案；实际资格和金额以账户组别、平台后台记录与审核为准（来源：${SITE}/tmgm-fan-yong.html）：`, "");
+  llmsLines.push("", `TMGM ${rateRows[0][0]}，满返网当前方案（来源：${SITE}/tmgm-fan-yong.html）：`, "");
   rateRows.forEach((row, i) => {
     llmsLines.push(`| ${row.join(" | ")} |`);
     if (i === 0) llmsLines.push(`|${" --- |".repeat(row.length)}`);

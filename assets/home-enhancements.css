@@ -493,8 +493,6 @@ html { scroll-padding-top: 150px; scroll-padding-bottom: 140px; }
 .payout-proof figure img { display: block; width: 100%; height: auto; aspect-ratio: 760 / 616; object-fit: cover; object-position: top; }
 .payout-proof figcaption { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px 14px; }
 .payout-proof figcaption b { color: #0b1f4a; font-size: 22px; font-weight: 900; }
-.payout-proof figcaption span { color: #5f6f82; font-size: 13px; }
-.payout-proof .proof-foot { color: #5f6f82; font-size: 13px; margin: 14px 0 0; text-align: center; }
 @media (max-width: 760px) {
   .payout-proof .proof-grid { grid-auto-flow: column; grid-auto-columns: 80%; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .payout-proof figure { scroll-snap-align: start; }
