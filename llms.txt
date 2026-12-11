@@ -16,7 +16,7 @@ Max Rebate 满返网是独立的多平台交易返佣服务：TMGM 标准账户�
 
 Source: https://max-rebate.com/#faq
 
-- **返佣会影响点差或交易条件吗？** 按满返网当前方案，不因为返佣服务额外加点差；实际交易条件仍由平台、账户组别和市场环境决定。
+- **返佣会影响点差或交易条件吗？** 按满返网当前方案，不因为返佣服务额外加点差。
 - **“100% 返佣”是什么意思？** 指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。
 - **已有账户还能拿返佣吗？** TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。
 - **返佣什么时候到账？** 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。
@@ -28,7 +28,7 @@ Source: https://max-rebate.com/#faq
 
 Source: https://max-rebate.com/en.html#faq
 
-- **Does the rebate change spreads or trading conditions?** Under the current Max Rebate plan, the rebate service does not add a spread markup. Actual conditions still depend on the platform, account group and market.
+- **Does the rebate change spreads or trading conditions?** Under the current Max Rebate plan, the rebate service does not add a spread markup.
 - **What does “100% rebate” mean?** Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded.
 - **I already have an account. Can I still get rebates?** TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner.
 - **When is the rebate credited?** Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day.
@@ -73,7 +73,7 @@ Source: https://max-rebate.com/en.html#faq
 - [刚注册 TMGM 怎么申请返佣？3 天内只填注册邮箱，一般当天开通](https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html): 刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的，填表或通过 QQ、Telegram、Discord 联系都可以。
 - [TMGM 出入金方式与到账时间：USDT、人民币与电汇](https://max-rebate.com/tmgm-chu-ru-jin.html): TMGM 怎么入金出金、多久到账？对比 USDT、极付宝、支付宝、微信和电汇的到账时间与限额，说明本金原路返回、USDT 链路和出金审核的常见卡点。
 - [Why Forex Spreads Widen: News, Rollover & Stop Losses](https://max-rebate.com/forex-spread-widening-en.html): Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.
-- [MT4 和 MT5 有什么区别？周期、挂单与持仓模式](https://max-rebate.com/mt4-mt5-qubie.html): MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣是否相同，以平台和账户类型为准。
+- [MT4 和 MT5 有什么区别？周期、挂单与持仓模式](https://max-rebate.com/mt4-mt5-qubie.html): MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣按账户类型和手数算。
 - [TMGM Withdrawal: How Long It Takes, Methods and Rules](https://max-rebate.com/tmgm-deposit-withdrawal-en.html): How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.
 - [Just Opened a TMGM Account? Claim Rebates Within 3 Days](https://max-rebate.com/tmgm-new-account-rebate-en.html): Registered on TMGM's website or app without an agent link? Within 3 days of registering, submit only your registered email; rebate access is usually switched on the same day. No account number, password or ID needed.
 - [TMGM 交易时间（北京时间）：黄金、白银、外汇几点开盘休市](https://max-rebate.com/tmgm-jiaoyi-shijian.html): TMGM 黄金冬令时（2026 年 11 月 2 日起）北京时间周一 07:01 开盘，周二至周五 05:59 休市、07:01 重开，周六 05:55 收盘；美国夏令时期间各早 1 小时。附白银、欧元美元换算表，以及停盘前和数据公布时的杠杆调整。

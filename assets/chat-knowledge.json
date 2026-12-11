@@ -46,8 +46,8 @@
   "facts": [
    "Max Rebate provides TMGM traders with a rebate service. It returns 100% of the eligible client rebate received, with no extra deduction or added spread markup.",
    "TMGM pays a fixed amount per lot (table below); Exness returns a share of the spread (further down).",
-   "Figures use one standard lot. Final eligibility, rebate amount, spreads and conditions depend on the account group, executed trades and platform review.",
-   "Actual arrival time depends on the withdrawal page and bank processing.",
+   "Figures use one standard lot.",
+   "“Highest rebate online” is based on publicly visible TMGM client-rebate pages reviewed on 10 Aug 2026. Publicly advertised rates can change.",
    "TMGM pays per lot and Exness returns a share of the spread; either way, 100% of the partner commission goes back to you.",
    "100% of the eligible returnable rebate Max Rebate receives goes to the client.",
    "The rebate service does not add an extra spread markup.",
@@ -65,7 +65,7 @@
    "en": [
     {
      "q": "Does the rebate change spreads or trading conditions?",
-     "a": "Under the current Max Rebate plan, the rebate service does not add a spread markup. Actual conditions still depend on the platform, account group and market."
+     "a": "Under the current Max Rebate plan, the rebate service does not add a spread markup."
     },
     {
      "q": "What does “100% rebate” mean?",
@@ -95,7 +95,7 @@
    "zh-CN": [
     {
      "q": "返佣会影响点差或交易条件吗？",
-     "a": "按满返网当前方案，不因为返佣服务额外加点差；实际交易条件仍由平台、账户组别和市场环境决定。"
+     "a": "按满返网当前方案，不因为返佣服务额外加点差。"
     },
     {
      "q": "“100% 返佣”是什么意思？",
@@ -130,14 +130,14 @@
    "lang": "zh-CN",
    "title": "About Us｜关于满返网 Max Rebate",
    "description": "了解满返网 Max Rebate：独立的交易返佣与合作信息服务平台，致力于让返佣结构、账户类型和交易成本更透明。",
-   "text": "MAX REBATE · 满返网 满返网是什么 满返网（Max Rebate）是独立的交易返佣、交易成本与经纪商合作信息服务平台。本站把返佣结构、账户类型、申请流程和实际交易成本用清晰、可核对的方式呈现。 原则 少一层中间成本，多一点透明。 目前在做什么 本站提供 TMGM 相关的返佣申请、满返说明、开户链接、账户类型和 Introducing Broker 合作信息。 100% 返佣，从哪里来？ 以满返网当前 TMGM 方案为例。 交易产生费用 交易本身带有点差或手续费。 TMGM 支付 IB 佣金 TMGM 按合资格交易手数支付 IB 佣金。 账户归属满返网 IB 账户须归属正确，交易符合规则并通过审核。 可返还部分 100% 返还 满返网将实际收到的合资格可返还部分返给客户，不另抽服务分成。 100% ≠ 全部交易成本。 返佣服务不额外提高点差，也不改变交易条件；实际条件以平台及账户组别为准。 工作方式 公开返佣结构、账户类型和申请步骤。 只收集处理申请所合理需要的信息。 不要求交易密码、验证码、银行卡密码或证件图片。 返佣资格和最终金额以对应平台的实际审核及规则为准。 独立身份 满返网并非 TMGM 或其他交易平台的官方网站，也不代表任何平台提供金融建议。 满返网的网址是 max-rebate.com（中间有连字符），与购物返现网站 maxrebates.com 没有任何关系。 目标 让用户在开户或申请返佣前，了解账户类型、交易成本，以及返佣如何影响实际成本。"
+   "text": "MAX REBATE · 满返网 满返网是什么 满返网（Max Rebate）是独立的交易返佣、交易成本与经纪商合作信息服务平台。本站把返佣结构、账户类型、申请流程和实际交易成本用清晰、可核对的方式呈现。 原则 少一层中间成本，多一点透明。 目前在做什么 本站提供 TMGM 相关的返佣申请、满返说明、开户链接、账户类型和 Introducing Broker 合作信息。 100% 返佣，从哪里来？ 以满返网当前 TMGM 方案为例。 交易产生费用 交易本身带有点差或手续费。 TMGM 支付 IB 佣金 TMGM 按合资格交易手数支付 IB 佣金。 账户归属满返网 IB 账户须归属正确，交易符合规则并通过审核。 可返还部分 100% 返还 满返网将实际收到的合资格可返还部分返给客户，不另抽服务分成。 100% ≠ 全部交易成本。 返佣服务不额外提高点差，也不改变交易条件。 工作方式 公开返佣结构、账户类型和申请步骤。 只收集处理申请所合理需要的信息。 不要求交易密码、验证码、银行卡密码或证件图片。 独立身份 满返网并非 TMGM 或其他交易平台的官方网站，也不代表任何平台提供金融建议。 满返网的网址是 max-rebate.com（中间有连字符），与购物返现网站 maxrebates.com 没有任何关系。 目标 让用户在开户或申请返佣前，了解账户类型、交易成本，以及返佣如何影响实际成本。"
   },
   {
    "url": "https://max-rebate.com/apply.html",
    "lang": "zh-CN",
    "title": "提交返佣申请｜满返网 Max Rebate",
    "description": "提交满返网 TMGM 返佣或 Introducing Broker 申请。",
-   "text": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。申请结果和返佣资格以对应平台审核为准。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
+   "text": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
   },
   {
    "url": "https://max-rebate.com/contact.html",
@@ -167,11 +167,11 @@
     },
     {
      "q": "已经有 Exness 账户还能拿返佣吗？",
-     "a": "可以。向 Exness 客服申请把合作伙伴换成 j86d2caquu，换成功后新开的交易账户算返佣，以客服回复为准。"
+     "a": "可以。向 Exness 客服申请把合作伙伴换成 j86d2caquu，换成功后新开的交易账户算返佣。"
     },
     {
      "q": "返佣比例会变吗？",
-     "a": "可能会。Exness 按合作伙伴级别给佣金，级别变化时比例跟着变。满返网始终全部返给客户，当前比例以本页和 Exness 后台为准。"
+     "a": "可能会。Exness 按合作伙伴级别给佣金，级别变化时比例跟着变。满返网始终全部返给客户。"
     }
    ]
   },
@@ -180,7 +180,7 @@
    "lang": "zh-CN",
    "title": "外汇返佣平台：TMGM、Exness 返佣对比与开户｜满返网",
    "description": "满返网支持的外汇返佣平台：TMGM 黄金每手返 20 美元，Exness 标准账户返点差的 20%。代理佣金全部返给客户，一页看清返佣方式、到账时间和开户入口。",
-   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，下一个工作日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，下一个工作日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的，提交申请后按账户情况处理 找 Exness 客服换合作伙伴，再新开交易账户 金额和规则以各平台后台记录为准。 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
+   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，下一个工作日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，下一个工作日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的，提交申请后按账户情况处理 找 Exness 客服换合作伙伴，再新开交易账户 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
   },
   {
    "url": "https://max-rebate.com/forex-spread-widening-en.html",
@@ -253,7 +253,7 @@
     },
     {
      "q": "保证金比例低到多少会强平？",
-     "a": "以你账户的客户协议和平台通知为准。"
+     "a": "各平台、各账户不同，写在客户协议里。"
     }
    ]
   },
@@ -262,7 +262,7 @@
    "lang": "zh-CN",
    "title": "黄金（XAUUSD）周三三倍隔夜利息：计息条件与库存费计算｜满返网",
    "description": "黄金（XAUUSD）周三一定收三倍隔夜利息吗？解释常见 T+2 交割安排与例外，教你核对合约规格中的计价单位、每日倍率、多空费率和平台换日时间，再用假设数字估算库存费，避免把示例当成实际收费规则。",
-   "answer": "黄金（贵金属）的三倍日通常是周三；TMGM 加密货币通常是周五。 原因：T+2 交割，周三持仓的交割日跨过周末。 以 MT4/MT5 品种规格和平台公告为准，节假日可能调整。",
+   "answer": "黄金（贵金属）的三倍日通常是周三；TMGM 加密货币通常是周五。 原因：T+2 交割，周三持仓的交割日跨过周末。 节假日可能调整，平台会发公告。",
    "faq": [
     {
      "q": "周三开仓、当天平仓会收吗？",
@@ -312,7 +312,7 @@
     },
     {
      "q": "账号没激活要等多久？",
-     "a": "没有固定时间，以 TMGM 客服回复为准。"
+     "a": "没有固定时间，等太久就问 TMGM 客服。"
     }
    ]
   },
@@ -337,7 +337,7 @@
    "url": "https://max-rebate.com/mt4-mt5-qubie.html",
    "lang": "zh-CN",
    "title": "MT4 和 MT5 有什么区别？周期、挂单与持仓模式｜满返网",
-   "description": "MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣是否相同，以平台和账户类型为准。",
+   "description": "MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣按账户类型和手数算。",
    "answer": "MT5 周期更多（21 个对 9 个），挂单多两种（止损限价），支持净持仓和对冲两种模式。 MT4 更简单，用的人多。 EA 不通用：MT4 用 MQL4，MT5 用 MQL5。",
    "faq": [
     {
@@ -447,7 +447,7 @@
     },
     {
      "q": "最低入金多少？",
-     "a": "官网写美元账户 100 美元起，USDT 50 美元起；支付宝 1,000 元、微信 2,000 元、极付宝 3,000 元。以入金页为准。"
+     "a": "官网写美元账户 100 美元起，USDT 50 美元起；支付宝 1,000 元、微信 2,000 元、极付宝 3,000 元。"
     },
     {
      "q": "人民币入金能用 USDT 出金吗？",
@@ -544,11 +544,11 @@
    "lang": "zh-CN",
    "title": "TMGM 返佣网站对比：满返网、Cashback Island、TradingFinder 每手返多少｜满返网",
    "description": "按各站公开页面对比 TMGM 标准账户返佣：满返网外汇每手 10 美元、黄金 20 美元；Cashback Island 外汇 8 美元、黄金 16 美元；TradingFinder 外汇 5 美元、黄金 10 美元（2026 年 10 月 28 日核对）。附选择返佣网站时要核对的 6 件事。",
-   "answer": "标准账户每标准手（2026 年 10 月 28 日核对）：满返网外汇 10 / 黄金 20 美元，Cashback Island 8 / 16，TradingFinder 5 / 10。 三家都表示不改变官方点差和手续费。 只比同一种账户类型，标准随时可能调整，以各站最新页面为准。",
+   "answer": "标准账户每标准手（2026 年 10 月 28 日核对）：满返网外汇 10 / 黄金 20 美元，Cashback Island 8 / 16，TradingFinder 5 / 10。 三家都表示不改变官方点差和手续费。 只比同一种账户类型。",
    "faq": [
     {
      "q": "已经通过别的网站开了 TMGM 账户，还能换吗？",
-     "a": "通过其他代理链接或邀请码注册的账户已归对方，一般不能直接换，以平台规则为准。"
+     "a": "通过其他代理链接或邀请码注册的账户已归对方，一般不能直接换。"
     }
    ]
   },
@@ -582,7 +582,7 @@
    "faq": [
     {
      "q": "所有下单的手数都计返佣吗？",
-     "a": "不一定，以后台认定的合资格记录为准。"
+     "a": "不是。没平仓的单要等平仓后才算；开通返佣之前做的单不算。"
     },
     {
      "q": "返佣能抵消亏损吗？",
@@ -662,7 +662,7 @@
     },
     {
      "q": "穿仓变负余额怎么办？",
-     "a": "保留截图，按上面的步骤向平台说明，以平台审核为准。"
+     "a": "保留截图，按上面的步骤向平台说明。"
     }
    ]
   },
@@ -671,7 +671,7 @@
    "lang": "zh-CN",
    "title": "TMGM 黄金返佣指南｜XAUUSD 每手返佣与成本计算｜满返网",
    "description": "TMGM 黄金返佣怎么计算？了解 XAUUSD 标准手、账户类型、点差手续费与返佣后的净成本，适合黄金短线和高频交易者参考。",
-   "answer": "黄金（XAUUSD）每标准手：STD 20 美元、PM 15 美元、DC 和 PRO 各 10 美元、RAW07 2 美元。 RAW07 另收手续费；活动期间 RAW07 返佣可能更高，以活动说明为准。 净成本 = 点差 + 手续费 + 滑点 + 隔夜费 − 返佣。",
+   "answer": "黄金（XAUUSD）每标准手：STD 20 美元、PM 15 美元、DC 和 PRO 各 10 美元、RAW07 2 美元。 RAW07 另收手续费；活动期间 RAW07 返佣可能更高。 净成本 = 点差 + 手续费 + 滑点 + 隔夜费 − 返佣。",
    "faq": [
     {
      "q": "返佣最高的账户最划算吗？",
@@ -688,7 +688,7 @@
    "lang": "zh-CN",
    "title": "TMGM 交易时间（北京时间）：黄金、白银、外汇几点开盘休市｜满返网",
    "description": "TMGM 黄金冬令时（2026 年 11 月 2 日起）北京时间周一 07:01 开盘，周二至周五 05:59 休市、07:01 重开，周六 05:55 收盘；美国夏令时期间各早 1 小时。附白银、欧元美元换算表，以及停盘前和数据公布时的杠杆调整。",
-   "answer": "黄金：北京时间周一 07:01 开盘，周二至周五 05:59 休市、07:01 重开，周六 05:55 收盘。 2027 年 3 月 14 日美国夏令时开始后，都提前 1 小时。 节假日另有安排，以平台公告为准。",
+   "answer": "黄金：北京时间周一 07:01 开盘，周二至周五 05:59 休市、07:01 重开，周六 05:55 收盘。 2027 年 3 月 14 日美国夏令时开始后，都提前 1 小时。 节假日 TMGM 另发公告。",
    "faq": [
     {
      "q": "服务器时间是哪个时区？",
@@ -737,7 +737,7 @@
     },
     {
      "q": "TMGM 有美分账户吗？",
-     "a": "截至 2026 年 10 月，中国大陆地区还没有开放，以平台公告为准。"
+     "a": "截至 2026 年 10 月，中国大陆地区还没有开放。"
     }
    ]
   },
@@ -746,7 +746,7 @@
    "lang": "zh-CN",
    "title": "已有 TMGM 账户怎么申请返佣？老账户资格查询指南｜满返网",
    "description": "已有 TMGM 账户还能申请返佣吗？了解老账户代理归属查询、转组限制、所需信息、安全注意事项及无法调整时的处理方式。",
-   "answer": "注册 3 天内：直接 提交注册邮箱 。 超过 3 天： 填申请表 （「3 天内注册」选「否」），或在 QQ 、 Telegram 私信，满返网会说明怎么处理。 能不能改，取决于原代理关系、账户状态和平台规则，不能保证。",
+   "answer": "注册 3 天内：直接 提交注册邮箱 。 超过 3 天： 填申请表 （「3 天内注册」选「否」），或在 QQ 、 Telegram 私信，满返网会说明怎么处理。 已经归别的代理的账户，不一定能改。",
    "faq": [
     {
      "q": "可以重新开一个账户拿返佣吗？",
@@ -831,7 +831,7 @@
    "lang": "en",
    "title": "Just Opened a TMGM Account? Claim Rebates Within 3 Days | Max Rebate",
    "description": "Registered on TMGM's website or app without an agent link? Within 3 days of registering, submit only your registered email; rebate access is usually switched on the same day. No account number, password or ID needed.",
-   "answer": "Registered within the last 3 days, without another agent's link or code: submit your registered email. Access is usually switched on the same day, subject to platform review. No account number, password or ID needed.",
+   "answer": "Registered within the last 3 days, without another agent's link or code: submit your registered email. Access is usually switched on the same day. No account number, password or ID needed.",
    "faq": [
     {
      "q": "I forgot the invitation code. What now?",
@@ -869,7 +869,7 @@
     },
     {
      "q": "开户后能换账户类型吗？",
-     "a": "以 TMGM 和返佣方的实际规则为准，开户前先确认。"
+     "a": "开户前选好。要换，问 TMGM 客服或满返网。"
     }
    ]
   },
@@ -899,21 +899,21 @@
    "lang": "zh-CN",
    "title": "已有 TMGM 账户如何申请返佣｜老账户资格查询教程",
    "description": "已有 TMGM 账户如何申请返佣：注册超过 3 天的，提交注册邮箱并在“3 天内注册”选“否”，或通过 QQ、Telegram、Discord 联系满返网；注册 3 天内的直接提交注册邮箱即可。",
-   "text": "1 填写注册邮箱 打开 返佣申请表 ，选择“申请返佣”，填写注册邮箱。不想填表，可以打开 联系页 ，用 QQ、Telegram 或 Discord 说明情况。 2 选择账户状态 “账户是否在 3 天内注册？”选“否”。 3 保存编号，留意邮件 提交后保存申请编号，留意注册邮箱，满返网会通过邮件联系你说明怎么处理。 4 等待资格确认 未确认前，不把预计返佣当作已开通。需要了解限制时，阅读 老账户资格说明 。 老账户能否调整归属或开启满返，以最终人工审核结果为准。不要提供交易密码、验证码、银行卡资料或证件图片，也不要用虚假资料或他人身份开户。 相关指南 全部指南"
+   "text": "1 填写注册邮箱 打开 返佣申请表 ，选择“申请返佣”，填写注册邮箱。不想填表，可以打开 联系页 ，用 QQ、Telegram 或 Discord 说明情况。 2 选择账户状态 “账户是否在 3 天内注册？”选“否”。 3 保存编号，留意邮件 提交后保存申请编号，留意注册邮箱，满返网会通过邮件联系你说明怎么处理。 4 等待资格确认 未确认前，不把预计返佣当作已开通。需要了解限制时，阅读 老账户资格说明 。 不要提供交易密码、验证码、银行卡资料或证件图片，也不要用虚假资料或他人身份开户。 相关指南 全部指南"
   },
   {
    "url": "https://max-rebate.com/tutorial-ib.html",
    "lang": "zh-CN",
    "title": "TMGM Introducing Broker 申请教程｜IB 合作流程",
    "description": "了解 TMGM Introducing Broker 申请流程、客户渠道与行业经验资料要求、审核和协议确认步骤。独立客户服务网站，非 TMGM 官网。",
-   "text": "1 提交注册邮箱 在申请表选「申请 IB 合作」，填 TMGM 注册邮箱；也可以在 QQ、Telegram 私信发。一般 1–3 小时内回复。 提交注册邮箱 → 2 开通代理权限 TMGM 工作人员把账户认领到满返网名下，再为你申请代理权限。准备一个没开过单的 MT4/MT5 账号，它会变成 IB 账户，只用来出金、出返佣，不能交易。 3 确认协议 权限开通后，登录 TMGM 客户门户，在左侧「协议及文档」里打开「推荐经纪人协议书」，在协议内点「确定」。 4 拿推荐码和链接 刷新页面，在左侧菜单下方切换到代理页面，「代理资料 → 组别及链接」里有代理专用的推荐码和开户链接。要交易，另开一个真实交易账户，返佣会自动进 IB 账户。 代理权限以 TMGM 审核为准。不要向任何人提供交易密码、验证码或银行卡资料。 相关指南 全部指南"
+   "text": "1 提交注册邮箱 在申请表选「申请 IB 合作」，填 TMGM 注册邮箱；也可以在 QQ、Telegram 私信发。一般 1–3 小时内回复。 提交注册邮箱 → 2 开通代理权限 TMGM 工作人员把账户认领到满返网名下，再为你申请代理权限。准备一个没开过单的 MT4/MT5 账号，它会变成 IB 账户，只用来出金、出返佣，不能交易。 3 确认协议 权限开通后，登录 TMGM 客户门户，在左侧「协议及文档」里打开「推荐经纪人协议书」，在协议内点「确定」。 4 拿推荐码和链接 刷新页面，在左侧菜单下方切换到代理页面，「代理资料 → 组别及链接」里有代理专用的推荐码和开户链接。要交易，另开一个真实交易账户，返佣会自动进 IB 账户。 不要向任何人提供交易密码、验证码或银行卡资料。 相关指南 全部指南"
   },
   {
    "url": "https://max-rebate.com/tutorial-open.html",
    "lang": "zh-CN",
    "title": "TMGM 开户链接教程｜开户注册与身份认证步骤",
    "description": "TMGM 开户链接图文教程：完成开户注册、邮箱验证、身份认证并保存交易账号，随后提交返佣申请。独立客户服务网站，非 TMGM 官网。",
-   "text": "1 打开开户链接 点击下面的“打开开户链接”，会自动转到 TMGM 注册页，地址栏里的网址每次可能不同。看不准就先不要填资料，把网址发给 TMGM 客服（support@tmgm.com）核对。 打开开户链接 ↗ 2 填写资料与身份认证 居住国家/地区按实际居住地选，默认值不一定对，再填写资料并完成身份认证。如果提示不接受该国家/地区的开户申请，不要改选其他地区，截图联系 TMGM 客服或满返网。 TMGM 注册表单示意。点开查看大图；页面和所需资料以 TMGM 实际流程为准。 3 保存账户资料 账户审核完成后，保存 TMGM 注册邮箱和交易账号。 4 提交满返申请 返回本网站提交满返申请。 提交满返申请 → 请勿向任何人提供交易密码、验证码、银行卡资料或证件图片。 相关指南 全部指南"
+   "text": "1 打开开户链接 点击下面的“打开开户链接”，会自动转到 TMGM 注册页，地址栏里的网址每次可能不同。看不准就先不要填资料，把网址发给 TMGM 客服（support@tmgm.com）核对。 打开开户链接 ↗ 2 填写资料与身份认证 居住国家/地区按实际居住地选，默认值不一定对，再填写资料并完成身份认证。如果提示不接受该国家/地区的开户申请，不要改选其他地区，截图联系 TMGM 客服或满返网。 TMGM 注册表单示意。点开查看大图。 3 保存账户资料 账户审核完成后，保存 TMGM 注册邮箱和交易账号。 4 提交满返申请 返回本网站提交满返申请。 提交满返申请 → 请勿向任何人提供交易密码、验证码、银行卡资料或证件图片。 相关指南 全部指南"
   },
   {
    "url": "https://max-rebate.com/tutorial-rebate.html",
@@ -941,7 +941,7 @@
    "lang": "zh-CN",
    "title": "爆仓是什么？保证金比例怎么算、怎样避免爆仓｜满返网",
    "description": "爆仓是保证金比例跌到平台强平线，系统自动平仓。保证金比例 = 净值 ÷ 已用保证金 × 100%，在 MT4/MT5“交易”标签页可以随时看。附仓位举例、锁仓风险和新手避免第一次爆仓的清单。",
-   "answer": "爆仓：保证金比例跌到平台的强平线（Stop Out），系统自动平仓。 保证金比例 = 净值 ÷ 已用保证金 × 100%，在 MT4/MT5「交易」标签页看。 强平线各平台、各账户不同，以客户协议为准。防爆仓最有效的是仓位小。",
+   "answer": "爆仓：保证金比例跌到平台的强平线（Stop Out），系统自动平仓。 保证金比例 = 净值 ÷ 已用保证金 × 100%，在 MT4/MT5「交易」标签页看。 强平线各平台、各账户不同，写在客户协议里。防爆仓最有效的是仓位小。",
    "faq": [
     {
      "q": "预付款比例和保证金比例是一回事吗？",
