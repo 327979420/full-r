@@ -31,10 +31,10 @@ const L = {
     mobile: (from) => `<nav class="mobilebar" aria-label="快捷操作"><a class="referral" href="tutorial-open.html" target="_blank" rel="noopener" data-mr-label="open">开户</a><a class="mobile-apply" href="apply.html?from=${from}" data-mr-label="apply">提交申请</a><a href="contact.html" data-mr-label="contact">联系</a></nav>`,
     captions: "中文字幕", narration: "视频要点与旁白", narrationNote: "点时间可跳到对应位置。",
     next: "下一步", allVideos: "全部视频", duration: "时长",
-    hubTitle: "视频教程：TMGM、Exness 返佣实操｜满返网",
+    hubTitle: "视频教程：TMGM、Exness 返佣实操与问答｜满返网",
     hubH1: "视频教程", hubEyebrow: "VIDEO GUIDES",
-    hubIntro: "用真实网站演示怎么拿返佣，每条一两分钟，带字幕和旁白全文。",
-    hubDesc: "满返网视频教程：用真实网站演示 TMGM、Exness 返佣怎么拿、怎么算。每条视频一两分钟，带中文字幕、旁白全文和对应的开户、申请入口。",
+    hubIntro: "实操演示和半分钟问答：返佣怎么拿、多久到账、出金多快，带字幕和旁白全文。",
+    hubDesc: "满返网视频教程：TMGM、Exness 返佣怎么拿、怎么算、多久到账，出金多久到账，老账户怎么办。实操演示和半分钟问答，带中文字幕、旁白全文和开户、申请入口。",
     otherHub: ["videos-en.html", "English videos →", "en"], publisher: "满返网 Max Rebate"
   },
   en: {
@@ -153,7 +153,9 @@ function watchPage(video) {
   };
   const ld = { "@context": "https://schema.org", "@graph": [object, crumbs([[t.homeName, t.home], [t.hubName, t.hub], [video.crumb, video.page]])] };
   const alternates = video.pair ? { [video.lang]: video.page, [videos.find((o) => o.page === video.pair).lang]: video.pair } : null;
-  const others = videos.filter((o) => o.lang === video.lang && o.page !== video.page);
+  // Up to three other videos in the same language: the ones after this one in the registry, wrapping round.
+  const same = videos.filter((o) => o.lang === video.lang);
+  const others = same.slice(same.indexOf(video) + 1).concat(same.slice(0, same.indexOf(video))).slice(0, 3);
   return head({ lang: video.lang, title: video.metaTitle, description: video.description, file: video.page, image: { src: url(`${media}.jpg`), w: 1280, h: 720 }, ogType: "video.other", alternates, ld }) +
     top(t, from) +
     `<section class="hero video-hero"><div class="wrap"><div class="breadcrumb"><a href="${t.home}">${t.homeName}</a> / <a href="${t.hub}">${t.hubName}</a> / ${esc(video.crumb)}</div><div class="eyebrow">${esc(video.eyebrow)}</div><h1>${esc(video.h1)}</h1><p>${esc(video.intro)}</p></div></section>
