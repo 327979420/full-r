@@ -237,6 +237,520 @@
           "label": "交易记录核对返佣手数"
         }
       ]
+    },
+    {
+      "page": "shipin-tmgm-fan-yong-dao-zhang.html",
+      "lang": "zh-CN",
+      "file": "qa-tmgm-fan-yong-dao-zhang",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 31,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "TMGM 返佣多久到账？下一个工作日（视频）｜满返网",
+      "h1": "TMGM 返佣多久到账？",
+      "crumb": "返佣多久到账",
+      "eyebrow": "VIDEO · 31 秒问答",
+      "intro": "下一个工作日到账：每天结算，周五平仓的单下周一到账。",
+      "description": "TMGM 返佣下一个工作日到账：每天结算，今天平仓的单下一个工作日进账户，周五平仓的单下周一到账。还没有返佣关系的，用满返网链接开户或提交申请。",
+      "actions": [
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        },
+        {
+          "label": "已注册：提交申请",
+          "href": "apply.html?from=shipin-tmgm-fan-yong-dao-zhang"
+        },
+        {
+          "label": "图文版：到账时间",
+          "href": "tmgm-fan-yong-duo-jiu-dao-zhang.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "下一个工作日",
+          "text": "TMGM 返佣多久到账？答案是：下一个工作日。"
+        },
+        {
+          "t": 6,
+          "title": "每天结算",
+          "text": "每天结算。今天平仓的单，返佣下一个工作日就进账户。"
+        },
+        {
+          "t": 13,
+          "title": "周五平仓：下周一到账",
+          "text": "周五平仓的单，因为周末不是工作日，下周一到账。"
+        },
+        {
+          "t": 18,
+          "title": "还没开始拿返佣",
+          "text": "还没有返佣关系？用满返网的链接开户，或者提交申请。"
+        },
+        {
+          "t": 25,
+          "title": "到账规则和常见问题",
+          "text": "到账规则和常见问题，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "tmgm-fan-yong-duo-jiu-dao-zhang.html",
+          "label": "TMGM 返佣多久到账（图文）"
+        },
+        {
+          "href": "tmgm-zhu-ce-hou-fan-yong.html",
+          "label": "刚注册 TMGM 怎么拿返佣"
+        }
+      ]
+    },
+    {
+      "page": "shipin-tmgm-lao-zhanghu.html",
+      "lang": "zh-CN",
+      "file": "qa-tmgm-lao-zhanghu",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 37,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "已有 TMGM 账户还能拿返佣吗？3 天内可补申请（视频）｜满返网",
+      "h1": "已经有 TMGM 账户，还能拿返佣吗？",
+      "crumb": "老账户拿返佣",
+      "eyebrow": "VIDEO · 37 秒问答",
+      "intro": "官网直接注册、没用其他代理链接的，注册 3 天内可以补申请。",
+      "description": "在 TMGM 官网直接注册、没用其他代理链接的账户，注册 3 天内提交注册邮箱就能补申请返佣。超过 3 天的，填申请表或在 QQ、Telegram、Discord 群里咨询。",
+      "actions": [
+        {
+          "label": "已注册：提交申请",
+          "href": "apply.html?from=shipin-tmgm-lao-zhanghu"
+        },
+        {
+          "label": "图文版：老账户返佣",
+          "href": "tmgm-lao-zhanghu-fan-yong.html"
+        },
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "老账户能拿返佣吗",
+          "text": "已经有 TMGM 账户，还能拿返佣吗？"
+        },
+        {
+          "t": 5,
+          "title": "3 天内可以补申请",
+          "text": "在 TMGM 官网直接注册、没用其他代理链接的账户，注册 3 天内可以补申请。"
+        },
+        {
+          "t": 13,
+          "title": "怎么申请",
+          "text": "打开满返网，点提交申请，填上注册邮箱就行。"
+        },
+        {
+          "t": 18,
+          "title": "超过 3 天怎么办",
+          "text": "超过 3 天的，填申请表，或者在 QQ、Telegram、Discord 群里咨询，满返网会告诉你怎么处理。"
+        },
+        {
+          "t": 28,
+          "title": "不要密码和验证码",
+          "text": "全程不需要交易密码，也不需要验证码。详细说明请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "tmgm-lao-zhanghu-fan-yong.html",
+          "label": "TMGM 老账户怎么拿返佣（图文）"
+        },
+        {
+          "href": "tmgm-zhu-ce-hou-fan-yong.html",
+          "label": "刚注册 TMGM 怎么拿返佣"
+        }
+      ]
+    },
+    {
+      "page": "shipin-exness-fan-yong.html",
+      "lang": "zh-CN",
+      "file": "qa-exness-fan-yong",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 31,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "Exness 返佣怎么拿？链接开户或邀请码（视频）｜满返网",
+      "h1": "Exness 返佣怎么拿？",
+      "crumb": "Exness 返佣怎么拿",
+      "eyebrow": "VIDEO · 31 秒问答",
+      "intro": "用满返网链接开户，或注册时填邀请码 j86d2caquu。",
+      "description": "Exness 返佣两种拿法：用满返网链接开户，或注册时填邀请码 j86d2caquu。标准账户返点差的 20%，Pro 账户 14%，由 Exness 系统每天自动发放，不用填表。",
+      "actions": [
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        },
+        {
+          "label": "Exness 返佣说明",
+          "href": "exness-fan-yong.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "两种方式",
+          "text": "Exness 返佣怎么拿？两种方式。"
+        },
+        {
+          "t": 4,
+          "title": "链接开户或填邀请码",
+          "text": "用满返网的链接开户，或者注册时填上满返网的邀请码，就是屏幕上这串。"
+        },
+        {
+          "t": 12,
+          "title": "标准账户 20%，Pro 14%",
+          "text": "标准账户返点差的百分之二十，Pro 账户返百分之十四。"
+        },
+        {
+          "t": 18,
+          "title": "每天自动发放",
+          "text": "返佣由 Exness 系统每天自动发放，不用填表。"
+        },
+        {
+          "t": 24,
+          "title": "开户链接和说明",
+          "text": "开户链接和 Exness 返佣说明，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "exness-fan-yong.html",
+          "label": "Exness 返佣说明"
+        },
+        {
+          "href": "fan-yong-ping-tai.html",
+          "label": "TMGM、Exness 返佣对比"
+        }
+      ]
+    },
+    {
+      "page": "shipin-exness-lao-zhanghu.html",
+      "lang": "zh-CN",
+      "file": "qa-exness-lao-zhanghu",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 24,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "已有 Exness 账户怎么拿返佣？更换合作伙伴（视频）｜满返网",
+      "h1": "已经有 Exness 账户，怎么拿返佣？",
+      "crumb": "Exness 老账户",
+      "eyebrow": "VIDEO · 24 秒问答",
+      "intro": "联系 Exness 客服更换合作伙伴，提供邀请码 j86d2caquu。",
+      "description": "已经有 Exness 账户的，联系 Exness 客服申请更换合作伙伴，提供满返网的邀请码 j86d2caquu。更换生效之后的交易，才开始计算返佣。",
+      "actions": [
+        {
+          "label": "Exness 返佣说明",
+          "href": "exness-fan-yong.html"
+        },
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "换合作伙伴就行",
+          "text": "已经有 Exness 账户，还能拿返佣吗？可以，换一下合作伙伴。"
+        },
+        {
+          "t": 7,
+          "title": "三步更换",
+          "text": "联系 Exness 客服，申请更换合作伙伴，提供满返网的邀请码。"
+        },
+        {
+          "t": 14,
+          "title": "生效后才计算",
+          "text": "更换生效之后的交易，才开始计算返佣。"
+        },
+        {
+          "t": 18,
+          "title": "邀请码和说明",
+          "text": "邀请码和详细说明，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "exness-fan-yong.html",
+          "label": "Exness 返佣说明"
+        },
+        {
+          "href": "fan-yong-ping-tai.html",
+          "label": "TMGM、Exness 返佣对比"
+        }
+      ]
+    },
+    {
+      "page": "shipin-fan-yong-mima.html",
+      "lang": "zh-CN",
+      "file": "qa-fan-yong-mima",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 20,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "拿返佣要给交易密码吗？不用（视频）｜满返网",
+      "h1": "拿返佣要给交易密码吗？",
+      "crumb": "要不要交易密码",
+      "eyebrow": "VIDEO · 20 秒问答",
+      "intro": "不用。申请只需要注册邮箱，交易密码和验证码谁要都别给。",
+      "description": "拿返佣不需要交易密码，申请只需要注册邮箱。返佣按交易手数计算。有人向你要交易密码或验证码，都不要给。",
+      "actions": [
+        {
+          "label": "已注册：提交申请",
+          "href": "apply.html?from=shipin-fan-yong-mima"
+        },
+        {
+          "label": "外汇返佣靠谱吗",
+          "href": "waihui-fan-yong-kaopu-ma.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "要给交易密码吗",
+          "text": "拿返佣，要给交易密码吗？"
+        },
+        {
+          "t": 3,
+          "title": "不用",
+          "text": "不用。返佣按交易手数计算，申请只需要注册邮箱。"
+        },
+        {
+          "t": 10,
+          "title": "密码和验证码别给",
+          "text": "有人向你要交易密码或验证码，都不要给。"
+        },
+        {
+          "t": 14,
+          "title": "怎么申请返佣",
+          "text": "怎么申请返佣，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "waihui-fan-yong-kaopu-ma.html",
+          "label": "外汇返佣靠谱吗"
+        },
+        {
+          "href": "tmgm-zhu-ce-hou-fan-yong.html",
+          "label": "刚注册 TMGM 怎么拿返佣"
+        }
+      ]
+    },
+    {
+      "page": "shipin-tmgm-chu-jin.html",
+      "lang": "zh-CN",
+      "file": "qa-tmgm-chu-jin",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 28,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "TMGM 出金多久到账？USDT 约 1–3 小时（视频）｜满返网",
+      "h1": "TMGM 出金多久到账？",
+      "crumb": "TMGM 出金多久到账",
+      "eyebrow": "VIDEO · 28 秒问答",
+      "intro": "24 小时内审核；按经验，USDT 通常 1–3 小时到账，小额常常不到 1 小时。",
+      "description": "TMGM 出金申请在 24 小时内审核。按经验，USDT 最快，通常 1–3 小时到账；200 美元以下的小额常常不到 1 小时。最低出金 100 美元。",
+      "actions": [
+        {
+          "label": "图文版：出入金",
+          "href": "tmgm-chu-ru-jin.html"
+        },
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "出金多久到账",
+          "text": "TMGM 出金多久到账？"
+        },
+        {
+          "t": 4,
+          "title": "24 小时内审核",
+          "text": "出金申请在 24 小时内审核。"
+        },
+        {
+          "t": 8,
+          "title": "USDT：约 1–3 小时",
+          "text": "USDT 最快。按经验，通常 1 到 3 小时到账。"
+        },
+        {
+          "t": 14,
+          "title": "小额：常常不到 1 小时",
+          "text": "200 美元以下的小额，常常不到 1 小时。"
+        },
+        {
+          "t": 18,
+          "title": "最低出金和注意事项",
+          "text": "最低出金 100 美元。"
+        },
+        {
+          "t": 21,
+          "title": "各渠道时间和限额",
+          "text": "各渠道的到账时间和限额，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "tmgm-chu-ru-jin.html",
+          "label": "TMGM 出入金方式与到账时间"
+        },
+        {
+          "href": "tmgm-fan-yong-duo-jiu-dao-zhang.html",
+          "label": "TMGM 返佣多久到账"
+        }
+      ]
+    },
+    {
+      "page": "shipin-exness-chu-jin.html",
+      "lang": "zh-CN",
+      "file": "qa-exness-chu-jin",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 17,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "Exness 出金多久到账？约 1–3 小时（视频）｜满返网",
+      "h1": "Exness 出金多久到账？",
+      "crumb": "Exness 出金多久到账",
+      "eyebrow": "VIDEO · 17 秒问答",
+      "intro": "按经验，通常 1–3 小时到账，快慢看你选的出金方式。",
+      "description": "按经验，Exness 出金通常 1–3 小时到账。到账快慢看你选的出金方式。",
+      "actions": [
+        {
+          "label": "Exness 返佣说明",
+          "href": "exness-fan-yong.html"
+        },
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "出金多久到账",
+          "text": "Exness 出金多久到账？"
+        },
+        {
+          "t": 3,
+          "title": "约 1–3 小时",
+          "text": "按经验，通常 1 到 3 小时到账。"
+        },
+        {
+          "t": 7,
+          "title": "看出金方式",
+          "text": "到账快慢，看你选的出金方式。"
+        },
+        {
+          "t": 11,
+          "title": "Exness 返佣说明",
+          "text": "Exness 返佣说明，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "exness-fan-yong.html",
+          "label": "Exness 返佣说明"
+        },
+        {
+          "href": "fan-yong-ping-tai.html",
+          "label": "TMGM、Exness 返佣对比"
+        }
+      ]
+    },
+    {
+      "page": "shipin-ping-tai-kaopu.html",
+      "lang": "zh-CN",
+      "file": "qa-ping-tai-kaopu",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-11T12:00:00+11:00",
+      "seconds": 38,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "担心交易平台跑路？选平台先看年头和监管（视频）｜满返网",
+      "h1": "担心平台跑路？选平台先看两点",
+      "crumb": "选平台看什么",
+      "eyebrow": "VIDEO · 38 秒问答",
+      "intro": "一看年头，二看监管。TMGM 2013 年成立，Exness 2008 年成立。",
+      "description": "选交易平台先看两点：成立年头和监管牌照。TMGM 2013 年成立于悉尼，集团持澳洲 ASIC 牌照；Exness 2008 年成立，持 FSA、FSCA、CMA 等牌照。开户前可以到监管机构官网核对牌照。",
+      "actions": [
+        {
+          "label": "TMGM、Exness 对比",
+          "href": "fan-yong-ping-tai.html"
+        },
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        },
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "选平台先看两点",
+          "text": "担心交易平台跑路？选平台，先看两点。"
+        },
+        {
+          "t": 5,
+          "title": "年头和监管",
+          "text": "一看年头，二看监管。"
+        },
+        {
+          "t": 9,
+          "title": "TMGM 和 Exness",
+          "text": "TMGM，2013 年成立于悉尼，集团持有澳洲 ASIC 牌照。Exness，2008 年成立，持有 FSA、FSCA、CMA 等牌照。"
+        },
+        {
+          "t": 22,
+          "title": "开户前查牌照",
+          "text": "年头长、监管正规，比新冒出来的平台稳当。开户前，也可以到监管机构官网查一下牌照。"
+        },
+        {
+          "t": 32,
+          "title": "平台对比",
+          "text": "两个平台的对比，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "fan-yong-ping-tai.html",
+          "label": "TMGM、Exness 返佣对比"
+        },
+        {
+          "href": "waihui-fan-yong-kaopu-ma.html",
+          "label": "外汇返佣靠谱吗"
+        }
+      ]
     }
   ]
 }
