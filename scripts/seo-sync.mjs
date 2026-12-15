@@ -29,8 +29,8 @@ const SITE = "https://max-rebate.com";
 const ORG = {
   "@type": "Organization",
   "@id": `${SITE}/#organization`,
-  name: "满返网 Max Rebate",
-  alternateName: ["Max Rebate", "满返网", "Max Rebate 满返网", "max-rebate.com"],
+  name: "外汇满返网 Max Rebate",
+  alternateName: ["Max Rebate", "满返网", "外汇满返网", "Max Rebate 满返网", "max-rebate.com"],
   url: `${SITE}/`,
   logo: `${SITE}/assets/logo-512.png`, // raster 512x512; search engines do not use SVG logos reliably
   sameAs: ["https://www.youtube.com/@MaxRebater"],
@@ -187,7 +187,7 @@ for (const file of files) {
   }
   next = syncFaq(next);
   pages[file] = {
-    title: strip(attr(next, /<title>([\s\S]*?)<\/title>/i)).replace(/\s*[｜|]\s*(满返网|Max Rebate)[^｜|]*$/, ""),
+    title: strip(attr(next, /<title>([\s\S]*?)<\/title>/i)).replace(/\s*[｜|]\s*((外汇)?满返网|Max Rebate)[^｜|]*$/, ""),
     description: metaDescription(next),
     article: isArticle(next)
   };

@@ -5,7 +5,7 @@ if (!siteConfig) throw new Error('Missing MAX_REBATE_CONFIG');
 const FORM_ENDPOINT = siteConfig.applicationEndpoint;
 const T = {
   "zh-CN": {
-    "brand": "满返网",
+    "brand": "外汇满返网",
     "back": "返回首页",
     "title": "提交申请",
     "direct": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复：",
@@ -45,7 +45,7 @@ const T = {
     "footerContact": "联系我们"
   },
   "zh-TW": {
-    "brand": "滿返網",
+    "brand": "外匯滿返網",
     "back": "返回首頁",
     "title": "提交申請",
     "direct": "不想填表，或有問題想先問？直接聯絡滿返網，一般 1–3 小時內回覆：",
