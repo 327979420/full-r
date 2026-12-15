@@ -751,6 +751,95 @@
           "label": "外汇返佣靠谱吗"
         }
       ]
+    },
+    {
+      "page": "shipin-dai-li-zhuan-qian.html",
+      "lang": "zh-CN",
+      "file": "qa-dai-li-zhuan-qian",
+      "captions": "zh-CN",
+      "uploadDate": "2026-12-15T12:00:00+11:00",
+      "seconds": 59,
+      "pair": null,
+      "youtube": null,
+      "metaTitle": "代理、资管团队靠什么赚钱？每一手的返佣和平台奖励（视频）｜满返网",
+      "h1": "代理、资管团队靠什么赚钱？",
+      "crumb": "代理靠什么赚钱",
+      "eyebrow": "VIDEO · 59 秒问答",
+      "intro": "主要靠客户每一手的返佣，平台还有额外奖励。返给交易者多少，由代理自己定。",
+      "description": "代理和资管团队主要靠客户的交易手数赚钱：每做一手，平台就给代理一笔返佣，比如 TMGM 标准账户黄金每手 20 美元。Exness 官网写明代理最高拿客户点差的 40%，交易量达标还有高档电器、汽车和国际旅行；TMGM 合作伙伴计划有办公室津贴，往期季度现金奖励最高 128 万人民币。返给交易者多少由代理自己定，满返网 100% 返还。",
+      "actions": [
+        {
+          "label": "用链接开 TMGM 账户 ↗",
+          "referral": "tmgm",
+          "fallback": "tutorial-open.html"
+        },
+        {
+          "label": "用链接开 Exness 账户 ↗",
+          "referral": "exness",
+          "fallback": "exness-fan-yong.html"
+        },
+        {
+          "label": "返佣和 IB 的关系",
+          "href": "rebate-ib-guide.html"
+        }
+      ],
+      "chapters": [
+        {
+          "t": 0,
+          "title": "代理靠什么赚钱",
+          "text": "代理、资管团队，靠什么赚钱？"
+        },
+        {
+          "t": 4,
+          "title": "每一手都有返佣",
+          "text": "主要靠客户的交易手数。你每做一手，平台就给代理一笔返佣。"
+        },
+        {
+          "t": 11,
+          "title": "TMGM：黄金每手 $20",
+          "text": "比如 TMGM 标准账户，黄金一手返 20 美元。"
+        },
+        {
+          "t": 17,
+          "title": "每月 100 手 = $2,000",
+          "text": "一个月做 100 手，就是 2000 美元。"
+        },
+        {
+          "t": 21,
+          "title": "Exness：最高拿点差 40%",
+          "text": "Exness 官网写明：代理最高能拿客户点差的百分之四十。"
+        },
+        {
+          "t": 27,
+          "title": "Exness：交易量奖励",
+          "text": "交易量达标，还有高档电器、汽车和国际旅行。"
+        },
+        {
+          "t": 33,
+          "title": "TMGM：合作伙伴计划",
+          "text": "TMGM 的合作伙伴计划：办公室津贴每月最高约 17 万，往期季度现金奖励最高 128 万，都是人民币。"
+        },
+        {
+          "t": 44,
+          "title": "返多少由代理定",
+          "text": "这笔钱返给你多少，由代理自己定，从零到百分之百都有。"
+        },
+        {
+          "t": 50,
+          "title": "满返网 100% 返还",
+          "text": "满返网把这笔返佣百分之百返给交易者。返佣标准，请看满返网。"
+        }
+      ],
+      "related": [
+        {
+          "href": "rebate-ib-guide.html",
+          "label": "返佣和 IB（代理）的关系"
+        },
+        {
+          "href": "tmgm-dai-li.html",
+          "label": "TMGM 代理申请"
+        }
+      ]
     }
   ]
 }
