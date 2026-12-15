@@ -215,7 +215,7 @@
     "proofDesc": "Withdrawal approval emails TMGM sent to clients, shared by the clients. Names and account numbers are hidden."
   },
   "zh-CN": {
-    "brandSub": "满返网",
+    "brandSub": "外汇满返网",
     "apply": "提交申请",
     "navRebate": "TMGM 返佣",
     "navAgent": "代理合作",
@@ -410,7 +410,7 @@
     "telegramAction": "加入 Telegram 群",
     "contactChoose": "选择联系渠道",
     "closeContact": "关闭",
-    "metaTitle": "TMGM、Exness 返佣：代理佣金 100% 返还｜Max Rebate 满返网",
+    "metaTitle": "TMGM、Exness 返佣：代理佣金 100% 返还｜Max Rebate 外汇满返网",
     "metaDesc": "Max Rebate 满返网是独立的多平台交易返佣服务：TMGM 标准账户黄金返佣 $20/手，Exness 标准账户返点差的 20%，代理佣金 100% 返给你，不需要交易密码。",
     "footerAbout": "关于我们",
     "footerPrivacy": "隐私政策",
@@ -427,7 +427,7 @@
     "proofDesc": "TMGM 发给客户的出金批准邮件，客户提供，姓名和账号已打码。"
   },
   "zh-TW": {
-    "brandSub": "滿返網",
+    "brandSub": "外匯滿返網",
     "apply": "提交申請",
     "navRebate": "TMGM 返佣",
     "navAgent": "代理合作",
@@ -622,7 +622,7 @@
     "telegramAction": "加入 Telegram 群",
     "contactChoose": "選擇聯絡渠道",
     "closeContact": "關閉",
-    "metaTitle": "TMGM、Exness 返佣：代理佣金 100% 返還｜Max Rebate 滿返網",
+    "metaTitle": "TMGM、Exness 返佣：代理佣金 100% 返還｜Max Rebate 外匯滿返網",
     "metaDesc": "Max Rebate 滿返網是獨立的多平台交易返佣服務：TMGM 標準帳戶黃金返佣 $20/手，Exness 標準帳戶返點差的 20%，代理佣金 100% 返給你，不需要交易密碼。",
     "footerAbout": "關於我們",
     "footerPrivacy": "隱私政策",

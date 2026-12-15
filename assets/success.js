@@ -2,7 +2,7 @@
 
 const T = {
   "zh-CN": {
-    "brand": "满返网",
+    "brand": "外汇满返网",
     "title": "申请已提交",
     "subtitle": "系统已经收到你的申请。接下来还有一个必须完成的步骤。",
     "refLabel": "申请编号：",
@@ -24,7 +24,7 @@ const T = {
     "languageLabel": "选择语言"
   },
   "zh-TW": {
-    "brand": "滿返網",
+    "brand": "外匯滿返網",
     "title": "申請已提交",
     "subtitle": "系統已經收到你的申請。接下來還有一個必須完成的步驟。",
     "refLabel": "申請編號：",
