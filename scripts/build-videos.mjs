@@ -26,7 +26,8 @@ const L = {
   "zh-CN": {
     home: "index.html", hub: "shipin.html", hubName: "视频教程", homeName: "首页",
     navAria: "主导航", guides: "zhinan.html",
-    nav: (from) => [["fan-yong-ping-tai.html", "rebates", "返佣"], ["tmgm-dai-li.html", "ib", "代理"], ["tmgm-kai-hu.html", "open", "开户"], [`apply.html?from=${from}`, "apply", "提交申请"], ["zhinan.html", "guides", "指南"]],
+    nav: (from) => [["fan-yong-ping-tai.html", "rebates", "返佣"], ["tmgm-dai-li.html", "ib", "代理"], ["tmgm-kai-hu.html", "open", "开户"], [`apply.html?from=${from}`, "apply", "提交申请"], ["zhinan.html", "guides", "指南"], ["shipin.html", "videos", "视频"]],
+    yt: '<a class="yt-link" href="https://www.youtube.com/@MaxRebater" target="_blank" rel="noopener" aria-label="YouTube 频道" title="YouTube 频道" style="display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:8px;background:#ff0000;color:#fff;font-size:12px;font-weight:800;line-height:1;white-space:nowrap;text-decoration:none"><svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z" fill="#fff"/></svg>YouTube</a>',
     footer: (pair) => `<footer class="footer"><div class="wrap"><strong>Max Rebate · 满返网</strong><p>独立交易返佣服务网站，并非任何交易平台的官方网站。</p><p class="risk">差价合约、外汇及其他杠杆产品具有高风险，可能导致快速亏损。本网站不提供个人投资建议。</p><p><a href="about.html">关于我们</a> · <a href="risk-disclaimer.html">风险声明</a> · <a href="contact.html">联系我们</a> · <a href="https://www.youtube.com/@MaxRebater" target="_blank" rel="noopener">YouTube</a>${pair ? ` · <a href="${pair}" lang="en">English</a>` : ""}</p></div></footer>`,
     mobile: (from) => `<nav class="mobilebar" aria-label="快捷操作"><a class="referral" href="tutorial-open.html" target="_blank" rel="noopener" data-mr-label="open">开户</a><a class="mobile-apply" href="apply.html?from=${from}" data-mr-label="apply">提交申请</a><a href="contact.html" data-mr-label="contact">联系</a></nav>`,
     captions: "中文字幕", narration: "视频要点与旁白", narrationNote: "点时间可跳到对应位置。",
@@ -40,7 +41,8 @@ const L = {
   en: {
     home: "en.html", hub: "videos-en.html", hubName: "Video guides", homeName: "Home",
     navAria: "Main navigation", guides: "zhinan.html#english",
-    nav: (from) => [["en.html#rebates", "rebates", "Rebates"], ["rebate-ib-guide-en.html", "ib", "IB"], ["tutorial-open.html?lang=en", "open", "Open account"], [`apply.html?lang=en&amp;from=${from}`, "apply", "Apply"], ["zhinan.html#english", "guides", "Guides"]],
+    nav: (from) => [["en.html#rebates", "rebates", "Rebates"], ["rebate-ib-guide-en.html", "ib", "IB"], ["tutorial-open.html?lang=en", "open", "Open account"], [`apply.html?lang=en&amp;from=${from}`, "apply", "Apply"], ["zhinan.html#english", "guides", "Guides"], ["videos-en.html", "videos", "Videos"]],
+    yt: '<a class="yt-link" href="https://www.youtube.com/@MaxRebater" target="_blank" rel="noopener" aria-label="YouTube channel" title="YouTube channel" style="display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:8px;background:#ff0000;color:#fff;font-size:12px;font-weight:800;line-height:1;white-space:nowrap;text-decoration:none"><svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z" fill="#fff"/></svg>YouTube</a>',
     footer: (pair) => `<footer class="footer"><div class="wrap"><strong>Max Rebate</strong><p>Independent trading rebate service. Not the official website of any trading platform.</p><p class="risk">CFDs are high-risk leveraged products and can cause rapid losses. Rebates may reduce part of trading costs but do not constitute investment advice or a profit guarantee.</p><p><a href="privacy.html">Privacy notice</a> · <a href="https://www.youtube.com/@MaxRebater" target="_blank" rel="noopener">YouTube</a>${pair ? ` · <a href="${pair}" lang="zh-CN">中文版</a>` : ""}</p></div></footer>`,
     mobile: (from) => `<nav class="mobilebar" aria-label="Quick actions"><a class="referral" href="tutorial-open.html" target="_blank" rel="noopener" data-mr-label="open">Open account</a><a class="mobile-apply" href="apply.html?lang=en&amp;from=${from}" data-mr-label="apply">Apply</a><a href="contact.html?lang=en" data-mr-label="contact">Contact</a></nav>`,
     captions: "English", narration: "Key moments and narration", narrationNote: "Select a time to jump to that point.",
@@ -106,7 +108,7 @@ ${alt}<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 }
 
 function top(t, from) {
-  return `<header class="top"><div class="wrap nav"><a class="brand" href="${t.home}"><span class="brand-mark" aria-hidden="true">MR</span><span class="brand-copy"><span class="brand-word">MAX <span>REBATE</span></span><span class="brand-sub">满返网</span></span></a><nav class="navlinks" aria-label="${t.navAria}">${t.nav(from).map(([href, key, label]) => `<a href="${href}" data-mr-label="${key}">${label}</a>`).join("")}</nav></div></header>\n`;
+  return `<header class="top"><div class="wrap nav"><a class="brand" href="${t.home}"><span class="brand-mark" aria-hidden="true">MR</span><span class="brand-copy"><span class="brand-word">MAX <span>REBATE</span></span><span class="brand-sub">满返网</span></span></a><nav class="navlinks" aria-label="${t.navAria}">${t.nav(from).map(([href, key, label]) => `<a href="${href}" data-mr-label="${key}">${label}</a>`).join("")}</nav>${t.yt}</div></header>\n`;
 }
 
 function tail(t, from, pair) {

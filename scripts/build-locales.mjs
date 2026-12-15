@@ -28,7 +28,9 @@ const LOCALES = [
 ];
 // Links that have a page in the reader's language. Tutorials translate themselves with ?lang=.
 const LOCAL_LINKS = {
-  en: { "tmgm-fan-yong.html": "rebate-ib-guide-en.html", "tmgm-dai-li.html": "tutorial-ib.html?lang=en" }
+  en: { "tmgm-fan-yong.html": "rebate-ib-guide-en.html", "tmgm-dai-li.html": "tutorial-ib.html?lang=en", "shipin.html": "videos-en.html" },
+  ms: { "shipin.html": "videos-en.html" },
+  th: { "shipin.html": "videos-en.html" }
 };
 const checkOnly = process.argv.includes("--check");
 
