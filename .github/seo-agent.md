@@ -45,7 +45,7 @@ the site owner reviews and merges. If nothing is worth changing, open no PR and 
 1. **Indexing.** For sitemap URLs that are not indexed, look for on-site causes (thin or duplicate content,
    canonical mismatch, missing internal links) and fix what you can. Add internal links from related pages.
 2. **Low CTR.** Pages or queries with meaningful impressions, position ≤ 10 and low CTR: rewrite `<title>`
-   (keep the main keyword near the start, end with `｜满返网`, ≤ 32 Chinese characters) and meta description
+   (keep the main keyword near the start, end with `｜外汇满返网`, ≤ 32 Chinese characters) and meta description
    (70–90 characters, answer + benefit). Also update the matching `og:title` / `og:description`.
 3. **Striking distance.** Queries ranking ~8–20: on the best-matching page, add a short answer-first section or
    a visible FAQ `<details>` entry that directly answers that query. Do not create a new page for
