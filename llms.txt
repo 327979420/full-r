@@ -105,6 +105,11 @@ Source: https://max-rebate.com/en.html#faq
 - [TMGM Trading Hours: Gold, Silver, Oil and Forex in UTC](https://max-rebate.com/tmgm-trading-hours-en.html): TMGM server time is GMT+2 (GMT+3 in US daylight saving). Gold opens Sunday 23:01 UTC (Monday 07:01 in UTC+8) and pauses daily 21:59–23:01 UTC. Tables for gold, silver, oil and EURUSD.
 - [TMGM 免息账户（伊斯兰账户）：谁能开，真的不收隔夜费吗](https://max-rebate.com/tmgm-mian-xi-zhanghu.html): TMGM 有免隔夜利息的伊斯兰账户（Swap-free），只给因宗教信仰不能收付利息的客户，需申请审核。不收库存费，但持仓过了 5 天宽限期后，部分品种每天每手收固定融资费，例如黄金 20 美元、EURUSD 2 美元。按 TMGM 官网和条款核对于 2026-11-26。
 - [Exness 返佣：代理佣金 100% 自返，标准账户返点差 20%](https://max-rebate.com/exness-fan-yong.html): Exness 返佣 2026：用满返网链接或邀请码 j86d2caquu 开户，代理佣金 100% 返给客户，标准账户返点差的 20%、Pro 账户 14%，由 Exness 返佣系统自动打入账户，不用另外申请。
+- [Exness 出金多久到账：出入金规则和出金失败原因](https://max-rebate.com/exness-chu-ru-jin.html): Exness 出金 98% 以上自动处理，到账时间看支付方式，非即时的 24 小时内处理，按经验通常 1–3 小时。只能出到本人名下账户，入金用什么币种出金也用什么币种，最多能出可用保证金。按 Exness 官网核对于 2026-12-18。
+- [Exness 隔夜利息和交易时间：几点收、哪天三倍、哪些免](https://max-rebate.com/exness-ge-ye-li-xi.html): Exness 隔夜利息每个交易日收一次，北京时间冬令时 06:00、夏令时 05:00；外汇和黄金周三收三倍，股指、股票周五三倍，周末不收。账户默认免隔夜费，主要货币对、黄金、原油、股指、加密货币不收。平台时间是 GMT+0，北京时间加 8 小时。按 Exness 帮助中心核对于 2026-12-18。
+- [已经有 Exness 账户，怎么拿返佣：换合作伙伴三步](https://max-rebate.com/exness-lao-zhanghu-fan-yong.html): 已经有 Exness 账户的，联系 Exness 客服申请更换合作伙伴，提供满返网邀请码 j86d2caquu。换成功后新开一个交易账户，用新账户交易才算返佣，旧账户不跟着换，资金可以在个人中心转过去。
+- [Exness MT4/MT5 登录不上：账号、交易密码、服务器怎么查](https://max-rebate.com/exness-mt5-deng-lu.html): Exness MT4/MT5 登录不上，多数是交易账号、交易密码或服务器填错，三样都在个人中心「交易 → 账户」的账户卡片里；MT4 账户只能登 MT4，MT5 只能登 MT5。按 Exness 帮助中心核对于 2026-12-18。
+- [Exness 账户类型怎么选：标准、美分、Pro、Raw、Zero 对比](https://max-rebate.com/exness-zhanghu-leixing.html): Exness 有 5 种账户：标准、标准美分不收手续费，适合新手和小资金；Pro、Raw Spread、Zero 是专业账户，首次入金一般至少 200 美元。对比点差、手续费、爆仓线和返佣比例，按 Exness 官网核对于 2026-12-18。
 
 ## 图文教程 / Step-by-step tutorials
 
