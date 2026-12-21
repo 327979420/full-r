@@ -71,3 +71,7 @@
 | — | 已有 Exness 账户怎么拿返佣：换合作伙伴三步、旧账户资金转到新账户、设不了返佣的账户 | Exness换代理、Exness更换合作伙伴、Exness老账户返佣 | `exness-lao-zhanghu-fan-yong.html` | 已写（待合并） |
 | — | Exness MT4/MT5 登录不上：报错对照、账号和服务器在个人中心看、三种密码（按帮助中心核对于 2026-12-18） | Exness MT5登录不上、Exness invalid account、Exness服务器选哪个 | `exness-mt5-deng-lu.html` | 已写（待合并） |
 | — | Exness 隔夜利息和交易时间：收取时间换成北京时间、三倍日、默认免隔夜费品种和资格、XAUUSD247（按帮助中心核对于 2026-12-18；具体开收盘时间不写，引导查官方交易时间表） | Exness隔夜利息几点收、Exness三倍隔夜费、Exness免隔夜费、Exness交易时间北京时间 | `exness-ge-ye-li-xi.html` | 已写（待合并） |
+| — | Exness 开户和身份认证：注册 4 步、身份证明和地址证明要求、常见被拒原因、没认证时的入金限制（按 Exness 帮助中心核对于 2026-12-21） | Exness开户、Exness身份认证、Exness地址证明被拒、Exness邀请码填哪里 | `exness-kai-hu.html` | 已写（待合并） |
+| — | Exness 杠杆：净值分档上限、无限杠杆条件和品种、高保证金时段、固定杠杆品种、黄金保证金例子（按帮助中心核对于 2026-12-21） | Exness杠杆最高多少、Exness无限杠杆条件、Exness杠杆变低 | `exness-gang-gan.html` | 已写（待合并） |
+| — | TMGM 和 Exness 怎么选：返佣算法和到账、账户、出入金、跟单、隔夜费对比，按用途选（数字只用本站已有页面） | TMGM和Exness哪个好、TMGM Exness对比、Exness返佣和TMGM返佣 | `tmgm-exness-dui-bi.html` | 已写（待合并） |
+| — | 网传 TMGM 退出中国大陆市场的伪造公告：TMGM 集团 2026-12-18 严正声明要点、识别假公告、收到后怎么做（站长提供声明图片；不写牌照、不引用声明里的交易量数字） | TMGM退出中国、TMGM退出中国大陆市场公告、TMGM强制平仓公告真假 | `tmgm-wei-zao-gong-gao.html` | 已写（待合并） |
