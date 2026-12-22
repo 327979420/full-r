@@ -66,12 +66,16 @@
 | — | 英文版：TMGM 交易时间（服务器时间换成 UTC 和 UTC+8：黄金、白银、原油、EURUSD；夏令时切换）（与 `tmgm-jiaoyi-shijian.html` 互为 hreflang；按 TMGM 英文交易时间页核对于2026-11-25；同日发现白银周五改为 23:55 收盘，中文页已改） | tmgm trading hours, tmgm gold market hours, tmgm server time | `tmgm-trading-hours-en.html` | 已写（现写冬令时；2027-03-14 美国夏令时开始前要和中文页一起改） |
 | — | TMGM 免息账户（伊斯兰 / Swap-free）：谁能申请、申请后名下账户一起转换、5 天宽限期、各品种每手每天融资费（黄金 20、EURUSD 2）、和返佣的关系（竞品缺口 2026-11-26：Fintrexo 等列了 Swap-free；按 TMGM 官网免息账户页和 VFSC 条款 PDF 核对于2026-11-26；免息账户返佣照常，站长 2026-11-30 确认） | TMGM免息账户、TMGM伊斯兰账户、外汇免隔夜利息账户、TMGM swap free | `tmgm-mian-xi-zhanghu.html` | 已写 |
 | — | 按 TMGM 帮助中心（核对于2026-12-01）更新出入金和登录页：最低入金、最低出金100美元、有持仓出金的保证金比例（平日高于200%，周末高于1000%）、出金不支持交易所钱包、USDC只支持ERC20；手机搜索服务器输入 TradeMaxGlobal、授权失败、只读密码、账户归档 | TMGM最低入金、TMGM最低出金、TMGM出金到币安、TMGM授权失败 | `tmgm-chu-ru-jin.html`、`tmgm-deposit-withdrawal-en.html`、`mt4-deng-lu-bu-liao.html`、`tmgm-mt4-mt5-login-en.html` | 已写 |
-| — | Exness 账户类型怎么选：标准、标准美分、Pro、Raw Spread、Zero 的入金、点差、手续费、爆仓线和返佣（按 Exness 官网和帮助中心核对于 2026-12-18；美分、Raw、Zero 返佣写「联系确认」） | Exness账户类型、Exness标准账户和专业账户区别、Exness美分账户、Exness Raw和Zero区别 | `exness-zhanghu-leixing.html` | 已写（待合并） |
-| — | Exness 出入金：出金多久到账、本人账户、同币种、最多出可用保证金、出金失败原因和查进度（按帮助中心核对于 2026-12-18；「通常 1–3 小时」是站长经验，同视频） | Exness出金多久到账、Exness出金失败、Exness出金到别人账户 | `exness-chu-ru-jin.html` | 已写（待合并） |
-| — | 已有 Exness 账户怎么拿返佣：换合作伙伴三步、旧账户资金转到新账户、设不了返佣的账户 | Exness换代理、Exness更换合作伙伴、Exness老账户返佣 | `exness-lao-zhanghu-fan-yong.html` | 已写（待合并） |
-| — | Exness MT4/MT5 登录不上：报错对照、账号和服务器在个人中心看、三种密码（按帮助中心核对于 2026-12-18） | Exness MT5登录不上、Exness invalid account、Exness服务器选哪个 | `exness-mt5-deng-lu.html` | 已写（待合并） |
-| — | Exness 隔夜利息和交易时间：收取时间换成北京时间、三倍日、默认免隔夜费品种和资格、XAUUSD247（按帮助中心核对于 2026-12-18；具体开收盘时间不写，引导查官方交易时间表） | Exness隔夜利息几点收、Exness三倍隔夜费、Exness免隔夜费、Exness交易时间北京时间 | `exness-ge-ye-li-xi.html` | 已写（待合并） |
-| — | Exness 开户和身份认证：注册 4 步、身份证明和地址证明要求、常见被拒原因、没认证时的入金限制（按 Exness 帮助中心核对于 2026-12-21） | Exness开户、Exness身份认证、Exness地址证明被拒、Exness邀请码填哪里 | `exness-kai-hu.html` | 已写（待合并） |
-| — | Exness 杠杆：净值分档上限、无限杠杆条件和品种、高保证金时段、固定杠杆品种、黄金保证金例子（按帮助中心核对于 2026-12-21） | Exness杠杆最高多少、Exness无限杠杆条件、Exness杠杆变低 | `exness-gang-gan.html` | 已写（待合并） |
-| — | TMGM 和 Exness 怎么选：返佣算法和到账、账户、出入金、跟单、隔夜费对比，按用途选（数字只用本站已有页面） | TMGM和Exness哪个好、TMGM Exness对比、Exness返佣和TMGM返佣 | `tmgm-exness-dui-bi.html` | 已写（待合并） |
-| — | 网传 TMGM 退出中国大陆市场的伪造公告：TMGM 集团 2026-12-18 严正声明要点、识别假公告、收到后怎么做（站长提供声明图片；不写牌照、不引用声明里的交易量数字） | TMGM退出中国、TMGM退出中国大陆市场公告、TMGM强制平仓公告真假 | `tmgm-wei-zao-gong-gao.html` | 已写（待合并） |
+| — | Exness 账户类型怎么选：标准、标准美分、Pro、Raw Spread、Zero 的入金、点差、手续费、爆仓线和返佣（按 Exness 官网和帮助中心核对于 2026-12-18；美分、Raw、Zero 返佣写「联系确认」） | Exness账户类型、Exness标准账户和专业账户区别、Exness美分账户、Exness Raw和Zero区别 | `exness-zhanghu-leixing.html` | 已写 |
+| — | Exness 出入金：出金多久到账、本人账户、同币种、最多出可用保证金、出金失败原因和查进度（按帮助中心核对于 2026-12-18；「通常 1–3 小时」是站长经验，同视频） | Exness出金多久到账、Exness出金失败、Exness出金到别人账户 | `exness-chu-ru-jin.html` | 已写 |
+| — | 已有 Exness 账户怎么拿返佣：换合作伙伴三步、旧账户资金转到新账户、设不了返佣的账户 | Exness换代理、Exness更换合作伙伴、Exness老账户返佣 | `exness-lao-zhanghu-fan-yong.html` | 已写 |
+| — | Exness MT4/MT5 登录不上：报错对照、账号和服务器在个人中心看、三种密码（按帮助中心核对于 2026-12-18） | Exness MT5登录不上、Exness invalid account、Exness服务器选哪个 | `exness-mt5-deng-lu.html` | 已写 |
+| — | Exness 隔夜利息和交易时间：收取时间换成北京时间、三倍日、默认免隔夜费品种和资格、XAUUSD247（按帮助中心核对于 2026-12-18；具体开收盘时间不写，引导查官方交易时间表） | Exness隔夜利息几点收、Exness三倍隔夜费、Exness免隔夜费、Exness交易时间北京时间 | `exness-ge-ye-li-xi.html` | 已写 |
+| — | Exness 开户和身份认证：注册 4 步、身份证明和地址证明要求、常见被拒原因、没认证时的入金限制（按 Exness 帮助中心核对于 2026-12-21） | Exness开户、Exness身份认证、Exness地址证明被拒、Exness邀请码填哪里 | `exness-kai-hu.html` | 已写 |
+| — | Exness 杠杆：净值分档上限、无限杠杆条件和品种、高保证金时段、固定杠杆品种、黄金保证金例子（按帮助中心核对于 2026-12-21） | Exness杠杆最高多少、Exness无限杠杆条件、Exness杠杆变低 | `exness-gang-gan.html` | 已写 |
+| — | TMGM 和 Exness 怎么选：返佣算法和到账、账户、出入金、跟单、隔夜费对比，按用途选（数字只用本站已有页面） | TMGM和Exness哪个好、TMGM Exness对比、Exness返佣和TMGM返佣 | `tmgm-exness-dui-bi.html` | 已写 |
+| — | 网传 TMGM 退出中国大陆市场的伪造公告：TMGM 集团 2026-12-18 严正声明要点、识别假公告、收到后怎么做（站长提供声明图片；不写牌照、不引用声明里的交易量数字） | TMGM退出中国、TMGM退出中国大陆市场公告、TMGM强制平仓公告真假 | `tmgm-wei-zao-gong-gao.html` | 已写 |
+| — | 英文版：Exness 返佣（标准 20%、Pro 14%、Raw/Zero 每手固定，邀请码、新老账户、例子）（与 `exness-fan-yong.html` 互为 hreflang；Search Console 有英文 exness rebate 搜索落到中文页） | exness rebate, exness cashback, exness partner code | `exness-rebate-en.html` | 已写（待合并） |
+| 1 | 英文版：TMGM 返佣网站对比（与 `tmgm-fan-yong-dui-bi.html` 互为 hreflang；GEO 2026-12-22：英文「best TMGM rebate」只引用 tradingfinder、tradingbeasts 等，本站没有英文对比页；按对方公开页面写，带核对日期） | best tmgm rebate, tmgm rebate comparison, tmgm cashback | `tmgm-rebate-comparison-en.html` | 待写 |
+| 2 | 马来语、泰语版 TMGM 返佣申请（新账户 3 天内提交邮箱、返多少、何时到账）（Search Console：rebat tmgm、pulangan tunai tmgm、เงินคืน tmgm 只有首页在第二、三页；翻译要站长或母语者看过再上线） | rebat tmgm, pulangan tunai tmgm, เงินคืน tmgm | `tmgm-rebat-ms.html`、`tmgm-rebate-th.html` | 待写 |
+| 3 | TMGM 官方 Cashback 活动、Rewards 积分和代理返佣有什么区别（GEO 2026-12-22：搜索结果把 TMGM 官方 Cashback 活动、积分商城和第三方返佣混在一起；按 TMGM 官网活动页核对，活动有时间限制要写日期） | TMGM cashback活动、TMGM积分、TMGM rewards和返佣区别 | `tmgm-cashback-rewards.html` | 待写 |
