@@ -83,7 +83,7 @@ Source: https://max-rebate.com/en.html#faq
 - [TMGM 出入金方式与到账时间：USDT、人民币与电汇](https://max-rebate.com/tmgm-chu-ru-jin.html): TMGM 怎么入金出金、多久到账？对比 USDT、极付宝、支付宝、微信和电汇的到账时间与限额，说明本金原路返回、USDT 链路和出金审核的常见卡点。
 - [Why Forex Spreads Widen: News, Rollover & Stop Losses](https://max-rebate.com/forex-spread-widening-en.html): Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.
 - [MT4 和 MT5 有什么区别？周期、挂单与持仓模式](https://max-rebate.com/mt4-mt5-qubie.html): MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣按账户类型和手数算。
-- [TMGM Withdrawal: How Long It Takes, Methods and Rules](https://max-rebate.com/tmgm-deposit-withdrawal-en.html): How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.
+- [TMGM Withdrawal Time and Minimum Deposit](https://max-rebate.com/tmgm-deposit-withdrawal-en.html): TMGM withdrawals are reviewed within 24 hours; USDT usually arrives 30 minutes to 3 hours after approval. Minimum withdrawal USD 100. Minimum deposit USD 100 on CLASSIC and EDGE, USD 50 via USDT. Channels, rules and rejection causes.
 - [Just Opened a TMGM Account? Claim Rebates Within 3 Days](https://max-rebate.com/tmgm-new-account-rebate-en.html): Registered on TMGM's website or app without an agent link? Within 3 days of registering, submit only your registered email; rebate access is usually switched on the same day. No account number, password or ID needed.
 - [TMGM 交易时间（北京时间）：黄金、白银、外汇几点开盘休市](https://max-rebate.com/tmgm-jiaoyi-shijian.html): TMGM 黄金冬令时（2026 年 11 月 2 日起）北京时间周一 07:01 开盘，周二至周五 05:59 休市、07:01 重开，周六 05:55 收盘；美国夏令时期间各早 1 小时。附白银、欧元美元换算表，以及停盘前和数据公布时的杠杆调整。
 - [TMGM 的 MT4/MT5 第一次登录不上怎么办？三个原因按顺序排查](https://max-rebate.com/mt4-deng-lu-bu-liao.html): TMGM 的 MT4/MT5 第一次登录不上，约六成是服务器选错（AU 和 Global 后缀、服务器编号），约三成是密码问题，约一成是交易账号还没激活、需要平台人工处理。按这个顺序排查即可。
@@ -114,6 +114,7 @@ Source: https://max-rebate.com/en.html#faq
 - [Exness 开户和身份认证：注册、证件、地址证明、被拒原因](https://max-rebate.com/exness-kai-hu.html): Exness 开户 4 步：用邀请码注册、验证邮箱和手机、填个人信息和问卷、上传身份证明和地址证明，审核最长 24 小时。附证件要求、常见被拒原因和没认证时的入金限制，按 Exness 帮助中心核对于 2026-12-21。
 - [TMGM 和 Exness 怎么选：返佣、账户、出入金、跟单对比](https://max-rebate.com/tmgm-exness-dui-bi.html): TMGM 返佣按每手固定美元（黄金 STD 每手 20 美元），下一个工作日到账；Exness 按点差比例返（标准 20%、Pro 14%），每天自动到账。对比账户类型、出入金、跟单和免隔夜费，按两个平台用途来选。
 - [网传 TMGM 退出中国大陆市场？官方：公告系伪造](https://max-rebate.com/tmgm-wei-zao-gong-gao.html): 2026 年 12 月社交平台流传《关于 TMGM 业务调整及相关安排的公告》，称 TMGM 退出中国大陆市场并限期强制平仓。TMGM 集团 2026-12-18 发布严正声明：从未发布或授权该文件，出入金和交易系统运转如常。附假公告的识别方法和收到后怎么做。
+- [Exness Rebate: 20% of the Spread Back, Paid Daily](https://max-rebate.com/exness-rebate-en.html): Open Exness with partner code j86d2caquu and Max Rebate passes 100% of the partner commission back: 20% of the spread on Standard accounts, 14% on Pro, paid to your Exness account every day. How to claim, existing accounts and an example.
 
 ## 图文教程 / Step-by-step tutorials
 

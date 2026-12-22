@@ -334,6 +334,35 @@
    ]
   },
   {
+   "url": "https://max-rebate.com/exness-rebate-en.html",
+   "lang": "en",
+   "title": "Exness Rebate: 20% of the Spread Back, Paid Daily | Max Rebate",
+   "description": "Open Exness with partner code j86d2caquu and Max Rebate passes 100% of the partner commission back: 20% of the spread on Standard accounts, 14% on Pro, paid to your Exness account every day. How to claim, existing accounts and an example.",
+   "answer": "Exness Standard accounts get 20% of the spread back and Pro accounts 14%, paid automatically every day to your Exness account. Register with partner code j86d2caquu; the button below adds it for you. Raw Spread and Zero: a fixed amount per lot; ask us for the current figure. Max Rebate keeps nothing: 100% of the partner commission goes back to you. Open Exness with the Max Rebate link ↗",
+   "faq": [
+    {
+     "q": "Is the Exness rebate automatic?",
+     "a": "Yes. Exness's rebate system pays it every day to your Exness account. You do not apply or submit anything."
+    },
+    {
+     "q": "What is the Max Rebate partner code for Exness?",
+     "a": "j86d2caquu. The Max Rebate link adds it automatically."
+    },
+    {
+     "q": "Do losing trades earn a rebate?",
+     "a": "Yes. The rebate is based on the spread or lots traded, not on profit or loss."
+    },
+    {
+     "q": "Can the rebate rate change?",
+     "a": "It can. Exness pays partners by tier, so the rate follows the tier. Max Rebate always passes all of it back to you."
+    },
+    {
+     "q": "Can I get TMGM and Exness rebates at the same time?",
+     "a": "Yes. Each platform's accounts are linked separately. TMGM details: new TMGM account rebates ."
+    }
+   ]
+  },
+  {
    "url": "https://max-rebate.com/exness-zhanghu-leixing.html",
    "lang": "zh-CN",
    "title": "Exness 账户类型怎么选：标准、美分、Pro、Raw、Zero 对比｜外汇满返网",
@@ -737,13 +766,21 @@
   {
    "url": "https://max-rebate.com/tmgm-deposit-withdrawal-en.html",
    "lang": "en",
-   "title": "TMGM Withdrawal: How Long It Takes, Methods and Rules | Max Rebate",
-   "description": "How long a TMGM withdrawal takes: reviewed within 24 hours, USDT usually 30 minutes to 3 hours after approval. Plus deposit times by channel, the return-to-source rule and why withdrawals are rejected.",
+   "title": "TMGM Withdrawal Time and Minimum Deposit | Max Rebate",
+   "description": "TMGM withdrawals are reviewed within 24 hours; USDT usually arrives 30 minutes to 3 hours after approval. Minimum withdrawal USD 100. Minimum deposit USD 100 on CLASSIC and EDGE, USD 50 via USDT. Channels, rules and rejection causes.",
    "answer": "Deposits: USDT and USDC instant; Alipay and WeChat about 10 minutes, Jifubao about 15; wire 1–4 business days. Withdrawals: back the way the money came in, only to your own account; reviewed within 24 hours; USDT usually 30 minutes to 3 hours after approval. Minimum withdrawal USD 100.",
    "faq": [
     {
      "q": "My withdrawal has been under review for a while.",
      "a": "Check your registered email for TMGM's review email. Usual causes: not withdrawing in proportion to each channel, or margin level too low."
+    },
+    {
+     "q": "How long does a TMGM withdrawal take?",
+     "a": "TMGM reviews withdrawals within 24 hours. After approval, USDT usually arrives in 30 minutes to 3 hours."
+    },
+    {
+     "q": "What is the minimum withdrawal?",
+     "a": "USD 100."
     },
     {
      "q": "What is the minimum deposit?",
@@ -1105,6 +1142,14 @@
    "answer": "Registered within the last 3 days, without another agent's link or code: submit your registered email. Access is usually switched on the same day. No account number, password or ID needed.",
    "faq": [
     {
+     "q": "How much is the TMGM rebate?",
+     "a": "On a STD account, USD 20 per lot on gold and USD 10 per lot on forex. Other account types: TMGM rebate table ."
+    },
+    {
+     "q": "When is the rebate paid?",
+     "a": "The next business day after the trade closes, straight into your MT4/MT5 trading account. Trades closed on Friday are paid on Monday."
+    },
+    {
      "q": "I forgot the invitation code. What now?",
      "a": "Within 3 days, just submit your registered email; no need to register again."
     },
@@ -1276,6 +1321,22 @@
     {
      "q": "要我提供交易密码正常吗？",
      "a": "不正常，马上停止。"
+    },
+    {
+     "q": "返佣高，是不是点差被加高了？",
+     "a": "要核对。正规返佣来自券商付给代理的佣金，不需要加点差。拿同一账户类型的实时点差，和券商官网公布的比一比。"
+    },
+    {
+     "q": "返佣和赠金有什么区别？",
+     "a": "返佣按已平仓的手数返现金，到账后可以出金。赠金是平台给的交易额度，一般带出金条件。"
+    },
+    {
+     "q": "亏损的单也有返佣吗？",
+     "a": "有。返佣按成交手数算，和盈亏无关；但返佣抵不了亏损。"
+    },
+    {
+     "q": "返佣网站会自己留一部分吗？",
+     "a": "先问清楚返多少比例。满返网把收到的可返还部分 100% 返给你，不抽成。"
     }
    ]
   },
