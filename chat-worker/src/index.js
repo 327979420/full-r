@@ -17,6 +17,7 @@
 // messages go to the owner instead of the AI. A cron run registers the webhook automatically.
 
 import { z } from "zod";
+import { ADMIN_HTML } from "./admin.js";
 
 // OpenAI Chat Completions with a strict JSON schema. Model and reasoning effort come from
 // wrangler.toml (OPENAI_MODEL, OPENAI_REASONING_EFFORT); the key is the secret OPENAI_API_KEY.
@@ -32,6 +33,10 @@ const MAX_ALERTS_PER_CHAT = 5;
 const HUMAN_MODE_MS = 30 * 60 * 1000;
 const DAY_SECONDS = 24 * 60 * 60;
 const CONVERSATION = /^[a-z0-9]{12,32}$/;
+// Every conversation is archived for a year (owner request 2026-12-23); read at /api/chat/admin.
+const LOG_TTL_SECONDS = 365 * DAY_SECONDS;
+const LOG_MAX_MESSAGES = 300;
+const MAX_HANDOFFS_PER_CHAT = 3;
 
 const ReplySchema = z.object({
   reply: z.string(),
@@ -202,6 +207,44 @@ async function readConversation(env, conversation) {
   return (await env.CHAT_GAPS.get(`conv:${conversation}`, "json")) || { humanUntil: 0, inbox: [] };
 }
 
+// ---- Archive ------------------------------------------------------------------------------------
+// log:<conversation> = { id, started, updated, lang, pages[], human, contact, messages[{role, text, at, page?}] }
+// role: visitor | bot | team | system. Key metadata carries the summary the admin list needs.
+
+async function readLog(env, conversation) {
+  return env.CHAT_GAPS.get(`log:${conversation}`, "json");
+}
+
+async function archive(env, conversation, entries, meta = {}) {
+  if (!env.CHAT_GAPS || !conversation) return;
+  try {
+    const now = Date.now();
+    const log = (await readLog(env, conversation)) || { id: conversation, started: now, pages: [], messages: [] };
+    for (const entry of entries) log.messages.push({ ...entry, at: entry.at || now });
+    log.messages = log.messages.slice(-LOG_MAX_MESSAGES);
+    if (meta.page && !log.pages.includes(meta.page)) log.pages = [...log.pages, meta.page].slice(-15);
+    if (meta.lang) log.lang = meta.lang;
+    if (meta.human) log.human = true;
+    if (meta.contact) log.contact = meta.contact;
+    log.updated = now;
+    const first = log.messages.find((m) => m.role === "visitor");
+    await env.CHAT_GAPS.put(`log:${conversation}`, JSON.stringify(log), {
+      expirationTtl: LOG_TTL_SECONDS,
+      metadata: {
+        started: log.started,
+        updated: now,
+        lang: log.lang || "",
+        first: (first?.text || "").slice(0, 60),
+        count: log.messages.length,
+        human: Boolean(log.human),
+        contact: Boolean(log.contact)
+      }
+    });
+  } catch (error) {
+    console.error(JSON.stringify({ event: "archive_error", message: String(error?.message || error) }));
+  }
+}
+
 async function alertOwner(env, { conversation, lang, page, messages, reply }) {
   if (conversation) {
     const key = `alerts:${conversation}`;
@@ -247,7 +290,8 @@ async function telegramWebhook(request, env) {
   const n = (state.inbox.at(-1)?.n || 0) + 1;
   state.inbox = [...state.inbox, { n, text: text.slice(0, 2000), at: Date.now() }].slice(-50);
   state.humanUntil = Date.now() + HUMAN_MODE_MS;
-  await env.CHAT_GAPS.put(`conv:${conversation}`, JSON.stringify(state), { expirationTtl: 2 * DAY_SECONDS });
+  await env.CHAT_GAPS.put(`conv:${conversation}`, JSON.stringify(state), { expirationTtl: 7 * DAY_SECONDS });
+  await archive(env, conversation, [{ role: "team", text: text.slice(0, 2000) }], { human: true });
   await telegram(env, "setMessageReaction", { chat_id: chatId, message_id: message.message_id, reaction: [{ type: "emoji", emoji: "👍" }] });
   return json({ ok: true });
 }
@@ -300,6 +344,7 @@ async function chat(request, env, ctx) {
   // A team member is chatting with this visitor: pass the message on instead of asking the AI.
   if (conversation && telegramReady(env) && (await readConversation(env, conversation)).humanUntil > Date.now()) {
     ctx.waitUntil(sendToOwner(env, conversation, `💬 Visitor (${page} · ${lang}):\n${messages.at(-1).content}\n\n↩️ Reply to answer.`));
+    ctx.waitUntil(archive(env, conversation, [{ role: "visitor", text: messages.at(-1).content, page }], { page, lang, human: true }));
     return json({ forwarded: true, needs_human: true });
   }
 
@@ -354,7 +399,100 @@ async function chat(request, env, ctx) {
   }
   const needsHuman = result.needs_human || Boolean(topic);
   if (needsHuman && telegramReady(env)) ctx.waitUntil(alertOwner(env, { conversation, lang, page, messages, reply: result.reply }));
+  ctx.waitUntil(archive(env, conversation, [
+    { role: "visitor", text: messages.at(-1).content, page },
+    { role: "bot", text: result.reply, ...(needsHuman ? { handoff: true } : {}) }
+  ], { page, lang, human: needsHuman }));
   return json({ reply: result.reply, needs_human: needsHuman });
+}
+
+// ---- Visitor asks for a person, or leaves a way to reach them ----------------------------------
+
+const roleName = { visitor: "Visitor", bot: "Bot", team: "You", system: "—" };
+
+async function handoff(request, env, ctx) {
+  if (!allowedOrigin(request.headers.get("Origin"), env)) return json({ error: "forbidden" }, 403);
+  if (env.CHAT_LIMITER) {
+    const { success } = await env.CHAT_LIMITER.limit({ key: request.headers.get("CF-Connecting-IP") || "unknown" });
+    if (!success) return json({ error: "rate_limited" }, 429);
+  }
+  const input = await request.json().catch(() => null);
+  const conversation = typeof input?.conversation === "string" && CONVERSATION.test(input.conversation) ? input.conversation : "";
+  if (!conversation || !env.CHAT_GAPS) return json({ error: "bad_request" }, 400);
+  const lang = LANGS.has(input.lang) ? input.lang : "zh-CN";
+  const page = typeof input.page === "string" && /^\/[\w./-]{0,100}$/.test(input.page) ? input.page : "/";
+  const contact = typeof input.contact === "string" ? input.contact.trim().replace(/\s+/g, " ").slice(0, 120) : "";
+
+  const key = `handoffs:${conversation}`;
+  const count = Number(await env.CHAT_GAPS.get(key)) || 0;
+  if (count >= MAX_HANDOFFS_PER_CHAT + (contact ? 2 : 0)) return json({ ok: true });
+  await env.CHAT_GAPS.put(key, String(count + 1), { expirationTtl: DAY_SECONDS });
+
+  if (contact) {
+    await archive(env, conversation, [{ role: "system", text: `访客留下联系方式：${contact}` }], { page, lang, human: true, contact });
+    if (telegramReady(env)) ctx.waitUntil(sendToOwner(env, conversation, `📇 Visitor left a contact (${page} · ${lang}):\n${contact}\n\n↩️ Reply here to answer in their chat window too.`));
+    return json({ ok: true });
+  }
+  await archive(env, conversation, [{ role: "system", text: "访客点了「转人工」" }], { page, lang, human: true });
+  if (telegramReady(env)) {
+    const log = await readLog(env, conversation);
+    const transcript = (log?.messages || []).filter((m) => m.role !== "system").slice(-8)
+      .map((m) => `${roleName[m.role] || m.role}: ${m.text}`).join("\n\n");
+    ctx.waitUntil(sendToOwner(env, conversation, `🙋 A visitor asked for a person (${page} · ${lang})\n\n${transcript || "(no messages yet)"}\n\n↩️ Reply to this message to answer in the visitor's chat window.`));
+  }
+  return json({ ok: true });
+}
+
+// ---- Owner: chat records -----------------------------------------------------------------------
+
+async function adminAllowed(request, env) {
+  const auth = request.headers.get("Authorization") || "";
+  const ok = [env.CHAT_ADMIN_PASSWORD, env.GAPS_TOKEN].some((secret) => secret && sameText(auth, `Bearer ${secret}`));
+  if (!ok && env.CHAT_LIMITER) await env.CHAT_LIMITER.limit({ key: `admin:${request.headers.get("CF-Connecting-IP") || "unknown"}` });
+  return ok && Boolean(env.CHAT_GAPS);
+}
+
+async function listLogs(env) {
+  const logs = [];
+  let cursor;
+  do {
+    const page = await env.CHAT_GAPS.list({ prefix: "log:", cursor });
+    for (const key of page.keys) logs.push({ id: key.name.slice(4), ...(key.metadata || {}) });
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor && logs.length < 5000);
+  return logs.sort((a, b) => (b.updated || 0) - (a.updated || 0));
+}
+
+async function adminApi(request, env, pathname) {
+  if (!(await adminAllowed(request, env))) return json({ error: "unauthorized" }, 401);
+  if (pathname === "/api/chat/conversations") return json({ conversations: await listLogs(env) });
+  if (pathname === "/api/chat/export") {
+    const ids = (await listLogs(env)).slice(0, 900).map((l) => l.id);
+    const logs = (await Promise.all(ids.map((id) => readLog(env, id)))).filter(Boolean);
+    return new Response(JSON.stringify({ exported: new Date().toISOString(), conversations: logs }, null, 1), {
+      headers: {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "no-store",
+        "Content-Disposition": `attachment; filename="max-rebate-chats-${new Date().toISOString().slice(0, 10)}.json"`
+      }
+    });
+  }
+  const id = pathname.slice("/api/chat/conversations/".length);
+  if (!CONVERSATION.test(id)) return json({ error: "not_found" }, 404);
+  const log = await readLog(env, id);
+  return log ? json(log) : json({ error: "not_found" }, 404);
+}
+
+function adminPage() {
+  return new Response(ADMIN_HTML, {
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "no-store",
+      "X-Robots-Tag": "noindex, nofollow",
+      "Referrer-Policy": "no-referrer",
+      "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    }
+  });
 }
 
 export default {
@@ -369,6 +507,11 @@ export default {
     if (pathname === "/api/chat/inbox" && request.method === "GET") return inbox(request, env);
     if (pathname === "/api/chat/telegram" && request.method === "POST") return telegramWebhook(request, env);
     if (pathname === "/api/chat/gaps" && request.method === "GET") return listGaps(request, env);
+    if (pathname === "/api/chat/handoff" && request.method === "POST") return handoff(request, env, ctx);
+    if (pathname === "/api/chat/admin" && request.method === "GET") return adminPage();
+    if ((pathname === "/api/chat/conversations" || pathname === "/api/chat/export" || pathname.startsWith("/api/chat/conversations/")) && request.method === "GET") {
+      return adminApi(request, env, pathname);
+    }
     return json({ error: "not_found" }, 404);
   },
 

@@ -67,6 +67,7 @@ const vars = {
   OPENAI_API_KEY: "test-key-not-real",
   OPENAI_MODEL: "gpt-6.1-terra",
   GAPS_TOKEN: "test-gaps-token",
+  CHAT_ADMIN_PASSWORD: "test-admin-pass",
   ALLOW_LOCALHOST: "true",
   CHAT_ENABLED: "true",
   TELEGRAM_BOT_TOKEN: "test-bot-token",
@@ -278,6 +279,58 @@ try {
     await settle();
     assert.equal(telegramCalls.filter((c) => c.method === "sendMessage").length - before, 5);
     nextReply = { reply: "ok", needs_human: false, missing_topic: "" };
+  });
+
+  await test("every message is archived and readable with the admin password", async () => {
+    const id = "archive0000000000000001";
+    nextReply = { reply: "STD 黄金每手 20 美元。", needs_human: false, missing_topic: "" };
+    await ask("黄金返多少？", { conversation: id, page: "/tmgm-fan-yong.html" });
+    await settle();
+    const admin = { Authorization: "Bearer test-admin-pass" };
+    assert.equal((await fetch(`${WORKER}/api/chat/conversations`)).status, 401);
+    assert.equal((await fetch(`${WORKER}/api/chat/conversations`, { headers: { Authorization: "Bearer wrong" } })).status, 401);
+    const list = await (await fetch(`${WORKER}/api/chat/conversations`, { headers: admin })).json();
+    const row = list.conversations.find((c) => c.id === id);
+    assert.ok(row, "conversation listed");
+    assert.equal(row.first, "黄金返多少？");
+    assert.equal(row.count, 2);
+    const log = await (await fetch(`${WORKER}/api/chat/conversations/${id}`, { headers: admin })).json();
+    assert.deepEqual(log.messages.map((m) => m.role), ["visitor", "bot"]);
+    assert.equal(log.messages[1].text, "STD 黄金每手 20 美元。");
+    assert.deepEqual(log.pages, ["/tmgm-fan-yong.html"]);
+    const exported = await fetch(`${WORKER}/api/chat/export`, { headers: admin });
+    assert.match(exported.headers.get("Content-Disposition") || "", /attachment/);
+    assert.ok((await exported.json()).conversations.some((c) => c.id === id));
+  });
+
+  await test("talk-to-a-person notifies the owner with the transcript; a left contact is archived and sent", async () => {
+    const id = "archive0000000000000002";
+    nextReply = { reply: "可以。", needs_human: false, missing_topic: "" };
+    await ask("老账户能转吗", { conversation: id });
+    await settle();
+    const handoff = (body) => fetch(`${WORKER}/api/chat/handoff`, {
+      method: "POST", headers: { "Content-Type": "application/json", Origin: ORIGIN, "CF-Connecting-IP": `10.0.1.${++visitor}` }, body: JSON.stringify(body)
+    });
+    assert.equal((await handoff({ conversation: id, lang: "zh-CN", page: "/" })).status, 200);
+    await settle();
+    assert.match(lastSent().body.text, /asked for a person/);
+    assert.match(lastSent().body.text, /老账户能转吗/);
+    assert.equal((await handoff({ conversation: id, lang: "zh-CN", page: "/", contact: "tg @someone" })).status, 200);
+    await settle();
+    assert.match(lastSent().body.text, /tg @someone/);
+    const log = await (await fetch(`${WORKER}/api/chat/conversations/${id}`, { headers: { Authorization: "Bearer test-admin-pass" } })).json();
+    assert.equal(log.contact, "tg @someone");
+    assert.equal(log.human, true);
+    assert.equal((await fetch(`${WORKER}/api/chat/handoff`, { method: "POST", headers: { "Content-Type": "application/json", Origin: "https://evil.example" }, body: "{}" })).status, 403);
+  });
+
+  await test("admin page is served without data and not indexed", async () => {
+    const res = await fetch(`${WORKER}/api/chat/admin`);
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get("X-Robots-Tag") || "", /noindex/);
+    const html = await res.text();
+    assert.match(html, /聊天记录/);
+    assert.doesNotMatch(html, /archive0000/);
   });
 
   await test("per-visitor rate limit kicks in", async () => {
