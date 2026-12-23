@@ -1,5 +1,5 @@
 // End-to-end test of the Worker in the real Workers runtime (wrangler dev), with local stand-ins
-// for the Claude API, Telegram and the site, so it needs no keys and costs nothing.
+// for the OpenAI API, Telegram and the site, so it needs no keys and costs nothing.
 //
 //   npm test        (from chat-worker/; run `node scripts/build-chat-knowledge.mjs` at the repo root first)
 
@@ -36,26 +36,23 @@ const mock = createServer(async (req, res) => {
     res.end(JSON.stringify({ ok: true, result: call.result }));
     return;
   }
-  if (req.method === "POST" && req.url.startsWith("/v1/messages")) {
+  if (req.method === "POST" && req.url.startsWith("/v1/chat/completions")) {
     const chunks = [];
     for await (const chunk of req) chunks.push(chunk);
     requests.push({ headers: req.headers, body: JSON.parse(Buffer.concat(chunks).toString("utf8")) });
     if (upstreamStatus !== 200) {
       res.writeHead(upstreamStatus, { "Content-Type": "application/json" });
-      res.end(JSON.stringify({ type: "error", error: { type: "api_error", message: "mock failure" } }));
+      res.end(JSON.stringify({ error: { type: "server_error", message: "mock failure" } }));
       return;
     }
     res.writeHead(200, { "Content-Type": "application/json" });
     res.end(
       JSON.stringify({
-        id: "msg_test",
-        type: "message",
-        role: "assistant",
-        model: "claude-haiku-4-5",
-        content: [{ type: "text", text: JSON.stringify(nextReply) }],
-        stop_reason: "end_turn",
-        stop_sequence: null,
-        usage: { input_tokens: 12, output_tokens: 34, cache_creation_input_tokens: 0, cache_read_input_tokens: 0 }
+        id: "chatcmpl_test",
+        object: "chat.completion",
+        model: "gpt-5-mini",
+        choices: [{ index: 0, message: { role: "assistant", content: JSON.stringify(nextReply), refusal: null }, finish_reason: "stop" }],
+        usage: { prompt_tokens: 12, completion_tokens: 34, total_tokens: 46 }
       })
     );
     return;
@@ -66,8 +63,9 @@ await new Promise((resolve) => mock.listen(MOCK_PORT, "127.0.0.1", resolve));
 
 const vars = {
   SITE_ORIGIN: `http://127.0.0.1:${MOCK_PORT}`,
-  ANTHROPIC_BASE_URL: `http://127.0.0.1:${MOCK_PORT}`,
-  ANTHROPIC_API_KEY: "test-key-not-real",
+  OPENAI_BASE_URL: `http://127.0.0.1:${MOCK_PORT}`,
+  OPENAI_API_KEY: "test-key-not-real",
+  OPENAI_MODEL: "gpt-5-mini",
   GAPS_TOKEN: "test-gaps-token",
   ALLOW_LOCALHOST: "true",
   CHAT_ENABLED: "true",
@@ -131,23 +129,24 @@ async function test(name, fn) {
 try {
   await waitForWorker();
 
-  await test("answers and sends a cached, structured Haiku request", async () => {
+  await test("answers and sends a cacheable, structured OpenAI request", async () => {
     const res = await ask("TMGM 黄金返佣多少？", { lang: "zh-CN", page: "/tmgm-fan-yong.html" });
     assert.equal(res.status, 200);
     assert.deepEqual(await res.json(), { reply: nextReply.reply, needs_human: false });
     const sent = requests.at(-1).body;
-    assert.equal(sent.model, "claude-haiku-4-5");
-    assert.deepEqual(sent.system[0].cache_control, { type: "ephemeral" });
+    assert.equal(sent.model, "gpt-5-mini");
+    assert.equal(sent.messages[0].role, "system");
     const file = await readFile(new URL("../../assets/chat-knowledge.json", import.meta.url), "utf8");
-    assert.ok(sent.system[0].text.endsWith(JSON.stringify(JSON.parse(file))), "knowledge in the prompt must equal the file exactly");
-    assert.equal(sent.system[1].text, "Page language: zh-CN. Page: /tmgm-fan-yong.html");
-    assert.equal(sent.output_config.format.type, "json_schema");
-    assert.equal(requests.at(-1).headers["x-api-key"], "test-key-not-real");
+    assert.ok(sent.messages[0].content.endsWith(JSON.stringify(JSON.parse(file))), "knowledge in the prompt must equal the file exactly");
+    assert.equal(sent.messages[1].content, "Page language: zh-CN. Page: /tmgm-fan-yong.html");
+    assert.equal(sent.response_format.type, "json_schema");
+    assert.equal(sent.response_format.json_schema.strict, true);
+    assert.equal(requests.at(-1).headers.authorization, "Bearer test-key-not-real");
   });
 
   await test("system prompt is byte-identical across requests (cacheable)", async () => {
     await ask("第二个问题");
-    const [a, b] = [requests.at(-2).body.system[0].text, requests.at(-1).body.system[0].text];
+    const [a, b] = [requests.at(-2).body.messages[0].content, requests.at(-1).body.messages[0].content];
     if (a !== b) {
       await writeFile(new URL("../.wrangler/prompt-a.txt", import.meta.url), a);
       await writeFile(new URL("../.wrangler/prompt-b.txt", import.meta.url), b);
@@ -161,7 +160,7 @@ try {
     history.push({ role: "user", content: "extra" });
     const res = await post({ messages: history, lang: "en", page: "/en.html" });
     assert.equal(res.status, 200);
-    const sent = requests.at(-1).body.messages;
+    const sent = requests.at(-1).body.messages.filter((m) => m.role !== "system");
     assert.equal(sent[0].role, "user");
     assert.equal(sent.at(-1).role, "user");
     assert.ok(sent.length <= 12);

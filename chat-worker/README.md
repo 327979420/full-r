@@ -1,11 +1,11 @@
 # Support assistant (Cloudflare Worker)
 
 An AI chat widget for max-rebate.com. Visitors ask about TMGM rebates, account types and how to apply, and
-Claude Haiku 4.5 answers using only what the site says. Anything it can't answer, or anything that needs a person,
+An OpenAI model (OPENAI_MODEL in wrangler.toml, default gpt-5-mini) answers using only what the site says, and declines questions unrelated to Max Rebate. Anything it can't answer, or anything that needs a person,
 gets Telegram and Discord buttons.
 
 ```
-browser ── /api/chat ──▶ this Worker ──▶ Claude API (claude-haiku-4-5)
+browser ── /api/chat ──▶ this Worker ──▶ OpenAI API (OPENAI_MODEL)
                               │
                               ├─ reads https://max-rebate.com/assets/chat-knowledge.json (cached 10 min)
                               └─ stores anonymous topics of unanswered questions in KV (90 days)
@@ -22,19 +22,19 @@ browser ── /api/chat ──▶ this Worker ──▶ Claude API (claude-haik
 
 ## One-time setup (about 10 minutes)
 
-You need a Cloudflare login for the account that holds max-rebate.com, and an Anthropic API key from
-console.anthropic.com.
+You need a Cloudflare login for the account that holds max-rebate.com, and an OpenAI API key from
+platform.openai.com (API keys; separate from a ChatGPT subscription).
 
 ```bash
 cd chat-worker
 npm install
 npx wrangler login
-npx wrangler secret put ANTHROPIC_API_KEY   # paste your Anthropic API key when asked
+npx wrangler secret put OPENAI_API_KEY      # paste your OpenAI API key when asked
 npx wrangler secret put GAPS_TOKEN          # paste any long random string; save it for step 3
 npx wrangler deploy
 ```
 
-1. **Set a spending limit.** In the Anthropic Console, under Settings → Limits, set a monthly limit (for example
+1. **Set a spending limit.** In the OpenAI platform, under Settings → Limits, set a monthly budget (for example
    $20). That limit is the hard cost ceiling. The Worker also limits each visitor to 8 messages a minute.
 2. **Preview.** Open https://max-rebate.com/?chat=on and ask a few questions in different languages. The widget is
    still hidden from everyone else.
@@ -64,20 +64,15 @@ visitor triggers at most 5 alerts per conversation.
 ## Cost
 
 - **Cloudflare Workers and KV:** the free plan covers this traffic.
-- **Claude Haiku 4.5:** $1 per million input tokens and $5 per million output tokens. Cache reads cost 10% of the
-  input price and cache writes 125%.
-  - Each request sends about 10k tokens of knowledge.
-  - The first message of a conversation costs about 1.5¢ (cache write).
-  - Follow-ups within 5 minutes cost about 0.3¢ (cache read).
-  - A typical 3-message chat comes to about 2¢, so 300 chats a month is about $6.
-- **Checking actual spend:** run `npx wrangler tail` (or open Workers → Logs in the dashboard). Each chat logs its
-  token `usage` and the cache hit, never the message text.
+- **OpenAI model:** each request sends about 10k tokens of knowledge. OpenAI caches that repeated prefix
+  automatically, so follow-up messages cost less. Prices are per model at platform.openai.com/pricing; the monthly
+  budget set in step 1 is the hard ceiling.
 
 ## Develop and test
 
 ```bash
 (cd .. && node scripts/build-chat-knowledge.mjs)   # refresh the knowledge file from the pages
-npm test                                           # runs the Worker locally against a stand-in Claude API (no key, no cost)
+npm test                                           # runs the Worker locally against a stand-in OpenAI API (no key, no cost)
 ```
 
 To change the assistant's behaviour, edit `RULES` in `src/index.js`. To change what it knows, edit the site pages.

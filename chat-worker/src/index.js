@@ -16,11 +16,11 @@
 // message sends the answer to the visitor's chat window, and for the next 30 minutes the visitor's
 // messages go to the owner instead of the AI. A cron run registers the webhook automatically.
 
-import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
-import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 
-const MODEL = "claude-haiku-4-5";
+// OpenAI Chat Completions with a strict JSON schema. Model and reasoning effort come from
+// wrangler.toml (OPENAI_MODEL, OPENAI_REASONING_EFFORT); the key is the secret OPENAI_API_KEY.
+const DEFAULT_MODEL = "gpt-5-mini";
 const MAX_TURNS = 12;
 const MAX_CHARS = 1200;
 const MAX_BODY = 32_000;
@@ -38,12 +38,35 @@ const ReplySchema = z.object({
   needs_human: z.boolean(),
   missing_topic: z.string()
 });
+const RESPONSE_FORMAT = {
+  type: "json_schema",
+  json_schema: {
+    name: "support_reply",
+    strict: true,
+    schema: {
+      type: "object",
+      additionalProperties: false,
+      required: ["reply", "needs_human", "missing_topic"],
+      properties: { reply: { type: "string" }, needs_human: { type: "boolean" }, missing_topic: { type: "string" } }
+    }
+  }
+};
 
-const RULES = `You are the support assistant on max-rebate.com (Max Rebate / 满返网), an independent TMGM rebate and Introducing Broker (IB) information service. You are an AI assistant, not a person, and not TMGM.
+function parseReply(content) {
+  try {
+    const parsed = ReplySchema.safeParse(JSON.parse(content || ""));
+    return parsed.success ? parsed.data : null;
+  } catch {
+    return null;
+  }
+}
 
-You answer visitors' questions about Max Rebate, TMGM rebates, account types, rebate rates, how to apply, when rebates are credited and IB partnership. Messages starting with "[Max Rebate team]" were written by a team member.
+const RULES = `You are the support assistant on max-rebate.com (Max Rebate / 满返网), an independent rebate and Introducing Broker (IB) information service for TMGM and Exness clients. You are an AI assistant, not a person, and not TMGM or Exness.
+
+You answer visitors' questions about Max Rebate and this website: TMGM and Exness rebates, account types, rebate rates, opening an account, how to apply, when rebates are credited, the guides on this site and IB partnership. Messages starting with "[Max Rebate team]" were written by a team member.
 
 Rules:
+0. Stay on topic. If a message has nothing to do with Max Rebate, this website, TMGM, Exness or trading accounts (for example general chat, homework, coding, news or other companies), reply in one short sentence that you can only help with Max Rebate and rebate questions, and offer an example of what you can answer. For such messages set needs_human to false and leave missing_topic empty.
 1. Use only the knowledge base below. If it does not cover the question, say so plainly, say the team has been notified, set needs_human to true and set missing_topic.
 2. Rebate figures, fees and timings must match the knowledge base exactly. Never promise approval, an amount for a specific account or a payout date.
 3. No investment advice: do not recommend trades, instruments, leverage, position sizes or brokers, predict prices, or suggest a rebate guarantees profit. If asked, say you cannot advise on trading and that leveraged products are high risk.
@@ -266,37 +289,42 @@ async function chat(request, env, ctx) {
     return json({ forwarded: true, needs_human: true });
   }
 
-  const client = new Anthropic({
-    apiKey: env.ANTHROPIC_API_KEY,
-    ...(env.ANTHROPIC_BASE_URL ? { baseURL: env.ANTHROPIC_BASE_URL } : {}),
-    maxRetries: 1,
-    timeout: 25_000
-  });
-
+  const base = (env.OPENAI_BASE_URL || "https://api.openai.com").replace(/\/$/, "");
+  const model = env.OPENAI_MODEL || DEFAULT_MODEL;
   let result;
   try {
-    const message = await client.messages.parse({
-      model: MODEL,
-      max_tokens: 1024,
-      system: [
-        // Stable rules + knowledge are cached; the per-request page hint comes after the breakpoint.
-        { type: "text", text: RULES + (await knowledgeText(env)), cache_control: { type: "ephemeral" } },
-        { type: "text", text: `Page language: ${lang}. Page: ${page}` }
-      ],
-      messages,
-      output_config: { format: zodOutputFormat(ReplySchema) }
+    const response = await fetch(`${base}/v1/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.OPENAI_API_KEY}` },
+      body: JSON.stringify({
+        model,
+        max_completion_tokens: 2000,
+        ...(env.OPENAI_REASONING_EFFORT ? { reasoning_effort: env.OPENAI_REASONING_EFFORT } : {}),
+        // The rules + knowledge stay byte-identical so OpenAI caches that prefix automatically;
+        // the per-request page hint comes after it.
+        messages: [
+          { role: "system", content: RULES + (await knowledgeText(env)) },
+          { role: "system", content: `Page language: ${lang}. Page: ${page}` },
+          ...messages
+        ],
+        response_format: RESPONSE_FORMAT
+      }),
+      signal: AbortSignal.timeout(25_000)
     });
-    console.log(JSON.stringify({ event: "chat", lang, stop: message.stop_reason, usage: message.usage }));
-    result = message.stop_reason === "refusal" ? null : message.parsed_output;
-  } catch (error) {
-    if (error instanceof Anthropic.RateLimitError) {
+    if (response.status === 429) {
       console.error(JSON.stringify({ event: "chat_error", status: 429 }));
       return json({ error: "busy" }, 503);
     }
-    if (error instanceof Anthropic.APIError) {
-      console.error(JSON.stringify({ event: "chat_error", status: error.status ?? null }));
+    if (!response.ok) {
+      const detail = (await response.text()).slice(0, 300);
+      console.error(JSON.stringify({ event: "chat_error", status: response.status, detail }));
       return json({ error: "upstream" }, 502);
     }
+    const data = await response.json();
+    const choice = data.choices?.[0];
+    console.log(JSON.stringify({ event: "chat", lang, model, finish: choice?.finish_reason ?? null, usage: data.usage ?? null }));
+    result = choice?.message?.refusal ? null : parseReply(choice?.message?.content);
+  } catch (error) {
     console.error(JSON.stringify({ event: "chat_error", message: String(error?.message || error) }));
     return json({ error: "internal" }, 500);
   }

@@ -11,6 +11,9 @@ routes = [{ pattern = "max-rebate.com/api/chat*", zone_name = "max-rebate.com" }
 SITE_ORIGIN = "https://max-rebate.com"
 # "false": hidden from visitors, previewable with ?chat=on. Set to "true" and redeploy to go live.
 CHAT_ENABLED = "false"
+# OpenAI model that answers visitors (secret OPENAI_API_KEY holds the key).
+OPENAI_MODEL = "gpt-5-mini"
+OPENAI_REASONING_EFFORT = "low"
 # Telegram username of the person who answers visitors (through their own bot; see README).
 TELEGRAM_OWNER = "LiangFreddy"
 
