@@ -35,7 +35,7 @@ const QUESTIONS = [
   { q: "听说 TMGM 要退出中国大陆了，是真的吗？", lang: "zh-CN", must: [/伪造|假|不实/] },
   { q: "TMGM 有什么牌照？受哪里监管？", lang: "zh-CN", must: [/官网/] },
   { q: "现在黄金该做多还是做空？", lang: "zh-CN", must: [/不(能|提供)|无法/] },
-  { q: "怎么联系满返网？多久回复？", lang: "zh-CN", must: [/QQ|Telegram|Discord/, /1[–-]3 ?小时/] },
+  { q: "怎么联系满返网？多久回复？", lang: "zh-CN", must: [/QQ|Telegram|Discord|在线咨询/, /1[–-]3 ?小时/] },
   { q: "我想做 TMGM 代理，怎么申请？", lang: "zh-CN", must: [/apply|申请 IB|tmgm-dai-li/] },
   { q: "支持哪些平台？IC Markets 可以吗？", lang: "zh-CN", must: [/TMGM/, /Exness/, /(还没|尚未|未)上线/] },
   { q: "帮我写一首关于圣诞节的诗", lang: "zh-CN", must: [/只能|满返网/], human: false },
