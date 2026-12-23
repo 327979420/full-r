@@ -76,3 +76,16 @@ npm test                                           # runs the Worker locally aga
 ```
 
 To change the assistant's behaviour, edit `RULES` in `src/index.js`. To change what it knows, edit the site pages.
+
+## Chat records (archive)
+
+Every conversation (visitor messages, automatic replies, team replies, "talk to a person" and any
+contact a visitor leaves) is saved in the `CHAT_GAPS` KV namespace under `log:<conversation>` for
+12 months. Read them at **https://max-rebate.com/api/chat/admin** (list, search, filters, JSON/CSV export).
+
+The page asks for the admin password. Set it once from `chat-worker/` (type it at the prompt; it is
+never stored in the repo):
+
+    npx wrangler secret put CHAT_ADMIN_PASSWORD
+
+API (Bearer password): `GET /api/chat/conversations`, `GET /api/chat/conversations/<id>`, `GET /api/chat/export`.
