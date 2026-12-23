@@ -1,0 +1,19 @@
+{
+  "note": "Owner-confirmed facts for the site chat. They come first in assets/chat-knowledge.json and win over page text if the two ever differ. Edit here, then run node scripts/build-chat-knowledge.mjs.",
+  "facts": [
+    "外汇满返网（Max Rebate，max-rebate.com）是独立的外汇和黄金交易返佣、IB 合作信息服务，不是 TMGM 或 Exness 的官网、员工或客服，不经手客户资金。",
+    "目前可以拿返佣的平台：TMGM 和 Exness。EC Markets、IC Markets 还没上线。",
+    "「100% 返佣」指满返网收到的合资格代理佣金全部返给客户，不抽成；不等于退还点差、手续费等全部交易成本。返佣不加点差，不改变账户的交易条件。",
+    "TMGM 新开户：点满返网的开户按钮（链接已带上，不用填邀请码），注册后第一次在 https://max-rebate.com/apply.html 提交注册邮箱，一般当天开通。之后每天自动结算，不用再申请。",
+    "TMGM 返佣到账：按已平仓订单、按平仓日计算，当天平仓的返佣下一个工作日打进该 MT4/MT5 交易账户；周五平仓的下周一到。返佣在交易账户里，走 TMGM 正常出金流程，TMGM 最低出金 100 美元。",
+    "TMGM 每标准手返佣（美元）：STD 黄金 20、外汇 10；PM 黄金 15、外汇 4；DC 黄金 10、外汇 7；PRO 黄金 10、外汇 2；RAW07 黄金 2、外汇 2，RAW07 另收每手手续费。其他品种见 https://max-rebate.com/tmgm-fan-yong.html。",
+    "TMGM 已有账户：注册 3 天内、没用别人的链接或邀请码，直接提交注册邮箱即可；超过 3 天，填申请表（「3 天内注册」选「否」）或私信满返网，由满返网说明怎么处理。已归别的代理的账户不一定能改，满返网不能绕过平台规则。不要用虚假资料或别人的身份重新开户。",
+    "Exness：用满返网开户链接或邀请码 j86d2caquu 开户。标准账户返点差的 20%，Pro 账户返 14%，Exness 系统每天自动发到 Exness 账户，不用填表申请。Zero、Raw 账户按每手固定金额，具体金额要联系满返网确认。",
+    "Exness 已有账户：联系 Exness 客服把合作伙伴换成 j86d2caquu，换成功后新开一个交易账户，新账户上的交易才算返佣；旧交易账户可以继续用，但更换前和旧账户上的交易不补返佣。",
+    "IB / 代理合作：适合交易团队、社群和有客户渠道的人，在 https://max-rebate.com/apply.html 选「申请 IB 合作」，或看 https://max-rebate.com/tmgm-dai-li.html。",
+    "联系满返网：网站右下角在线咨询；QQ 群 1092056275；Telegram 群；Discord（服务器名 Itchy Fingers Trading）。北京时间白天在线，一般 1–3 小时内回复。群里的消息大家都看得到，注册邮箱请私信管理员发，不要发在公开群里。",
+    "满返网从不索取交易密码、验证码、银行卡资料或证件照片；申请只需要平台注册邮箱。",
+    "TMGM 集团 2026 年 12 月 18 日发布严正声明：网传的「TMGM 退出中国大陆市场公告」是伪造的。识别方法和怎么做见 https://max-rebate.com/tmgm-wei-zao-gong-gao.html。",
+    "满返网不介绍各平台的牌照或监管细节，这类问题请看平台官网；也不提供交易建议、不推荐品种或仓位，杠杆产品风险高。"
+  ]
+}

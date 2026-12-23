@@ -23,7 +23,7 @@
       human: '需要人工协助？可以通过以下渠道联系满返网：',
       error: '助手暂时无法回复，请通过 Telegram 或 Discord 联系满返网。',
       limited: '发送太频繁，请一分钟后再试。',
-      note: 'AI 回答仅供参考，不构成投资建议；请勿发送密码、验证码或证件。对话由 AI 服务处理；需要人工的对话会转给满返网的人工客服，无法回答的问题会以匿名主题记录，用于完善网站。',
+      note: 'AI 自动回答，不构成投资建议；请勿发送密码、验证码或证件。对话由 AI 服务处理；需要人工的对话会转给满返网的人工客服，无法回答的问题会以匿名主题记录，用于完善网站。',
       suggestions: ['TMGM 黄金返佣多少？', '返佣多久到账？', '已有 TMGM 账户能申请吗？']
     },
     'zh-TW': {
@@ -35,7 +35,7 @@
       human: '需要真人協助？可以透過以下渠道聯絡滿返網：',
       error: '助手暫時無法回覆，請透過 Telegram 或 Discord 聯絡滿返網。',
       limited: '發送太頻繁，請一分鐘後再試。',
-      note: 'AI 回答僅供參考，不構成投資建議；請勿發送密碼、驗證碼或證件。對話由 AI 服務處理；需要真人的對話會轉給滿返網的真人客服，無法回答的問題會以匿名主題記錄，用於完善網站。',
+      note: 'AI 自動回答，不構成投資建議；請勿發送密碼、驗證碼或證件。對話由 AI 服務處理；需要真人的對話會轉給滿返網的真人客服，無法回答的問題會以匿名主題記錄，用於完善網站。',
       suggestions: ['TMGM 黃金返佣多少？', '返佣多久到帳？', '已有 TMGM 帳戶能申請嗎？']
     },
     en: {
@@ -47,7 +47,7 @@
       human: 'Need a person? Contact us directly:',
       error: "The assistant can't reply right now. Please contact us on Telegram or Discord.",
       limited: 'Too many messages. Please try again in a minute.',
-      note: "AI answers are for information only, not investment advice. Never send passwords, codes or ID documents. Chats are processed by an AI service; chats that need a person go to our team, and questions it can't answer are logged as anonymous topics to improve the site.",
+      note: "Answers are written by AI and are not investment advice. Never send passwords, codes or ID documents. Chats are processed by an AI service; chats that need a person go to our team, and questions it can't answer are logged as anonymous topics to improve the site.",
       suggestions: ['How much is the TMGM gold rebate?', 'When is the rebate credited?', 'Can an existing TMGM account apply?']
     },
     ms: {
@@ -58,7 +58,7 @@
       human: 'Perlukan bantuan manusia? Hubungi kami terus:',
       error: 'Pembantu tidak dapat membalas sekarang. Sila hubungi kami melalui Telegram atau Discord.',
       limited: 'Terlalu banyak mesej. Sila cuba lagi dalam seminit.',
-      note: 'Jawapan AI untuk maklumat sahaja, bukan nasihat pelaburan. Jangan hantar kata laluan, kod atau dokumen pengenalan. Perbualan diproses oleh perkhidmatan AI; perbualan yang memerlukan manusia dihantar kepada pasukan kami, dan soalan yang tidak dapat dijawab direkod sebagai topik tanpa nama untuk menambah baik laman ini.',
+      note: 'Jawapan ditulis oleh AI dan bukan nasihat pelaburan. Jangan hantar kata laluan, kod atau dokumen pengenalan. Perbualan diproses oleh perkhidmatan AI; perbualan yang memerlukan manusia dihantar kepada pasukan kami, dan soalan yang tidak dapat dijawab direkod sebagai topik tanpa nama untuk menambah baik laman ini.',
       suggestions: ['Berapakah rebat emas TMGM?', 'Bilakah rebat dikreditkan?', 'Bolehkah akaun TMGM sedia ada memohon?']
     },
     th: {
@@ -69,7 +69,7 @@
       human: 'ต้องการคุยกับเจ้าหน้าที่? ติดต่อเราได้โดยตรง:',
       error: 'ผู้ช่วยยังตอบไม่ได้ในขณะนี้ โปรดติดต่อเราทาง Telegram หรือ Discord',
       limited: 'ส่งข้อความถี่เกินไป โปรดลองใหม่ในอีกหนึ่งนาที',
-      note: 'คำตอบจาก AI ใช้เพื่อเป็นข้อมูลเท่านั้น ไม่ใช่คำแนะนำการลงทุน ห้ามส่งรหัสผ่าน รหัสยืนยัน หรือเอกสารยืนยันตัวตน แชตจะถูกประมวลผลโดยบริการ AI แชตที่ต้องใช้เจ้าหน้าที่จะส่งต่อให้ทีมของเรา และคำถามที่ตอบไม่ได้จะถูกบันทึกเป็นหัวข้อแบบไม่ระบุตัวตนเพื่อปรับปรุงเว็บไซต์',
+      note: 'คำตอบเขียนโดย AI ไม่ใช่คำแนะนำการลงทุน ห้ามส่งรหัสผ่าน รหัสยืนยัน หรือเอกสารยืนยันตัวตน แชตจะถูกประมวลผลโดยบริการ AI แชตที่ต้องใช้เจ้าหน้าที่จะส่งต่อให้ทีมของเรา และคำถามที่ตอบไม่ได้จะถูกบันทึกเป็นหัวข้อแบบไม่ระบุตัวตนเพื่อปรับปรุงเว็บไซต์',
       suggestions: ['รีเบตทองคำ TMGM เท่าไร?', 'รีเบตเข้าบัญชีเมื่อไร?', 'บัญชี TMGM เดิมสมัครได้ไหม?']
     }
   };

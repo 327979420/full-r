@@ -1,7 +1,7 @@
 # Support assistant (Cloudflare Worker)
 
 An AI chat widget for max-rebate.com. Visitors ask about TMGM rebates, account types and how to apply, and
-An OpenAI model (OPENAI_MODEL in wrangler.toml, default gpt-5-mini) answers using only what the site says, and declines questions unrelated to Max Rebate. Anything it can't answer, or anything that needs a person,
+An OpenAI model (OPENAI_MODEL in wrangler.toml, default gpt-6.1-terra) answers using only what the site says, and declines questions unrelated to Max Rebate. Anything it can't answer, or anything that needs a person,
 gets Telegram and Discord buttons.
 
 ```

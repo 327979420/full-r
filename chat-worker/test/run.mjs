@@ -50,7 +50,7 @@ const mock = createServer(async (req, res) => {
       JSON.stringify({
         id: "chatcmpl_test",
         object: "chat.completion",
-        model: "gpt-5-mini",
+        model: "gpt-6.1-terra",
         choices: [{ index: 0, message: { role: "assistant", content: JSON.stringify(nextReply), refusal: null }, finish_reason: "stop" }],
         usage: { prompt_tokens: 12, completion_tokens: 34, total_tokens: 46 }
       })
@@ -65,7 +65,7 @@ const vars = {
   SITE_ORIGIN: `http://127.0.0.1:${MOCK_PORT}`,
   OPENAI_BASE_URL: `http://127.0.0.1:${MOCK_PORT}`,
   OPENAI_API_KEY: "test-key-not-real",
-  OPENAI_MODEL: "gpt-5-mini",
+  OPENAI_MODEL: "gpt-6.1-terra",
   GAPS_TOKEN: "test-gaps-token",
   ALLOW_LOCALHOST: "true",
   CHAT_ENABLED: "true",
@@ -134,7 +134,7 @@ try {
     assert.equal(res.status, 200);
     assert.deepEqual(await res.json(), { reply: nextReply.reply, needs_human: false });
     const sent = requests.at(-1).body;
-    assert.equal(sent.model, "gpt-5-mini");
+    assert.equal(sent.model, "gpt-6.1-terra");
     assert.equal(sent.messages[0].role, "system");
     const file = await readFile(new URL("../../assets/chat-knowledge.json", import.meta.url), "utf8");
     assert.ok(sent.messages[0].content.endsWith(JSON.stringify(JSON.parse(file))), "knowledge in the prompt must equal the file exactly");
