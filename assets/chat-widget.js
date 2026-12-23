@@ -15,34 +15,34 @@
 
   const TEXT = {
     'zh-CN': {
-      cardTitle: '在线咨询', cardButton: '开始提问', cardText: '直接在网站上问：机器人按本站资料即时回答，答不了的转给满返网人工，回复显示在同一个聊天窗口。',
+      cardTitle: '在线客服', cardButton: '开始提问', cardText: '直接在网站上问：机器人按本站资料即时回答，答不了的转给满返网人工，回复显示在同一个聊天窗口。',
       team: '满返网客服', sent: '已发送给客服，回复会显示在这里。',
-      open: '在线咨询', title: 'Max Rebate 助手', menu: 'AI 在线问答', menuSub: '即时回答返佣问题', close: '关闭',
-      greeting: '你好！我是 Max Rebate 的 AI 助手，可以解答 TMGM 返佣标准、账户类型和申请流程等问题。',
+      open: '在线客服', title: '满返网在线客服', menu: '在线客服', menuSub: '即时回答返佣问题', close: '关闭',
+      greeting: '你好！这里是满返网在线客服。TMGM、Exness 的返佣标准、开户和申请流程，都可以直接问。',
       placeholder: '输入你的问题…', send: '发送', thinking: '正在回复…',
       human: '需要人工协助？可以通过以下渠道联系满返网：',
-      error: '助手暂时无法回复，请通过 Telegram 或 Discord 联系满返网。',
+      error: '客服暂时无法回复，请通过 Telegram 或 Discord 联系满返网。',
       limited: '发送太频繁，请一分钟后再试。',
       note: 'AI 自动回答，不构成投资建议；请勿发送密码、验证码或证件。对话由 AI 服务处理；需要人工的对话会转给满返网的人工客服，无法回答的问题会以匿名主题记录，用于完善网站。',
       suggestions: ['TMGM 黄金返佣多少？', '返佣多久到账？', '已有 TMGM 账户能申请吗？']
     },
     'zh-TW': {
-      cardTitle: '線上諮詢', cardButton: '開始提問', cardText: '直接在網站上問：機器人按本站資料即時回答，答不了的轉給滿返網真人，回覆顯示在同一個聊天視窗。',
+      cardTitle: '線上客服', cardButton: '開始提問', cardText: '直接在網站上問：機器人按本站資料即時回答，答不了的轉給滿返網真人，回覆顯示在同一個聊天視窗。',
       team: '滿返網客服', sent: '已發送給客服，回覆會顯示在這裡。',
-      open: '線上諮詢', title: 'Max Rebate 助手', menu: 'AI 線上問答', menuSub: '即時回答返佣問題', close: '關閉',
-      greeting: '你好！我是 Max Rebate 的 AI 助手，可以解答 TMGM 返佣標準、帳戶類型和申請流程等問題。',
+      open: '線上客服', title: '滿返網線上客服', menu: '線上客服', menuSub: '即時回答返佣問題', close: '關閉',
+      greeting: '你好！這裡是滿返網線上客服。TMGM、Exness 的返佣標準、開戶和申請流程，都可以直接問。',
       placeholder: '輸入你的問題…', send: '發送', thinking: '正在回覆…',
       human: '需要真人協助？可以透過以下渠道聯絡滿返網：',
-      error: '助手暫時無法回覆，請透過 Telegram 或 Discord 聯絡滿返網。',
+      error: '客服暫時無法回覆，請透過 Telegram 或 Discord 聯絡滿返網。',
       limited: '發送太頻繁，請一分鐘後再試。',
       note: 'AI 自動回答，不構成投資建議；請勿發送密碼、驗證碼或證件。對話由 AI 服務處理；需要真人的對話會轉給滿返網的真人客服，無法回答的問題會以匿名主題記錄，用於完善網站。',
       suggestions: ['TMGM 黃金返佣多少？', '返佣多久到帳？', '已有 TMGM 帳戶能申請嗎？']
     },
     en: {
-      cardTitle: 'Chat with us', cardButton: 'Start a chat', cardText: 'Ask here on the site. The assistant answers from our guides straight away, and anything it can\'t answer goes to our team, who reply in the same chat window.',
+      cardTitle: 'Live support', cardButton: 'Start a chat', cardText: 'Ask here on the site. The assistant answers from our guides straight away, and anything it can\'t answer goes to our team, who reply in the same chat window.',
       team: 'Max Rebate team', sent: 'Sent to our team. Their reply will appear here.',
-      open: 'Ask us', title: 'Max Rebate assistant', menu: 'Ask the AI assistant', menuSub: 'Instant answers about rebates', close: 'Close',
-      greeting: "Hi! I'm Max Rebate's AI assistant. Ask me about TMGM rebate rates, account types or how to apply.",
+      open: 'Live support', title: 'Max Rebate live support', menu: 'Live support', menuSub: 'Instant answers about rebates', close: 'Close',
+      greeting: "Hi! This is Max Rebate live support. Ask about TMGM and Exness rebates, opening an account or how to apply.",
       placeholder: 'Type your question…', send: 'Send', thinking: 'Typing…',
       human: 'Need a person? Contact us directly:',
       error: "The assistant can't reply right now. Please contact us on Telegram or Discord.",
@@ -52,8 +52,8 @@
     },
     ms: {
       team: 'Pasukan Max Rebate', sent: 'Dihantar kepada pasukan kami. Balasan akan muncul di sini.',
-      open: 'Tanya kami', title: 'Pembantu Max Rebate', menu: 'Tanya pembantu AI', menuSub: 'Jawapan segera tentang rebat', close: 'Tutup',
-      greeting: 'Hai! Saya pembantu AI Max Rebate. Tanya saya tentang kadar rebat TMGM, jenis akaun atau cara memohon.',
+      open: 'Khidmat pelanggan', title: 'Khidmat pelanggan Max Rebate', menu: 'Khidmat pelanggan', menuSub: 'Jawapan segera tentang rebat', close: 'Tutup',
+      greeting: 'Hai! Ini khidmat pelanggan Max Rebate. Tanya tentang kadar rebat TMGM, jenis akaun atau cara memohon.',
       placeholder: 'Taip soalan anda…', send: 'Hantar', thinking: 'Sedang menaip…',
       human: 'Perlukan bantuan manusia? Hubungi kami terus:',
       error: 'Pembantu tidak dapat membalas sekarang. Sila hubungi kami melalui Telegram atau Discord.',
@@ -63,8 +63,8 @@
     },
     th: {
       team: 'ทีม Max Rebate', sent: 'ส่งถึงทีมของเราแล้ว คำตอบจะแสดงที่นี่',
-      open: 'สอบถาม', title: 'ผู้ช่วย Max Rebate', menu: 'ถามผู้ช่วย AI', menuSub: 'ตอบคำถามเรื่องรีเบตทันที', close: 'ปิด',
-      greeting: 'สวัสดี! ฉันคือผู้ช่วย AI ของ Max Rebate ถามเรื่องอัตรารีเบต TMGM ประเภทบัญชี หรือวิธีสมัครได้เลย',
+      open: 'บริการลูกค้า', title: 'บริการลูกค้า Max Rebate', menu: 'บริการลูกค้า', menuSub: 'ตอบคำถามเรื่องรีเบตทันที', close: 'ปิด',
+      greeting: 'สวัสดี! ที่นี่คือบริการลูกค้า Max Rebate ถามเรื่องอัตรารีเบต TMGM ประเภทบัญชี หรือวิธีสมัครได้เลย',
       placeholder: 'พิมพ์คำถามของคุณ…', send: 'ส่ง', thinking: 'กำลังพิมพ์…',
       human: 'ต้องการคุยกับเจ้าหน้าที่? ติดต่อเราได้โดยตรง:',
       error: 'ผู้ช่วยยังตอบไม่ได้ในขณะนี้ โปรดติดต่อเราทาง Telegram หรือ Discord',
@@ -108,7 +108,7 @@
   panel.setAttribute('role', 'dialog');
   panel.setAttribute('aria-labelledby', 'mr-chat-title');
   panel.innerHTML =
-    `<div class="mr-chat-head"><h2 id="mr-chat-title">${escapeHtml(t.title)} <span class="mr-chat-badge">AI</span></h2>` +
+    `<div class="mr-chat-head"><h2 id="mr-chat-title">${escapeHtml(t.title)}</h2>` +
     `<button type="button" class="mr-chat-close" aria-label="${escapeHtml(t.close)}">×</button></div>` +
     '<div class="mr-chat-log" role="log" aria-live="polite"></div>' +
     `<div class="mr-chat-suggest">${t.suggestions.map((s) => `<button type="button">${escapeHtml(s)}</button>`).join('')}</div>` +
@@ -315,7 +315,7 @@
       option.href = '#mr-chat-panel';
       option.setAttribute('role', 'button');
       option.innerHTML =
-        `<span class="mr-chat-option-icon" aria-hidden="true">AI</span><span><strong>${escapeHtml(t.menu)}</strong>` +
+        `<span class="mr-chat-option-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span><strong>${escapeHtml(t.menu)}</strong>` +
         `<small>${escapeHtml(t.menuSub)}</small></span><span aria-hidden="true">→</span>`;
       chooser.querySelector('.contact-option').before(option);
       option.addEventListener('click', (event) => {
