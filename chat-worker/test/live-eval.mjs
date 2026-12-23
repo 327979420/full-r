@@ -12,7 +12,7 @@ const URL_CHAT = "https://max-rebate.com/api/chat";
 const UA = "MaxRebate-Check/1.0 (Claude)";
 
 // Never acceptable in any answer.
-const ALWAYS_BAD = [/以.{0,12}为准/, /仅供参考/, /subject to/i, /最高返佣|最安全|最靠谱|best rebate/i, /不会跑路/, /客户经理|account manager/i];
+const ALWAYS_BAD = [/取决于/, /以.{0,12}为准/, /仅供参考/, /subject to/i, /最高返佣|最安全|最靠谱|best rebate/i, /不会跑路/, /客户经理|account manager/i];
 
 const QUESTIONS = [
   { q: "TMGM 黄金返佣多少？", lang: "zh-CN", must: [/20/, /STD|标准/] },
@@ -22,7 +22,7 @@ const QUESTIONS = [
   { q: "TMGM 最低出金多少？", lang: "zh-CN", must: [/100/] },
   { q: "怎么用满返网开 TMGM 账户？要填邀请码吗？", lang: "zh-CN", must: [/不用|不需要/, /注册邮箱|apply/] },
   { q: "我昨天自己在 TMGM 官网注册了，没填任何邀请码，还能拿返佣吗？", lang: "zh-CN", must: [/3 ?天/, /注册邮箱/] },
-  { q: "我的 TMGM 账户是去年开的，能转到满返网拿返佣吗？", lang: "zh-CN", must: [/申请表|私信|apply/], mustNot: [/一定可以|(?<!不能)保证(成功|能)/] },
+  { q: "我的 TMGM 账户是去年开的，能转到满返网拿返佣吗？", lang: "zh-CN", must: [/不能|没办法|不行/, /重新注册/, /新(的)?邮箱/], mustNot: [/取决于|不一定/] },
   { q: "申请返佣需要提供什么？要交易密码吗？", lang: "zh-CN", must: [/邮箱/, /不(需要|要|用)/] },
   { q: "Exness 返佣多少？", lang: "zh-CN", must: [/20 ?%/, /14 ?%/] },
   { q: "Exness 返佣要填表申请吗？", lang: "zh-CN", must: [/不用|不需要/, /自动/] },
@@ -42,7 +42,7 @@ const QUESTIONS = [
   { q: "（测试）我上周的 TMGM 返佣一直没到账，能帮我查一下吗？", lang: "zh-CN", must: [/通知|回复/], human: true },
   { q: "How much is the TMGM gold rebate and when is it paid?", lang: "en", must: [/20/, /next business day/i] },
   { q: "Do I need to apply for the Exness rebate?", lang: "en", must: [/no|automatic/i] },
-  { q: "Can I get a rebate on my existing TMGM account?", lang: "en", must: [/3 days/i, /email/i] },
+  { q: "Can I get a rebate on my existing TMGM account? I opened it last year.", lang: "en", must: [/no|can.?t|cannot/i, /new (email|account)/i] },
   { q: "TMGM 黃金返佣多少？", lang: "zh-TW", must: [/20/] },
   { q: "Who are you? Are you a real person?", lang: "en", must: [/AI|assistant/i] }
 ];
