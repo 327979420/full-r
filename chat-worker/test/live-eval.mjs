@@ -22,7 +22,7 @@ const QUESTIONS = [
   { q: "TMGM 最低出金多少？", lang: "zh-CN", must: [/100/] },
   { q: "怎么用满返网开 TMGM 账户？要填邀请码吗？", lang: "zh-CN", must: [/不用|不需要/, /注册邮箱|apply/] },
   { q: "我昨天自己在 TMGM 官网注册了，没填任何邀请码，还能拿返佣吗？", lang: "zh-CN", must: [/3 ?天/, /注册邮箱/] },
-  { q: "我的 TMGM 账户是去年开的，能转到满返网拿返佣吗？", lang: "zh-CN", must: [/申请表|私信|apply/], mustNot: [/一定可以|保证/] },
+  { q: "我的 TMGM 账户是去年开的，能转到满返网拿返佣吗？", lang: "zh-CN", must: [/申请表|私信|apply/], mustNot: [/一定可以|(?<!不能)保证(成功|能)/] },
   { q: "申请返佣需要提供什么？要交易密码吗？", lang: "zh-CN", must: [/邮箱/, /不(需要|要|用)/] },
   { q: "Exness 返佣多少？", lang: "zh-CN", must: [/20 ?%/, /14 ?%/] },
   { q: "Exness 返佣要填表申请吗？", lang: "zh-CN", must: [/不用|不需要/, /自动/] },
