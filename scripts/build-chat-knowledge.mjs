@@ -93,8 +93,12 @@ for (const file of (await readdir(".")).filter((name) => name.endsWith(".html") 
   pages.push(page(file, await readFile(file, "utf8")));
 }
 
+// Owner-confirmed facts (data/chat-core-facts.json) come first and win over page text.
+const coreFacts = JSON.parse(await readFile("data/chat-core-facts.json", "utf8")).facts;
+
 const knowledge = {
   site: SITE,
+  coreFacts,
   homepage: {
     url: `${SITE}/`,
     languages: { "zh-CN": `${SITE}/`, "zh-TW": `${SITE}/zh-hant.html`, en: `${SITE}/en.html`, ms: `${SITE}/ms.html`, th: `${SITE}/th.html` },

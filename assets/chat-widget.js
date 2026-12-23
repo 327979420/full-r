@@ -15,6 +15,7 @@
 
   const TEXT = {
     'zh-CN': {
+      cardTitle: '在线咨询', cardButton: '开始提问', cardText: '直接在网站上问：机器人按本站资料即时回答，答不了的转给满返网人工，回复显示在同一个聊天窗口。',
       team: '满返网客服', sent: '已发送给客服，回复会显示在这里。',
       open: '在线咨询', title: 'Max Rebate 助手', menu: 'AI 在线问答', menuSub: '即时回答返佣问题', close: '关闭',
       greeting: '你好！我是 Max Rebate 的 AI 助手，可以解答 TMGM 返佣标准、账户类型和申请流程等问题。',
@@ -22,10 +23,11 @@
       human: '需要人工协助？可以通过以下渠道联系满返网：',
       error: '助手暂时无法回复，请通过 Telegram 或 Discord 联系满返网。',
       limited: '发送太频繁，请一分钟后再试。',
-      note: 'AI 回答仅供参考，不构成投资建议；请勿发送密码、验证码或证件。对话由 AI 服务处理；需要人工的对话会转给满返网的人工客服，无法回答的问题会以匿名主题记录，用于完善网站。',
+      note: 'AI 自动回答，不构成投资建议；请勿发送密码、验证码或证件。对话由 AI 服务处理；需要人工的对话会转给满返网的人工客服，无法回答的问题会以匿名主题记录，用于完善网站。',
       suggestions: ['TMGM 黄金返佣多少？', '返佣多久到账？', '已有 TMGM 账户能申请吗？']
     },
     'zh-TW': {
+      cardTitle: '線上諮詢', cardButton: '開始提問', cardText: '直接在網站上問：機器人按本站資料即時回答，答不了的轉給滿返網真人，回覆顯示在同一個聊天視窗。',
       team: '滿返網客服', sent: '已發送給客服，回覆會顯示在這裡。',
       open: '線上諮詢', title: 'Max Rebate 助手', menu: 'AI 線上問答', menuSub: '即時回答返佣問題', close: '關閉',
       greeting: '你好！我是 Max Rebate 的 AI 助手，可以解答 TMGM 返佣標準、帳戶類型和申請流程等問題。',
@@ -33,10 +35,11 @@
       human: '需要真人協助？可以透過以下渠道聯絡滿返網：',
       error: '助手暫時無法回覆，請透過 Telegram 或 Discord 聯絡滿返網。',
       limited: '發送太頻繁，請一分鐘後再試。',
-      note: 'AI 回答僅供參考，不構成投資建議；請勿發送密碼、驗證碼或證件。對話由 AI 服務處理；需要真人的對話會轉給滿返網的真人客服，無法回答的問題會以匿名主題記錄，用於完善網站。',
+      note: 'AI 自動回答，不構成投資建議；請勿發送密碼、驗證碼或證件。對話由 AI 服務處理；需要真人的對話會轉給滿返網的真人客服，無法回答的問題會以匿名主題記錄，用於完善網站。',
       suggestions: ['TMGM 黃金返佣多少？', '返佣多久到帳？', '已有 TMGM 帳戶能申請嗎？']
     },
     en: {
+      cardTitle: 'Chat with us', cardButton: 'Start a chat', cardText: 'Ask here on the site. The assistant answers from our guides straight away, and anything it can\'t answer goes to our team, who reply in the same chat window.',
       team: 'Max Rebate team', sent: 'Sent to our team. Their reply will appear here.',
       open: 'Ask us', title: 'Max Rebate assistant', menu: 'Ask the AI assistant', menuSub: 'Instant answers about rebates', close: 'Close',
       greeting: "Hi! I'm Max Rebate's AI assistant. Ask me about TMGM rebate rates, account types or how to apply.",
@@ -44,7 +47,7 @@
       human: 'Need a person? Contact us directly:',
       error: "The assistant can't reply right now. Please contact us on Telegram or Discord.",
       limited: 'Too many messages. Please try again in a minute.',
-      note: "AI answers are for information only, not investment advice. Never send passwords, codes or ID documents. Chats are processed by an AI service; chats that need a person go to our team, and questions it can't answer are logged as anonymous topics to improve the site.",
+      note: "Answers are written by AI and are not investment advice. Never send passwords, codes or ID documents. Chats are processed by an AI service; chats that need a person go to our team, and questions it can't answer are logged as anonymous topics to improve the site.",
       suggestions: ['How much is the TMGM gold rebate?', 'When is the rebate credited?', 'Can an existing TMGM account apply?']
     },
     ms: {
@@ -55,7 +58,7 @@
       human: 'Perlukan bantuan manusia? Hubungi kami terus:',
       error: 'Pembantu tidak dapat membalas sekarang. Sila hubungi kami melalui Telegram atau Discord.',
       limited: 'Terlalu banyak mesej. Sila cuba lagi dalam seminit.',
-      note: 'Jawapan AI untuk maklumat sahaja, bukan nasihat pelaburan. Jangan hantar kata laluan, kod atau dokumen pengenalan. Perbualan diproses oleh perkhidmatan AI; perbualan yang memerlukan manusia dihantar kepada pasukan kami, dan soalan yang tidak dapat dijawab direkod sebagai topik tanpa nama untuk menambah baik laman ini.',
+      note: 'Jawapan ditulis oleh AI dan bukan nasihat pelaburan. Jangan hantar kata laluan, kod atau dokumen pengenalan. Perbualan diproses oleh perkhidmatan AI; perbualan yang memerlukan manusia dihantar kepada pasukan kami, dan soalan yang tidak dapat dijawab direkod sebagai topik tanpa nama untuk menambah baik laman ini.',
       suggestions: ['Berapakah rebat emas TMGM?', 'Bilakah rebat dikreditkan?', 'Bolehkah akaun TMGM sedia ada memohon?']
     },
     th: {
@@ -66,7 +69,7 @@
       human: 'ต้องการคุยกับเจ้าหน้าที่? ติดต่อเราได้โดยตรง:',
       error: 'ผู้ช่วยยังตอบไม่ได้ในขณะนี้ โปรดติดต่อเราทาง Telegram หรือ Discord',
       limited: 'ส่งข้อความถี่เกินไป โปรดลองใหม่ในอีกหนึ่งนาที',
-      note: 'คำตอบจาก AI ใช้เพื่อเป็นข้อมูลเท่านั้น ไม่ใช่คำแนะนำการลงทุน ห้ามส่งรหัสผ่าน รหัสยืนยัน หรือเอกสารยืนยันตัวตน แชตจะถูกประมวลผลโดยบริการ AI แชตที่ต้องใช้เจ้าหน้าที่จะส่งต่อให้ทีมของเรา และคำถามที่ตอบไม่ได้จะถูกบันทึกเป็นหัวข้อแบบไม่ระบุตัวตนเพื่อปรับปรุงเว็บไซต์',
+      note: 'คำตอบเขียนโดย AI ไม่ใช่คำแนะนำการลงทุน ห้ามส่งรหัสผ่าน รหัสยืนยัน หรือเอกสารยืนยันตัวตน แชตจะถูกประมวลผลโดยบริการ AI แชตที่ต้องใช้เจ้าหน้าที่จะส่งต่อให้ทีมของเรา และคำถามที่ตอบไม่ได้จะถูกบันทึกเป็นหัวข้อแบบไม่ระบุตัวตนเพื่อปรับปรุงเว็บไซต์',
       suggestions: ['รีเบตทองคำ TMGM เท่าไร?', 'รีเบตเข้าบัญชีเมื่อไร?', 'บัญชี TMGM เดิมสมัครได้ไหม?']
     }
   };
@@ -271,8 +274,31 @@
     if (event.key === 'Escape') closePanel();
   });
 
+  // Buttons marked data-open-chat (and the mobile bar's contact link) open the chat instead of the
+  // contact page. Without the chat they stay ordinary links to contact.html.
+  function bindOpeners() {
+    document.querySelectorAll('.mobilebar a[data-mr-label="contact"]').forEach((link) => link.setAttribute('data-open-chat', ''));
+    document.addEventListener('click', (event) => {
+      const opener = event.target.closest('[data-open-chat]');
+      if (!opener || opener.closest('.mr-chat-panel')) return;
+      event.preventDefault();
+      if (window.posthog && typeof window.posthog.capture === 'function') window.posthog.capture('chat_opened', { from: location.pathname });
+      openPanel(opener);
+    });
+    const page = document.body.dataset.page === 'contact' && document.getElementById('page-content');
+    if (page && !document.getElementById('mr-chat-card')) {
+      const card = document.createElement('section');
+      card.id = 'mr-chat-card';
+      card.className = 'mr-chat-card';
+      card.innerHTML = `<h2>${escapeHtml(t.cardTitle || t.menu)}</h2><p>${escapeHtml(t.cardText || t.menuSub)}</p>` +
+        `<button type="button" data-open-chat>${escapeHtml(t.cardButton || t.open)}</button>`;
+      page.before(card);
+    }
+  }
+
   function mount() {
     document.body.append(panel);
+    bindOpeners();
     if (poll.until > Date.now()) pollTimer = setTimeout(checkInbox, 1000);
     // Checks pause while the tab is hidden; look again as soon as the visitor comes back.
     document.addEventListener('visibilitychange', () => {

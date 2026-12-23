@@ -1,0 +1,20 @@
+{
+  "note": "Owner-confirmed facts for the site chat. They come first in assets/chat-knowledge.json and win over page text if the two ever differ. Edit here, then run node scripts/build-chat-knowledge.mjs.",
+  "facts": [
+    "外汇满返网（Max Rebate，max-rebate.com）是独立的外汇和黄金交易返佣、IB 合作信息服务，不是 TMGM 或 Exness 的官网、员工或客服，不经手客户资金。",
+    "目前可以拿返佣的平台：TMGM 和 Exness。EC Markets、IC Markets 还没上线。",
+    "「100% 返佣」指满返网收到的合资格代理佣金全部返给客户，不抽成；不等于退还点差、手续费等全部交易成本。返佣不加点差，不改变账户的交易条件。",
+    "TMGM 新开户：点满返网的开户按钮（链接已带上，不用填邀请码），注册后第一次在 https://max-rebate.com/apply.html 提交注册邮箱，一般当天开通。之后每天自动结算，不用再申请。",
+    "TMGM 返佣到账：按已平仓订单、按平仓日计算，当天平仓的返佣下一个工作日打进该 MT4/MT5 交易账户；周五平仓的下周一到。返佣在交易账户里，走 TMGM 正常出金流程，TMGM 最低出金 100 美元。",
+    "TMGM 每标准手返佣（美元）：STD 黄金 20、外汇 10；PM 黄金 15、外汇 4；DC 黄金 10、外汇 7；PRO 黄金 10、外汇 2；RAW07 黄金 2、外汇 2，RAW07 另收每手手续费。其他品种见 https://max-rebate.com/tmgm-fan-yong.html。",
+    "返佣没到账，先查 3 件事：1）返佣开通了吗：TMGM 第一次要提交注册邮箱；Exness 要用满返网链接或邀请码 j86d2caquu 注册，或已把合作伙伴换成 j86d2caquu。2）订单平仓了吗：按平仓日算，下一个工作日到，周五平仓的下周一到。3）平台偶尔会延迟发放，再等一个工作日。还没到：在满返网注册或合作的账户，满返网可以帮你查，在这个聊天窗口说明平台和注册邮箱，满返网人工会回复。",
+    "TMGM 已有账户：只有注册 3 天内（从完成注册算起）、没用过别人链接或邀请码的账户能申请，提交注册邮箱即可。超过 3 天的账户（比如去年开的）不能转到满返网，没有别的办法。想拿返佣就用满返网的开户按钮重新注册一个 TMGM 账户：用一个新邮箱注册，身份信息和手机号可以和旧账户相同，必须是本人真实资料；注册后 3 天内在 https://max-rebate.com/apply.html 提交这个新邮箱。旧账户可以继续用，但不会有返佣。",
+    "Exness：用满返网开户链接或邀请码 j86d2caquu 开户。标准账户（含标准美分）返点差的 20%，Pro 账户返 14%。Raw Spread 和 Zero 每手固定返（美元/手，Raw / Zero）：黄金 XAUUSD 1.12 / 0.75，白银 XAGUSD 6.93 / 4.62，欧元美元 EURUSD 0.32 / 0.21，英镑美元 GBPUSD 0.42 / 0.28，美元日元 USDJPY 0.28 / 0.18，比特币 BTCUSD 0.65 / 0.43，原油 USOIL 0.89 / 0.59，道指 US30 0.04 / 0.03。返佣由 Exness 系统每天自动发到 Exness 账户，不用填表申请。",
+    "Exness 已有账户：联系 Exness 客服把合作伙伴换成 j86d2caquu，换成功后新开一个交易账户，新账户上的交易才算返佣；旧交易账户可以继续用，但更换前和旧账户上的交易不补返佣。",
+    "IB / 代理合作：适合交易团队、社群和有客户渠道的人，在 https://max-rebate.com/apply.html 选「申请 IB 合作」，或看 https://max-rebate.com/tmgm-dai-li.html。",
+    "联系满返网：网站右下角在线咨询；QQ 群 1092056275；Telegram 群；Discord（服务器名 Itchy Fingers Trading）。北京时间白天在线，一般 1–3 小时内回复。群里的消息大家都看得到，注册邮箱请私信管理员发，不要发在公开群里。",
+    "满返网从不索取交易密码、验证码、银行卡资料或证件照片；申请只需要平台注册邮箱。",
+    "TMGM 集团 2026 年 12 月 18 日发布严正声明：网传的「TMGM 退出中国大陆市场公告」是伪造的。识别方法和怎么做见 https://max-rebate.com/tmgm-wei-zao-gong-gao.html。",
+    "满返网不介绍各平台的牌照或监管细节，这类问题请看平台官网；也不提供交易建议、不推荐品种或仓位，杠杆产品风险高。"
+  ]
+}

@@ -1,5 +1,22 @@
 {
  "site": "https://max-rebate.com",
+ "coreFacts": [
+  "外汇满返网（Max Rebate，max-rebate.com）是独立的外汇和黄金交易返佣、IB 合作信息服务，不是 TMGM 或 Exness 的官网、员工或客服，不经手客户资金。",
+  "目前可以拿返佣的平台：TMGM 和 Exness。EC Markets、IC Markets 还没上线。",
+  "「100% 返佣」指满返网收到的合资格代理佣金全部返给客户，不抽成；不等于退还点差、手续费等全部交易成本。返佣不加点差，不改变账户的交易条件。",
+  "TMGM 新开户：点满返网的开户按钮（链接已带上，不用填邀请码），注册后第一次在 https://max-rebate.com/apply.html 提交注册邮箱，一般当天开通。之后每天自动结算，不用再申请。",
+  "TMGM 返佣到账：按已平仓订单、按平仓日计算，当天平仓的返佣下一个工作日打进该 MT4/MT5 交易账户；周五平仓的下周一到。返佣在交易账户里，走 TMGM 正常出金流程，TMGM 最低出金 100 美元。",
+  "TMGM 每标准手返佣（美元）：STD 黄金 20、外汇 10；PM 黄金 15、外汇 4；DC 黄金 10、外汇 7；PRO 黄金 10、外汇 2；RAW07 黄金 2、外汇 2，RAW07 另收每手手续费。其他品种见 https://max-rebate.com/tmgm-fan-yong.html。",
+  "返佣没到账，先查 3 件事：1）返佣开通了吗：TMGM 第一次要提交注册邮箱；Exness 要用满返网链接或邀请码 j86d2caquu 注册，或已把合作伙伴换成 j86d2caquu。2）订单平仓了吗：按平仓日算，下一个工作日到，周五平仓的下周一到。3）平台偶尔会延迟发放，再等一个工作日。还没到：在满返网注册或合作的账户，满返网可以帮你查，在这个聊天窗口说明平台和注册邮箱，满返网人工会回复。",
+  "TMGM 已有账户：只有注册 3 天内（从完成注册算起）、没用过别人链接或邀请码的账户能申请，提交注册邮箱即可。超过 3 天的账户（比如去年开的）不能转到满返网，没有别的办法。想拿返佣就用满返网的开户按钮重新注册一个 TMGM 账户：用一个新邮箱注册，身份信息和手机号可以和旧账户相同，必须是本人真实资料；注册后 3 天内在 https://max-rebate.com/apply.html 提交这个新邮箱。旧账户可以继续用，但不会有返佣。",
+  "Exness：用满返网开户链接或邀请码 j86d2caquu 开户。标准账户（含标准美分）返点差的 20%，Pro 账户返 14%。Raw Spread 和 Zero 每手固定返（美元/手，Raw / Zero）：黄金 XAUUSD 1.12 / 0.75，白银 XAGUSD 6.93 / 4.62，欧元美元 EURUSD 0.32 / 0.21，英镑美元 GBPUSD 0.42 / 0.28，美元日元 USDJPY 0.28 / 0.18，比特币 BTCUSD 0.65 / 0.43，原油 USOIL 0.89 / 0.59，道指 US30 0.04 / 0.03。返佣由 Exness 系统每天自动发到 Exness 账户，不用填表申请。",
+  "Exness 已有账户：联系 Exness 客服把合作伙伴换成 j86d2caquu，换成功后新开一个交易账户，新账户上的交易才算返佣；旧交易账户可以继续用，但更换前和旧账户上的交易不补返佣。",
+  "IB / 代理合作：适合交易团队、社群和有客户渠道的人，在 https://max-rebate.com/apply.html 选「申请 IB 合作」，或看 https://max-rebate.com/tmgm-dai-li.html。",
+  "联系满返网：网站右下角在线咨询；QQ 群 1092056275；Telegram 群；Discord（服务器名 Itchy Fingers Trading）。北京时间白天在线，一般 1–3 小时内回复。群里的消息大家都看得到，注册邮箱请私信管理员发，不要发在公开群里。",
+  "满返网从不索取交易密码、验证码、银行卡资料或证件照片；申请只需要平台注册邮箱。",
+  "TMGM 集团 2026 年 12 月 18 日发布严正声明：网传的「TMGM 退出中国大陆市场公告」是伪造的。识别方法和怎么做见 https://max-rebate.com/tmgm-wei-zao-gong-gao.html。",
+  "满返网不介绍各平台的牌照或监管细节，这类问题请看平台官网；也不提供交易建议、不推荐品种或仓位，杠杆产品风险高。"
+ ],
  "homepage": {
   "url": "https://max-rebate.com/",
   "languages": {
@@ -73,7 +90,7 @@
     },
     {
      "q": "I already have an account. Can I still get rebates?",
-     "a": "TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner."
+     "a": "TMGM: registered within 3 days, submit your registered email. Older accounts cannot be moved; register again through the Max Rebate button with a new email (your ID and phone number can stay the same). Exness: ask Exness support to change your partner."
     },
     {
      "q": "When is the rebate credited?",
@@ -103,7 +120,7 @@
     },
     {
      "q": "已有账户还能拿返佣吗？",
-     "a": "TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。"
+     "a": "TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天的不能转，用满返网按钮、换一个新邮箱重新注册，身份信息和手机号可以相同。Exness：联系 Exness 客服更换合作伙伴。"
     },
     {
      "q": "返佣什么时候到账？",
@@ -137,7 +154,7 @@
    "lang": "zh-CN",
    "title": "提交返佣申请｜外汇满返网 Max Rebate",
    "description": "提交满返网 TMGM 返佣或 Introducing Broker 申请。",
-   "text": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天也可以提交，请选「否」。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
+   "text": "不想填表，或有问题想先问？直接联系满返网，一般 1–3 小时内回复： QQ Telegram Discord 选择申请类型 申请返佣 100% 返还合资格返佣 申请 IB 合作 团队、社群与客户渠道合作 平台 TMGM EC Markets — Coming soon IC Markets — Coming soon Exness — 用链接开户即可，不用填表 平台注册邮箱 填写注册 TMGM 时使用的邮箱，核查结果会发送到此邮箱。 账户是否在 3 天内注册？ 请选择 是 否 从完成平台注册的那一刻起算。超过 3 天的 TMGM 账户不能转，用满返网按钮、换一个新邮箱重新注册。 是否能通过该注册邮箱接收通知？ 请选择 是 否 若选「否」，提交后请通过 QQ、Telegram 或 Discord 联系满返网，并提供申请编号。 不要提交交易密码、验证码、银行卡资料或证件图片。 同意满返网使用以上资料处理本次申请并联系申请人。 提交申请 联系满返网 提交后会生成申请编号，请保留编号用于后续查询。"
   },
   {
    "url": "https://max-rebate.com/contact.html",
@@ -176,11 +193,11 @@
    "lang": "zh-CN",
    "title": "Exness 返佣：代理佣金 100% 自返，标准账户返点差 20%｜外汇满返网",
    "description": "Exness 返佣 2026：用满返网链接或邀请码 j86d2caquu 开户，代理佣金 100% 返给客户，标准账户返点差的 20%、Pro 账户 14%，由 Exness 返佣系统自动打入账户，不用另外申请。",
-   "answer": "用满返网链接或邀请码 j86d2caquu 开的 Exness 账户，代理佣金 100% 返给客户，由 Exness 返佣系统每天自动发放。 Exness 账户 返给你 标准账户 点差的 20% Pro 点差的 14% Zero、Raw 每手固定金额，联系确认",
+   "answer": "用满返网链接或邀请码 j86d2caquu 开的 Exness 账户，代理佣金 100% 返给客户，由 Exness 返佣系统每天自动发放。 Exness 账户 返给你 标准账户 点差的 20% Pro 点差的 14% Raw Spread 每手固定：黄金每手 1.12 美元、欧元美元 0.32 美元 Zero 每手固定：黄金每手 0.75 美元、欧元美元 0.21 美元",
    "faq": [
     {
      "q": "Exness 返佣多少？",
-     "a": "标准账户返点差的 20%，Pro 账户返 14%，是满返网当前代理级别下的全部佣金，满返网不留分成。Zero 和 Raw 账户按每手固定金额，联系满返网确认。"
+     "a": "标准账户返点差的 20%，Pro 账户返 14%，是满返网当前代理级别下的全部佣金，满返网不留分成。Raw 账户每手固定返，黄金每手 1.12 美元、欧元美元 0.32 美元；Zero 黄金每手 0.75 美元、欧元美元 0.21 美元。"
     },
     {
      "q": "Exness 返佣要申请吗？打到哪里？",
@@ -338,7 +355,7 @@
    "lang": "en",
    "title": "Exness Rebate: 20% of the Spread Back, Paid Daily | Max Rebate",
    "description": "Open Exness with partner code j86d2caquu and Max Rebate passes 100% of the partner commission back: 20% of the spread on Standard accounts, 14% on Pro, paid to your Exness account every day. How to claim, existing accounts and an example.",
-   "answer": "Exness Standard accounts get 20% of the spread back and Pro accounts 14%, paid automatically every day to your Exness account. Register with partner code j86d2caquu; the button below adds it for you. Raw Spread and Zero: a fixed amount per lot; ask us for the current figure. Max Rebate keeps nothing: 100% of the partner commission goes back to you. Open Exness with the Max Rebate link ↗",
+   "answer": "Exness Standard accounts get 20% of the spread back and Pro accounts 14%, paid automatically every day to your Exness account. Register with partner code j86d2caquu; the button below adds it for you. Raw Spread and Zero: a fixed amount per lot. Gold: USD 1.12 (Raw), USD 0.75 (Zero); EURUSD: USD 0.32 (Raw), USD 0.21 (Zero). Max Rebate keeps nothing: 100% of the partner commission goes back to you. Open Exness with the Max Rebate link ↗",
    "faq": [
     {
      "q": "Is the Exness rebate automatic?",
@@ -379,7 +396,7 @@
     },
     {
      "q": "标准美分账户能拿返佣吗？",
-     "a": "联系满返网确认。标准账户返点差的 20%，Pro 返 14%。"
+     "a": "能，按标准账户算，返点差的 20%。Pro 返 14%。"
     },
     {
      "q": "账户杠杆最高多少？",
@@ -392,7 +409,7 @@
    "lang": "zh-CN",
    "title": "外汇返佣平台：TMGM、Exness 返佣对比与开户｜外汇满返网",
    "description": "满返网支持的外汇返佣平台：TMGM 黄金每手返 20 美元，Exness 标准账户返点差的 20%。代理佣金全部返给客户，一页看清返佣方式、到账时间和开户入口。",
-   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，下一个工作日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，下一个工作日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的，提交申请后按账户情况处理 找 Exness 客服换合作伙伴，再新开交易账户 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
+   "text": "TMGM 已上线 $20 / 手 黄金 · STD 账户 返佣方式 每标准手固定美元 到账 每天结算，下一个工作日打入交易账户 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 查看 TMGM 返佣 开户 ↗ Exness 已上线 20% 点差 标准账户 · Pro 14% 返佣方式 点差的百分比 到账 Exness 返佣系统每天自动发放 怎么拿 用链接或邀请码 j86d2caquu 开户 查看 Exness 返佣 开户 ↗ 返佣方式对比 项目 TMGM Exness 返佣方式 每标准手固定美元 点差的百分比 到账 每天结算，下一个工作日打入交易账户 Exness 返佣系统每天自动发放 怎么拿 新开户，或官网注册 3 天内提交注册邮箱 用链接或邀请码 j86d2caquu 开户 已有账户 注册超过 3 天的不能转，用新邮箱重新注册（身份信息和手机号可以相同） 找 Exness 客服换合作伙伴，再新开交易账户 没找到你的平台？ 满返网正在接入更多平台。想问某个平台能不能返佣，或者平台方想合作，都可以联系满返网。 联系满返网 平台合作"
   },
   {
    "url": "https://max-rebate.com/forex-spread-widening-en.html",
@@ -1009,7 +1026,7 @@
    "lang": "zh-CN",
    "title": "TMGM 开户链接｜开户注册与返佣绑定教程｜外汇满返网",
    "description": "通过 TMGM 开户链接完成注册、身份认证和交易账户开通，并了解返佣绑定、新老账户区别及开户安全注意事项。独立客户服务网站，非 TMGM 官网。",
-   "answer": "用满返网的按钮开户，返佣自动绑定，不用填邀请码。 已在 TMGM 官网自己注册、没用别人的链接或邀请码：注册 3 天内提交注册邮箱即可。 超过 3 天： 填申请表 ，或在 QQ 、 Telegram 私信。",
+   "answer": "用满返网的按钮开户，返佣自动绑定，不用填邀请码。 已在 TMGM 官网自己注册、没用别人的链接或邀请码：注册 3 天内提交注册邮箱即可。 超过 3 天：不能转过来。用上面的按钮、换一个新邮箱重新注册，身份信息和手机号可以和旧账户相同。",
    "faq": [
     {
      "q": "注册时要填邀请码吗？",
@@ -1017,7 +1034,7 @@
     },
     {
      "q": "已经自己在 TMGM 官网注册了，还能拿返佣吗？",
-     "a": "注册 3 天内、没用别人的链接或邀请码，提交注册邮箱即可，一般当天开通。超过 3 天，填申请表或私信联系满返网。"
+     "a": "注册 3 天内、没用别人的链接或邀请码，提交注册邮箱即可，一般当天开通。超过 3 天的不能转过来，用满返网按钮、换一个新邮箱重新注册，身份信息和手机号可以相同。"
     },
     {
      "q": "点按钮后网址变了，正常吗？",
@@ -1052,17 +1069,25 @@
   {
    "url": "https://max-rebate.com/tmgm-lao-zhanghu-fan-yong.html",
    "lang": "zh-CN",
-   "title": "已有 TMGM 账户怎么申请返佣？老账户资格查询指南｜外汇满返网",
-   "description": "已有 TMGM 账户还能申请返佣吗？了解老账户代理归属查询、转组限制、所需信息、安全注意事项及无法调整时的处理方式。",
-   "answer": "注册 3 天内：直接 提交注册邮箱 。 超过 3 天： 填申请表 （「3 天内注册」选「否」），或在 QQ 、 Telegram 私信，满返网会说明怎么处理。 已经归别的代理的账户，不一定能改。",
+   "title": "已有 TMGM 账户能拿返佣吗？3 天内可申请，超过 3 天用新邮箱重新注册｜外汇满返网",
+   "description": "已有 TMGM 账户：注册 3 天内、没用过别人链接的，提交注册邮箱即可；超过 3 天的不能转到满返网，用满返网开户按钮、换一个新邮箱重新注册，身份信息和手机号可以和旧账户相同。",
+   "answer": "注册 3 天内、没用过别人的链接或邀请码：直接 提交注册邮箱 ，一般当天开通。 超过 3 天：不能转到满返网。用 满返网开户按钮 重新注册一个 TMGM 账户，换一个新邮箱；身份信息和手机号可以和旧账户相同。 新账户注册后 3 天内提交新邮箱。旧账户可以继续用，但没有返佣。",
    "faq": [
     {
-     "q": "可以重新开一个账户拿返佣吗？",
-     "a": "先咨询再决定：填申请表或私信满返网。开户必须用本人真实资料。"
+     "q": "老账户能转到满返网吗？",
+     "a": "不能。只有注册 3 天内、没用过别人链接或邀请码的账户能申请。超过 3 天的，用新邮箱重新注册。"
     },
     {
-     "q": "查询要多久？",
-     "a": "提交后满返网会通过邮件回复；私信一般 1–3 小时内回复。"
+     "q": "重新注册要换身份证或手机号吗？",
+     "a": "不用。身份信息和手机号可以和旧账户相同，只有邮箱要换新的。"
+    },
+    {
+     "q": "注册时用过别人的链接或邀请码呢？",
+     "a": "账户已经归对方代理，同样用新邮箱通过满返网按钮重新注册。"
+    },
+    {
+     "q": "申请要给密码吗？",
+     "a": "不用。只需要新账户的注册邮箱。"
     }
    ]
   },
@@ -1218,7 +1243,7 @@
    "url": "https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html",
    "lang": "zh-CN",
    "title": "刚注册 TMGM 怎么申请返佣？3 天内只填注册邮箱，一般当天开通｜外汇满返网",
-   "description": "刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的，填表或通过 QQ、Telegram、Discord 联系都可以。",
+   "description": "刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的不能申请，用满返网开户按钮、换一个新邮箱重新注册。",
    "answer": "条件：注册 3 天内（从完成注册算起），没用别人的链接或邀请码。 只需注册邮箱，一般当天开通，结果发到这个邮箱。 不需要交易账号、密码或证件。",
    "faq": [
     {
@@ -1238,9 +1263,9 @@
   {
    "url": "https://max-rebate.com/tutorial-existing.html",
    "lang": "zh-CN",
-   "title": "已有 TMGM 账户如何申请返佣｜老账户资格查询教程",
-   "description": "已有 TMGM 账户如何申请返佣：注册超过 3 天的，提交注册邮箱并在“3 天内注册”选“否”，或通过 QQ、Telegram、Discord 联系满返网；注册 3 天内的直接提交注册邮箱即可。",
-   "text": "1 填写注册邮箱 打开 返佣申请表 ，选择“申请返佣”，填写注册邮箱。不想填表，可以打开 联系页 ，用 QQ、Telegram 或 Discord 说明情况。 2 选择账户状态 “账户是否在 3 天内注册？”选“否”。 3 保存编号，留意邮件 提交后保存申请编号，留意注册邮箱，满返网会通过邮件联系你说明怎么处理。 4 等待资格确认 未确认前，不把预计返佣当作已开通。需要了解限制时，阅读 老账户资格说明 。 不要提供交易密码、验证码、银行卡资料或证件图片，也不要用虚假资料或他人身份开户。 相关指南 全部指南"
+   "title": "已有 TMGM 账户怎么拿返佣：3 天内提交邮箱，超过 3 天用新邮箱重新注册｜外汇满返网",
+   "description": "已有 TMGM 账户：注册 3 天内提交注册邮箱即可；超过 3 天的不能转，用满返网开户按钮、换一个新邮箱重新注册，身份信息和手机号可以和旧账户相同。",
+   "text": "1 打开开户按钮 点 满返网的 TMGM 开户按钮 ，链接已带上，不用填邀请码。 2 用新邮箱注册 用一个没在 TMGM 注册过的新邮箱注册；身份信息和手机号填本人的，可以和旧账户相同。 3 提交新邮箱 注册后 3 天内在 申请表 提交新邮箱，一般当天开通。 4 转入资金开始交易 旧账户的资金按 TMGM 正常出金取出，再入金到新账户。新账户的交易才有返佣，下一个工作日到账。 不要提供交易密码、验证码、银行卡资料或证件图片。开户必须用本人真实资料。 相关指南 全部指南"
   },
   {
    "url": "https://max-rebate.com/tutorial-ib.html",

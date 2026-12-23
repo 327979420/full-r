@@ -18,7 +18,7 @@ Source: https://max-rebate.com/#faq
 
 - **返佣会影响点差或交易条件吗？** 按满返网当前方案，不因为返佣服务额外加点差。
 - **“100% 返佣”是什么意思？** 指满返网把实际收到并可返还给客户的合资格返佣部分 100% 返还，不代表所有交易成本都能被返还。
-- **已有账户还能拿返佣吗？** TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天，能否调整归属需要按平台规则人工确认。Exness：联系 Exness 客服更换合作伙伴。
+- **已有账户还能拿返佣吗？** TMGM：官网注册 3 天内，提交注册邮箱即可；超过 3 天的不能转，用满返网按钮、换一个新邮箱重新注册，身份信息和手机号可以相同。Exness：联系 Exness 客服更换合作伙伴。
 - **返佣什么时候到账？** 返佣每天结算：当天平仓订单的返佣，下一个工作日打入对应的 MT4/MT5 交易账户。只计已平仓订单，持仓平仓后才计入。首次到账前，账户需要先开通返佣权限：注册 3 天内提交注册邮箱的，一般当天开通。
 - **网站会要求交易密码吗？** 不会。不要提交交易密码、投资者密码、验证码、银行卡密码或证件图片。
 - **返佣是不是稳赚？** 不是。返佣只能抵减部分符合条件的交易成本，不降低市场风险，也不保证盈利。
@@ -30,7 +30,7 @@ Source: https://max-rebate.com/en.html#faq
 
 - **Does the rebate change spreads or trading conditions?** Under the current Max Rebate plan, the rebate service does not add a spread markup.
 - **What does “100% rebate” mean?** Max Rebate returns 100% of the eligible client rebate portion it actually receives and can return. This does not mean that all trading costs are refunded.
-- **I already have an account. Can I still get rebates?** TMGM: if you registered within 3 days, submit your registered email; after that, any change of attribution is checked manually under the platform's rules. Exness: ask Exness support to change your partner.
+- **I already have an account. Can I still get rebates?** TMGM: registered within 3 days, submit your registered email. Older accounts cannot be moved; register again through the Max Rebate button with a new email (your ID and phone number can stay the same). Exness: ask Exness support to change your partner.
 - **When is the rebate credited?** Rebates are settled daily: the rebate on orders closed today is credited to the matching MT4/MT5 trading account the next business day. Only closed orders count; open positions count once they are closed. Before the first payment, rebate access must be switched on: if you registered within the last 3 days and submit your registered email, this usually happens the same day.
 - **Will the site ask for trading passwords?** No. Never send passwords, verification codes, card passwords or identity-document images.
 - **Does a rebate guarantee profit?** No. A rebate may reduce eligible costs but does not reduce market risk or guarantee profit.
@@ -70,7 +70,7 @@ Source: https://max-rebate.com/en.html#faq
 - [TMGM 返佣怎么算？账户类型、品种与手数计算指南](https://max-rebate.com/tmgm-fan-yong-zenme-suan.html): TMGM 返佣怎么算？从账户类型、黄金与外汇品种、有效手数和结算记录说明返佣计算方法，并提供核对返佣金额的实用步骤。
 - [TMGM 黄金返佣指南｜XAUUSD 每手返佣与成本计算](https://max-rebate.com/tmgm-huangjin-fan-yong.html): TMGM 黄金返佣怎么计算？了解 XAUUSD 标准手、账户类型、点差手续费与返佣后的净成本，适合黄金短线和高频交易者参考。
 - [外汇返佣靠谱吗？判断正规返佣平台的 7 项标准](https://max-rebate.com/waihui-fan-yong-kaopu-ma.html): 外汇返佣靠谱吗？从资金安全、开户链接、密码要求、规则透明度、到账记录和风险声明等 7 项标准判断返佣服务是否正规。
-- [已有 TMGM 账户怎么申请返佣？老账户资格查询指南](https://max-rebate.com/tmgm-lao-zhanghu-fan-yong.html): 已有 TMGM 账户还能申请返佣吗？了解老账户代理归属查询、转组限制、所需信息、安全注意事项及无法调整时的处理方式。
+- [已有 TMGM 账户能拿返佣吗？3 天内可申请，超过 3 天用新邮箱重新注册](https://max-rebate.com/tmgm-lao-zhanghu-fan-yong.html): 已有 TMGM 账户：注册 3 天内、没用过别人链接的，提交注册邮箱即可；超过 3 天的不能转到满返网，用满返网开户按钮、换一个新邮箱重新注册，身份信息和手机号可以和旧账户相同。
 - [返佣是什么？外汇返佣、IB 与每手返佣怎么算](https://max-rebate.com/rebate-ib-guide.html): 返佣是 IB 把券商按交易手数支付的佣金返还给交易者，用来降低交易成本。满返网 TMGM 标准账户外汇每手返 10 美元、黄金每手返 20 美元，每天结算、下一个工作日到账。一篇看懂 IB、返佣和满返。
 - [Trading Rebates Explained: Meaning, IB Rebates & Examples](https://max-rebate.com/rebate-ib-guide-en.html): A trading rebate is money paid back to a trader for each lot traded, funded by the commission a broker pays an IB. Meaning, IB rebates, per-lot examples and TMGM rates: USD 10 forex, USD 20 gold.
 - [黄金（XAUUSD）周三三倍隔夜利息：计息条件与库存费计算](https://max-rebate.com/huangjin-san-bei-ge-ye-li-xi.html): 黄金（XAUUSD）周三一定收三倍隔夜利息吗？解释常见 T+2 交割安排与例外，教你核对合约规格中的计价单位、每日倍率、多空费率和平台换日时间，再用假设数字估算库存费，避免把示例当成实际收费规则。
@@ -79,7 +79,7 @@ Source: https://max-rebate.com/en.html#faq
 - [外汇点差为什么突然变大？开盘换日与数据公布](https://max-rebate.com/waihui-dianchai-kuoda.html): 外汇点差是买卖价的差额，属于隐性成本。开盘、每日换日和非农、CPI 等重要数据公布前后，流动性下降，点差会明显变大，止损也更容易被触发。附五个常见原因和应对方法。
 - [外汇交易成本怎么算？一个公式算清点差、手续费、隔夜利息和返佣](https://max-rebate.com/waihui-jiaoyi-chengben.html): 净成本 = 点差 + 手续费 + 隔夜利息 + 滑点 − 返佣。附 1 手算例：点差 25 美元、返佣 10 美元，净成本 15 美元；再看 STD 和 RAW07 账户怎么比、短线和波段各该盯哪项成本。
 - [Forex Trading Costs: Spread, Commission, Swap & Rebates](https://max-rebate.com/forex-trading-costs-en.html): Calculate forex trading costs in one currency. Compare spreads, commissions, swaps, slippage and rebates, with a worked example and a checklist to avoid double counting.
-- [刚注册 TMGM 怎么申请返佣？3 天内只填注册邮箱，一般当天开通](https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html): 刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的，填表或通过 QQ、Telegram、Discord 联系都可以。
+- [刚注册 TMGM 怎么申请返佣？3 天内只填注册邮箱，一般当天开通](https://max-rebate.com/tmgm-zhu-ce-hou-fan-yong.html): 刚在 TMGM 官网或 App 注册、没有用其他代理链接？注册 3 天内只需提交注册邮箱，一般当天开通返佣权限，不用账号、密码或证件。超过 3 天的不能申请，用满返网开户按钮、换一个新邮箱重新注册。
 - [TMGM 出入金方式与到账时间：USDT、人民币与电汇](https://max-rebate.com/tmgm-chu-ru-jin.html): TMGM 怎么入金出金、多久到账？对比 USDT、极付宝、支付宝、微信和电汇的到账时间与限额，说明本金原路返回、USDT 链路和出金审核的常见卡点。
 - [Why Forex Spreads Widen: News, Rollover & Stop Losses](https://max-rebate.com/forex-spread-widening-en.html): Why forex spreads widen around news, rollover and thin markets. Check Bid/Ask, point units and stop-loss triggers before judging an unexpected fill.
 - [MT4 和 MT5 有什么区别？周期、挂单与持仓模式](https://max-rebate.com/mt4-mt5-qubie.html): MT5 提供 21 个图表周期，MT4 标准周期为 9 个；MT5 多两种止损限价挂单，并有对冲与净持仓两种账户模式。返佣按账户类型和手数算。
@@ -120,7 +120,7 @@ Source: https://max-rebate.com/en.html#faq
 
 - [TMGM 开户链接教程｜开户注册与身份认证步骤](https://max-rebate.com/tutorial-open.html): TMGM 开户链接图文教程：完成开户注册、邮箱验证、身份认证并保存交易账号，随后提交返佣申请。独立客户服务网站，非 TMGM 官网。
 - [TMGM 返佣申请教程｜满返申请步骤与资料要求](https://max-rebate.com/tutorial-rebate.html): TMGM 返佣与满返申请图文教程：填写注册邮箱、账户状态并保存申请编号，了解返佣权限确认流程。独立客户服务网站，非 TMGM 官网。
-- [已有 TMGM 账户如何申请返佣｜老账户资格查询教程](https://max-rebate.com/tutorial-existing.html): 已有 TMGM 账户如何申请返佣：注册超过 3 天的，提交注册邮箱并在“3 天内注册”选“否”，或通过 QQ、Telegram、Discord 联系满返网；注册 3 天内的直接提交注册邮箱即可。
+- [已有 TMGM 账户怎么拿返佣：3 天内提交邮箱，超过 3 天用新邮箱重新注册](https://max-rebate.com/tutorial-existing.html): 已有 TMGM 账户：注册 3 天内提交注册邮箱即可；超过 3 天的不能转，用满返网开户按钮、换一个新邮箱重新注册，身份信息和手机号可以和旧账户相同。
 - [TMGM Introducing Broker 申请教程｜IB 合作流程](https://max-rebate.com/tutorial-ib.html): 了解 TMGM Introducing Broker 申请流程、客户渠道与行业经验资料要求、审核和协议确认步骤。独立客户服务网站，非 TMGM 官网。
 
 ## 申请、联系与政策 / Apply, contact and policies

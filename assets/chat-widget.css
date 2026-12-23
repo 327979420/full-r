@@ -88,3 +88,10 @@
 @media (max-width: 600px) {
   .mr-chat-panel { right: 8px; left: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); width: auto; height: calc(100dvh - 16px - env(safe-area-inset-bottom)); }
 }
+
+/* Chat card on the contact page and chat openers inside guides. */
+.mr-chat-card { margin: 0 0 18px; padding: 24px 26px; border: 2px solid #16b8d7; border-radius: 18px; background: linear-gradient(135deg, #f2fcff, #fff); box-shadow: 0 16px 40px #061a4410; }
+.mr-chat-card h2 { margin: 0 0 6px; font-size: 22px; color: #061a44; }
+.mr-chat-card p { margin: 0 0 16px; color: #42526b; }
+.mr-chat-card button { min-height: 46px; padding: 12px 22px; border: 0; border-radius: 10px; background: #1267b5; color: #fff; font: inherit; font-weight: 900; cursor: pointer; }
+.mr-chat-card button:hover { background: #084c8b; }
