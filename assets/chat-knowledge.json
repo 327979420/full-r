@@ -727,6 +727,35 @@
    "text": "网站用途 满返网提供返佣、开户链接、账户类型、交易成本和 Introducing Broker 合作的一般信息与申请支持，不构成个人金融、投资、法律或税务建议。 信息可能更新 平台政策、点差、佣金、返佣比例、产品和审核流程可能变化，以对应平台最终规则和审核结果为准。 返佣与申请 提交申请不代表一定获批，也不保证返佣金额、到账时间、账户归属或持续资格。 第三方服务 第三方网站、应用和交易平台由其自身条款、隐私政策及运营规则管理。 用户责任 请提交真实、准确且有权提供的信息，并不要提交密码、验证码、银行卡密码或证件图片。 交易结果 返佣可能降低部分符合条件的交易成本，但不会降低市场风险，也不会保证盈利。"
   },
   {
+   "url": "https://max-rebate.com/tmgm-cashback-rewards.html",
+   "lang": "zh-CN",
+   "title": "TMGM 积分、Cashback 和返佣有什么区别？可以一起拿｜外汇满返网",
+   "description": "TMGM 积分每手 10 分只能换商品，Cashback 是入金加手数达标的限时活动，代理返佣是每手固定美元、下一个工作日到账。三样不冲突，一张表看懂怎么拿。",
+   "answer": "三样东西不冲突：代理返佣是现金，每平仓一手都有；TMGM 积分每手 10 分，换商品；Cashback 是限时活动，入金和手数达标才给。 返佣：STD 账户黄金每手 20 美元、外汇 10 美元，下一个工作日打进交易账户。 积分：所有 TMGM 账户自动参加，用返佣链接开户也有。 Cashback：每期条款不同，参加前在客户门户活动页看清楚。",
+   "faq": [
+    {
+     "q": "用满返网链接开户，还有 TMGM 积分吗？",
+     "a": "有。TMGM 官网写明账户持有人自动参加积分计划，积分按交易手数算。"
+    },
+    {
+     "q": "TMGM 积分能换现金吗？",
+     "a": "不能。官网写的是在 TMGM Rewards 商店换商品和优惠券。想要现金，靠的是返佣。"
+    },
+    {
+     "q": "持仓不到 2 分钟的单有积分吗？",
+     "a": "没有。TMGM 积分只算持仓满 2 分钟的已平仓订单。"
+    },
+    {
+     "q": "返佣和积分哪个更划算？",
+     "a": "不用二选一，两样都拿。返佣是美元，直接进交易账户；积分只能换商品。"
+    },
+    {
+     "q": "Cashback 活动和代理返佣能一起拿吗？",
+     "a": "每期条款不同。报名前看活动页的参加条件；拿不准就在本站右下角在线客服问。"
+    }
+   ]
+  },
+  {
    "url": "https://max-rebate.com/tmgm-chu-ru-jin.html",
    "lang": "zh-CN",
    "title": "TMGM 出入金方式与到账时间：USDT、人民币与电汇｜外汇满返网",
@@ -1181,6 +1210,27 @@
     {
      "q": "Will I get spam?",
      "a": "No. Your email is used only for this application."
+    }
+   ]
+  },
+  {
+   "url": "https://max-rebate.com/tmgm-rebate-comparison-en.html",
+   "lang": "en",
+   "title": "TMGM Rebate Comparison: Per-Lot Rates on 4 Sites | Max Rebate",
+   "description": "TMGM STD account rebates compared (checked 23 Dec 2026): Max Rebate USD 10 forex and USD 20 gold per lot, CashbackForex and TradingFinder USD 5 and 10, TradingBeasts 35% of commission. How each pays and existing accounts.",
+   "answer": "On a TMGM STD account (checked 23 Dec 2026), Max Rebate pays USD 10 per lot on forex and USD 20 on gold. CashbackForex and TradingFinder list USD 5 and USD 10. TradingBeasts pays 35% of commission on Classic and Edge accounts instead of a fixed amount. Compare the same account type only.",
+   "faq": [
+    {
+     "q": "Does a rebate site make my spreads wider?",
+     "a": "Max Rebate adds nothing to TMGM's spreads or commissions. CashbackForex and TradingFinder also say costs do not change."
+    },
+    {
+     "q": "I opened my TMGM account through another site. Can I switch?",
+     "a": "No. An account opened with another agent's link or code belongs to that agent. Register a new account through Max Rebate with a new email."
+    },
+    {
+     "q": "Why are the account names different?",
+     "a": "TMGM's account types vary by region: some sites list Classic and Edge, others STD, Premium, Pro and Raw. Compare like with like."
     }
    ]
   },
