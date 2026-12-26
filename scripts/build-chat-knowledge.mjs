@@ -4,9 +4,10 @@
 // ten minutes, so every content change that reaches main reaches the assistant without
 // redeploying the Worker. CI runs this script on main next to seo-sync.
 //
-// It keeps the knowledge short to keep each chat cheap: homepage rates and FAQ, plus for every
-// page its title, description, one-line answer and FAQ (or the opening text when a page has
-// neither). The output has no timestamps, so it only changes when the content does.
+// Chinese guides go in with their whole body (tables and steps included), so the assistant can give
+// the figure itself instead of pointing elsewhere. To keep each chat cheap, English versions of a
+// Chinese guide are listed by link only (the assistant translates), and single-video pages are left
+// out (they repeat the guides). The output has no timestamps, so it only changes when content does.
 //
 //   node scripts/build-chat-knowledge.mjs          -> update the file
 //   node scripts/build-chat-knowledge.mjs --check  -> exit 1 if it is out of date
@@ -20,6 +21,8 @@ const OUT = "assets/chat-knowledge.json";
 // Generated translations of index.html and pages with nothing to answer from.
 const SKIP = new Set(["index.html", "en.html", "zh-hant.html", "ms.html", "th.html", "success.html"]);
 const FALLBACK_CHARS = 900;
+const VIDEO_PAGE = /^(shipin-|video-)/;
+const LINK_SECTIONS = /<section class="card[^"]*"[^>]*>\s*<h2[^>]*>(相关页面|相关指南|参考资料)<\/h2>[\s\S]*?<\/section>/g;
 const checkOnly = process.argv.includes("--check");
 
 const decode = (s) =>
@@ -51,6 +54,15 @@ function faqOf(html) {
   }));
 }
 
+// The guide's main text with rows and list items kept apart.
+function bodyOf(html) {
+  const main = first(html, /<main[^>]*>([\s\S]*?)<\/main>/i).replace(LINK_SECTIONS, " ");
+  return text(main.replace(/<\/(td|th)>/gi, " | ").replace(/<\/(tr|li|p|h2|h3|summary)>/gi, " ¶ "))
+    .replace(/( \|)? ¶( ¶)*/g, "\n")
+    .replace(/\n\s+/g, "\n")
+    .trim();
+}
+
 function page(file, html) {
   const entry = {
     url: `${SITE}/${file}`,
@@ -58,6 +70,15 @@ function page(file, html) {
     title: text(first(html, /<title>([\s\S]*?)<\/title>/i)),
     description: decode(first(html, /<meta name="description" content="([^"]*)"/i))
   };
+  if (entry.lang === "en" && /hreflang="zh-CN" href="[^"]+\/[^"]+\.html"/.test(html)) {
+    delete entry.description;
+    return entry;
+  }
+  if (entry.lang.startsWith("zh") && /<section class="card answer"/.test(html)) {
+    delete entry.description;
+    entry.text = bodyOf(html);
+    return entry;
+  }
   const answer = first(html, /<section class="card answer"[^>]*>([\s\S]*?)<\/section>/i);
   if (answer) entry.answer = text(answer.replace(/<h2[\s\S]*?<\/h2>/i, ""));
   const faq = faqOf(html);
@@ -89,16 +110,17 @@ const homepageFacts = [
 ].map((key) => T.en[key]).filter(Boolean);
 
 const pages = [];
-for (const file of (await readdir(".")).filter((name) => name.endsWith(".html") && !name.startsWith("google") && !SKIP.has(name)).sort()) {
+for (const file of (await readdir(".")).filter((name) => name.endsWith(".html") && !name.startsWith("google") && !SKIP.has(name) && !VIDEO_PAGE.test(name)).sort()) {
   pages.push(page(file, await readFile(file, "utf8")));
 }
 
 // Owner-confirmed facts (data/chat-core-facts.json) come first and win over page text.
-const coreFacts = JSON.parse(await readFile("data/chat-core-facts.json", "utf8")).facts;
+const { facts: coreFacts, clientAnswers } = JSON.parse(await readFile("data/chat-core-facts.json", "utf8"));
 
 const knowledge = {
   site: SITE,
   coreFacts,
+  clientAnswers,
   homepage: {
     url: `${SITE}/`,
     languages: { "zh-CN": `${SITE}/`, "zh-TW": `${SITE}/zh-hant.html`, en: `${SITE}/en.html`, ms: `${SITE}/ms.html`, th: `${SITE}/th.html` },
