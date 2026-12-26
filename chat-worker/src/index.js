@@ -356,7 +356,7 @@ async function chat(request, env, ctx) {
   const model = env.OPENAI_MODEL || DEFAULT_MODEL;
   let result;
   try {
-    const ask = () => fetch(`${base}/v1/chat/completions`, {
+    const ask = async () => fetch(`${base}/v1/chat/completions`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.OPENAI_API_KEY}` },
       body: JSON.stringify({
@@ -468,7 +468,7 @@ async function listLogs(env) {
   let cursor;
   do {
     const page = await env.CHAT_GAPS.list({ prefix: "log:", cursor });
-    for (const key of page.keys) logs.push({ id: key.name.slice(4), ...(key.metadata || {}) });
+    for (const key of page.keys) if (!EVAL_CONVERSATION.test(key.name.slice(4))) logs.push({ id: key.name.slice(4), ...(key.metadata || {}) });
     cursor = page.list_complete ? undefined : page.cursor;
   } while (cursor && logs.length < 5000);
   return logs.sort((a, b) => (b.updated || 0) - (a.updated || 0));

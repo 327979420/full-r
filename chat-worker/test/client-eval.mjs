@@ -2,12 +2,17 @@
 // a time (more hits the OpenAI token-per-minute limit that visitors share), and flags deflections ("check the official website", "ask the platform"), missing facts and
 // long replies. Sends no owner alerts and archives nothing (conversation ids start with "evalq").
 //
-//   node test/client-eval.mjs [--version <worker version id>] [--only 3,7]
+//   node test/client-eval.mjs --version <worker version id> [--only 3,7]
+//   node test/client-eval.mjs --live [--only 3,7]
 //
 // --version tests an uploaded, not yet live version; see README "Testing a change".
 
 const arg = (name) => (process.argv.includes(name) ? process.argv[process.argv.indexOf(name) + 1] : "");
 const version = arg("--version");
+if (!version && !process.argv.includes("--live")) {
+  console.error("Give --version <id>, or --live to test the version visitors get.");
+  process.exit(2);
+}
 const only = arg("--only") ? new Set(arg("--only").split(",").map(Number)) : null;
 
 const DEFLECT = [
