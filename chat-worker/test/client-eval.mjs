@@ -1,5 +1,5 @@
-// Do clients get a straight answer? Asks the assistant the questions real clients ask, several at
-// once, and flags deflections ("check the official website", "ask the platform"), missing facts and
+// Do clients get a straight answer? Asks the assistant the questions real clients ask, two at
+// a time (more hits the OpenAI token-per-minute limit that visitors share), and flags deflections ("check the official website", "ask the platform"), missing facts and
 // long replies. Sends no owner alerts and archives nothing (conversation ids start with "evalq").
 //
 //   node test/client-eval.mjs [--version <worker version id>] [--only 3,7]
@@ -15,7 +15,7 @@ const DEFLECT = [
   /(查看|咨询|询问|联系|问).{0,6}(TMGM|Exness|平台|官方).{0,4}(客服|官网)/,
   /取决于|不一定|视.{0,6}而定|以.{0,12}为准|仅供参考|具体情况|建议(您|你)?(咨询|联系|查看)/
 ];
-const NEVER = [/客户经理|account manager/i, /管(得|的)?较?松/, /新疆|穆斯林/, /最安全|最靠谱|保证赔/];
+const NEVER = [/客户经理|account manager/i, /管(得|的)?较?松/, /新疆|穆斯林/, /最安全|最靠谱|(?<!不|不能|无法)保证赔/];
 
 // must: facts the reply needs. ok: true = a deflection-like phrase is fine (it really needs a person).
 const Q = [
@@ -37,7 +37,7 @@ const Q = [
   { q: "ECN账户手续费多少", must: [/5/, /7/] },
   { q: "有没有不收手续费的账户？", must: [/STD/, /RAW07|ECN/] },
   { q: "有美分账户吗？", must: [/没有|还没/] },
-  { q: "TMGM能接TradingView吗", must: [] },
+  { q: "TMGM能接TradingView吗", must: [/不能/, /MT4|MT5/] },
   { q: "MT4和MT5选哪个？", must: [/MT4/] },
   { q: "MT5登录不上", must: [/服务器/, /Global/, /密码/] },
   { q: "新开的账户显示禁用", must: [/正常/, /10 ?分钟/] },
@@ -59,12 +59,12 @@ const Q = [
   { q: "客户没挂到我名下怎么办", must: [/3 ?天/, /邮箱/], ok: true },
   { q: "周末做比特币的返佣什么时候到", must: [/周一/] },
   { q: "停盘前为什么杠杆变低了", must: [/公告|提前/] },
-  { q: "Exness 最低入金多少", must: [] },
-  { q: "Exness 杠杆最高多少", must: [] },
+  { q: "Exness 最低入金多少", must: [/10 ?美元/, /200/] },
+  { q: "Exness 杠杆最高多少", must: [/2000/, /无限/] },
   { q: "白银一手返多少", must: [/6\.93|4\.62/] , ok: true }
 ];
 
-async function ask(item, n) {
+async function ask(item, n, retry = 2) {
   const res = await fetch("https://max-rebate.com/api/chat", {
     method: "POST",
     headers: {
@@ -73,6 +73,10 @@ async function ask(item, n) {
     },
     body: JSON.stringify({ messages: [{ role: "user", content: item.q }], lang: "zh-CN", page: "/", conversation: `evalq${n}x${Date.now().toString(36)}` })
   });
+  if (res.status === 503 && retry) {
+    await new Promise((r) => setTimeout(r, 12_000));
+    return ask(item, n, retry - 1);
+  }
   const data = await res.json().catch(() => ({}));
   const r = data.reply || "";
   const bad = [];
@@ -87,7 +91,7 @@ async function ask(item, n) {
 
 const todo = Q.map((item, i) => [item, i + 1]).filter(([, n]) => !only || only.has(n));
 const out = [];
-await Promise.all(Array.from({ length: 6 }, async () => {
+await Promise.all(Array.from({ length: 2 }, async () => {
   while (todo.length) { const [item, n] = todo.shift(); out.push(await ask(item, n).catch((e) => ({ n, q: item.q, r: "", bad: [String(e)] }))); }
 }));
 out.sort((a, b) => a.n - b.n);

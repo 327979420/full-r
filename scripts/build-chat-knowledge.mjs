@@ -22,6 +22,8 @@ const OUT = "assets/chat-knowledge.json";
 const SKIP = new Set(["index.html", "en.html", "zh-hant.html", "ms.html", "th.html", "success.html"]);
 const FALLBACK_CHARS = 900;
 const VIDEO_PAGE = /^(shipin-|video-)/;
+// Link lists: every page they point to is already in the knowledge.
+const HUBS = new Set(["zhinan.html", "shipin.html"]);
 const LINK_SECTIONS = /<section class="card[^"]*"[^>]*>\s*<h2[^>]*>(相关页面|相关指南|参考资料)<\/h2>[\s\S]*?<\/section>/g;
 const checkOnly = process.argv.includes("--check");
 
@@ -70,7 +72,7 @@ function page(file, html) {
     title: text(first(html, /<title>([\s\S]*?)<\/title>/i)),
     description: decode(first(html, /<meta name="description" content="([^"]*)"/i))
   };
-  if (entry.lang === "en" && /hreflang="zh-CN" href="[^"]+\/[^"]+\.html"/.test(html)) {
+  if (HUBS.has(file) || entry.lang === "en" && /hreflang="zh-CN" href="[^"]+\/[^"]+\.html"/.test(html)) {
     delete entry.description;
     return entry;
   }
@@ -130,7 +132,7 @@ const knowledge = {
     ),
     rebateTable: rows,
     facts: homepageFacts,
-    faq: { en: homepageFaq("en"), "zh-CN": homepageFaq("zh-CN") }
+    faq: homepageFaq("zh-CN")
   },
   pages
 };

@@ -356,7 +356,7 @@ async function chat(request, env, ctx) {
   const model = env.OPENAI_MODEL || DEFAULT_MODEL;
   let result;
   try {
-    const response = await fetch(`${base}/v1/chat/completions`, {
+    const ask = () => fetch(`${base}/v1/chat/completions`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.OPENAI_API_KEY}` },
       body: JSON.stringify({
@@ -374,6 +374,12 @@ async function chat(request, env, ctx) {
       }),
       signal: AbortSignal.timeout(25_000)
     });
+    let response = await ask();
+    if (response.status === 429) {
+      // Usually a one-minute token limit: one more try before the visitor sees "busy".
+      await new Promise((resolve) => setTimeout(resolve, Number(env.RETRY_DELAY_MS ?? 3000)));
+      response = await ask();
+    }
     if (response.status === 429) {
       console.error(JSON.stringify({ event: "chat_error", status: 429 }));
       return json({ error: "busy" }, 503);
