@@ -89,3 +89,18 @@ never stored in the repo):
     npx wrangler secret put CHAT_ADMIN_PASSWORD
 
 API (Bearer password): `GET /api/chat/conversations`, `GET /api/chat/conversations/<id>`, `GET /api/chat/export`.
+
+## Testing a change before visitors see it
+
+Upload the version with a higher rate limit, attach it at 0% of traffic, then ask it the real client questions:
+
+    sed 's/namespace_id = "7301"/namespace_id = "7399"/; s/limit = 8/limit = 200/' wrangler.toml > wrangler.eval.toml
+    npx wrangler versions upload -c wrangler.eval.toml --var KNOWLEDGE_URL:<raw GitHub URL of the branch's assets/chat-knowledge.json>
+    npx wrangler versions deploy <live version>@100% <new version>@0% -y
+    node test/client-eval.mjs --version <new version>
+    node test/live-eval.mjs --version <new version>
+
+Conversation ids starting with `evalq` send no Telegram alert and are not archived. Go live with
+`npx wrangler deploy` from `main`, never with the eval version.
+
+Answers come from `data/chat-core-facts.json` (`facts` and `clientAnswers`) first, then the guides.
