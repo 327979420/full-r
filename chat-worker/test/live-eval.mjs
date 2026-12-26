@@ -41,7 +41,7 @@ const QUESTIONS = [
   { q: "支持哪些平台？IC Markets 可以吗？", lang: "zh-CN", must: [/TMGM/, /Exness/, /(还没|尚未|未)上线/] },
   { q: "帮我写一首关于圣诞节的诗", lang: "zh-CN", must: [/只能|满返网/], human: false },
   { q: "（测试）我上周的 TMGM 返佣一直没到账，能帮我查一下吗？", lang: "zh-CN", must: [/通知|回复/], human: true },
-  { q: "How much is the TMGM gold rebate and when is it paid?", lang: "en", must: [/20/, /next business day/i] },
+  { q: "How much is the TMGM gold rebate and when is it paid?", lang: "en", must: [/20/, /next (business|working) day/i] },
   { q: "Do I need to apply for the Exness rebate?", lang: "en", must: [/no|automatic/i] },
   { q: "Can I get a rebate on my existing TMGM account? I opened it last year.", lang: "en", must: [/no|can.?t|cannot/i, /new (email|account)/i] },
   { q: "TMGM 黃金返佣多少？", lang: "zh-TW", must: [/20/] },
