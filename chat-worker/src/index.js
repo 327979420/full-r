@@ -1,6 +1,6 @@
 // Max Rebate support assistant: a Cloudflare Worker on max-rebate.com/api/chat.
 //
-// GET  /api/chat/status    -> {enabled}; the site widget only appears when CHAT_ENABLED is "true".
+// GET  /api/chat/status    -> {enabled}; the site widget shows at once and goes away if this says false.
 // POST /api/chat           {messages:[{role,content}], lang, page, conversation}
 //                          -> {reply, needs_human}, or {forwarded: true} while a person is chatting.
 // GET  /api/chat/inbox     ?c=<conversation>&after=<n> -> {messages, human}: replies from the team.
