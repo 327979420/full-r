@@ -79,3 +79,4 @@
 | 1 | 英文版：TMGM 返佣网站对比（与 `tmgm-fan-yong-dui-bi.html` 互为 hreflang；GEO 2026-12-22：英文「best TMGM rebate」只引用 tradingfinder、tradingbeasts 等，本站没有英文对比页；按对方公开页面写，带核对日期） | best tmgm rebate, tmgm rebate comparison, tmgm cashback | `tmgm-rebate-comparison-en.html` | 已写（待合并）；按对方公开页面核对于 2026-12-23，竞品数字需定期复核 |
 | 2 | 马来语、泰语版 TMGM 返佣申请（新账户 3 天内提交邮箱、返多少、何时到账）（Search Console：rebat tmgm、pulangan tunai tmgm、เงินคืน tmgm 只有首页在第二、三页；翻译要站长或母语者看过再上线） | rebat tmgm, pulangan tunai tmgm, เงินคืน tmgm | `tmgm-rebat-ms.html`、`tmgm-rebate-th.html` | 待写 |
 | 3 | TMGM 官方 Cashback 活动、Rewards 积分和代理返佣有什么区别（GEO 2026-12-22：搜索结果把 TMGM 官方 Cashback 活动、积分商城和第三方返佣混在一起；按 TMGM 官网活动页核对，活动有时间限制要写日期） | TMGM cashback活动、TMGM积分、TMGM rewards和返佣区别 | `tmgm-cashback-rewards.html` | 已写（待合并）；积分规则按 TMGM 官网核对于 2026-12-23，Cashback 例子来自 2026-04 第三方报道 |
+| — | 外国护照能不能在中国境内开户（聊天助手有访客问过；需先按 TMGM、Exness 官网或帮助中心核实，不确定就写「以平台为准」） | 外国护照开户、非中国籍能开TMGM吗 | 待定：先看 `tmgm-kai-hu` 类页面能否加 FAQ | 待写 |
