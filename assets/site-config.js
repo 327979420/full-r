@@ -14,7 +14,7 @@
     contacts: Object.freeze({
       qq: "https://qm.qq.com/q/MsolHlVCMu",
       discord: "https://discord.gg/7zYmxR42KY",
-      telegram: "https://t.me/+uAgp3QwxisMyOWE9"
+      telegram: "https://t.me/CAS1207"
     }),
     rebateAccounts: Object.freeze({
       STD: Object.freeze({ min: 20, max: 20, fee: null }),
