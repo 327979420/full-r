@@ -50,9 +50,37 @@ body .mr-chat-launcher { position: static; display: flex; margin: 24px auto; max
 .brand{display:inline-flex;align-items:center;gap:10px}
 .brand::before{content:"MR";display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:linear-gradient(135deg,#18c8df,#1678d2);box-shadow:0 9px 22px #16b8d73b;color:#fff;font-family:"Arial Black",Impact,sans-serif;font-size:14px;font-style:italic;font-weight:900;letter-spacing:-.08em}
 
-/* A direct way to reach Max Rebate for visitors who do not want to use the form. */
-.direct-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin: 0 0 16px; font-size: 14px; color: #44546b; }
-.direct-contact a { display: inline-flex; align-items: center; min-height: 44px; color: #1267b5; font-weight: 700; text-decoration: underline; }
+/* Two ways in: ask support first, or finish the form without contacting anyone. */
+.ways-title { margin: 0 0 12px; font-size: 20px; color: var(--navy); }
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+.way { display: flex; flex-direction: column; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+.way--self { border-color: #1267b5; background: #edf6ff; }
+.way h3 { margin: 0 0 4px; font-size: 19px; color: var(--navy); }
+.way p { margin: 0 0 14px; font-size: 14px; color: #44546b; }
+.way-links { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: auto; }
+.way-links a, .text-link { display: inline-flex; align-items: center; min-height: 44px; color: #1267b5; font-weight: 700; text-decoration: underline; }
+a.btn { display: flex; align-items: center; justify-content: center; text-align: center; }
+.way .btn { margin-top: auto; }
+.card { scroll-margin-top: 16px; }
+.flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 26px; padding: 0 0 22px; border-bottom: 1px solid var(--line); list-style: none; counter-reset: flow; }
+.flow li { counter-increment: flow; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; font-size: 14px; line-height: 1.5; color: #44546b; }
+.flow li::before { content: counter(flow); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #dff0ff; color: #084c8b; font-size: 13px; font-weight: 800; }
+.choice--status strong, .choice--id strong { font-size: 15px; line-height: 1.6; }
+.choice--id { grid-template-columns: repeat(3, 1fr); }
+.choice legend { font-size: 16px; color: var(--navy); }
+.details { min-width: 0; margin: 0; padding: 0; border: 0; }
+.route { margin: 0 0 20px; padding: 20px; border: 1px solid #b9d7f2; border-radius: 14px; background: #f3f9ff; }
+.route h2 { margin: 0 0 6px; font-size: 19px; color: var(--navy); }
+.route p { margin: 0 0 16px; color: #33425a; }
+.route .route-more { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid #cfe2f4; font-size: 14px; }
+.route-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.route-actions .btn { width: auto; padding-inline: 24px; }
+@media (max-width: 620px) {
+  .ways, .flow, .choice--id { grid-template-columns: 1fr; }
+  .flow { gap: 8px; }
+  .way { padding: 16px 18px; }
+  .route-actions .btn { width: 100%; }
+}
 
 /* Wide screens: scale the whole page so text is not tiny on large monitors (laptops and phones unchanged). */
 @media(min-width:1600px){html{zoom:1.1}}

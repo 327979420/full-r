@@ -30,6 +30,10 @@
   .brand { font-size: 21px; }
 }
 
+.shot { margin: 14px 0 0; max-width: 460px; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.shot figcaption { margin-top: 6px; font-size: 13px; color: #526178; }
+
 /* Same MR mark as the rest of the site; the wordmark text stays translatable. */
 .brand{display:inline-flex;align-items:center;gap:10px}
 .brand::before{content:"MR";display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:linear-gradient(135deg,#18c8df,#1678d2);box-shadow:0 9px 22px #16b8d73b;color:#fff;font-family:"Arial Black",Impact,sans-serif;font-size:14px;font-style:italic;font-weight:900;letter-spacing:-.08em}
